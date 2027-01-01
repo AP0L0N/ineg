@@ -1,40 +1,28 @@
 columnSuffix: null
-contentColumnType: string
 handle: mnenjeStranke
 instructions: null
 name: 'Mnenje stranke'
 searchable: false
 settings:
-  blockTypeFields: 0
-  changedFieldIndicator: null
-  columns:
-    __assoc__:
-      -
-        - 0804ed7d-d3bc-4bca-bb30-c5bcb5be6a51
-        -
-          __assoc__:
-            -
-              - width
-              - ''
-      -
-        - a558760a-0e15-4746-a1d3-d76126d46fd2
-        -
-          __assoc__:
-            -
-              - width
-              - ''
+  createButtonLabel: null
+  defaultIndexViewMode: cards
+  enableVersioning: false
   entryTypes:
-    - 14eccf27-6d7b-46e3-90fe-1c8b7d3247a6 # Mnenje stranke Block
-  fieldLayout: matrix
+    -
+      __assoc__:
+        -
+          - uid
+          - 14eccf27-6d7b-46e3-90fe-1c8b7d3247a6 # Mnenje stranke Block
+  includeTableView: false
   maxEntries: null
-  maxRows: null
   minEntries: null
-  minRows: null
+  pageSize: null
   propagationKeyFormat: null
   propagationMethod: all
-  selectionLabel: null
-  staticField: null
+  showCardsInGrid: false
   viewMode: blocks
+tip: null
 translationKeyFormat: null
 translationMethod: site
-type: verbb\supertable\fields\SuperTableField
+type: craft\fields\Matrix
+warning: null

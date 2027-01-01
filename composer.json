@@ -1,6 +1,7 @@
 {
   "require": {
     "php": "^8.2",
+    "craftcms/ckeditor": "5.11.2",
     "craftcms/cms": "5.12.10",
     "craftcms/redactor": "4.2.0",
     "enupal/translate": "5.0.0",

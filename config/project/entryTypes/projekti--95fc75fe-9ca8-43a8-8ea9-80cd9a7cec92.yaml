@@ -83,6 +83,6 @@ showStatusField: true
 slugTranslationKeyFormat: null
 slugTranslationMethod: site
 sortOrder: 1
-titleFormat: '{{ projectInfo.nazivProjekta }}'
+titleFormat: '{{ projectInfo.one().nazivProjekta ?? null }}'
 titleTranslationKeyFormat: null
 titleTranslationMethod: site

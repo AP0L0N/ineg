@@ -1,24 +1,28 @@
 columnSuffix: null
-contentColumnType: string
 handle: stats
 instructions: null
 name: Stats
 searchable: false
 settings:
-  blockTypeFields: 0
-  changedFieldIndicator: null
+  createButtonLabel: null
+  defaultIndexViewMode: cards
+  enableVersioning: false
   entryTypes:
-    - 571b4280-0d40-4441-b178-8bc8bfadd2de # Stats Block
-  fieldLayout: table
+    -
+      __assoc__:
+        -
+          - uid
+          - 571b4280-0d40-4441-b178-8bc8bfadd2de # Stats Block
+  includeTableView: false
   maxEntries: null
-  maxRows: null
   minEntries: null
-  minRows: null
+  pageSize: null
   propagationKeyFormat: null
   propagationMethod: all
-  selectionLabel: null
-  staticField: null
+  showCardsInGrid: false
   viewMode: blocks
+tip: null
 translationKeyFormat: null
 translationMethod: site
-type: verbb\supertable\fields\SuperTableField
+type: craft\fields\Matrix
+warning: null

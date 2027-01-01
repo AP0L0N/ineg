@@ -1,47 +1,28 @@
 columnSuffix: null
-contentColumnType: string
 handle: storitveInOpisi
 instructions: null
 name: 'Storitve in opisi'
 searchable: false
 settings:
-  blockTypeFields: 0
-  changedFieldIndicator: null
-  columns:
-    __assoc__:
-      -
-        - 3a2a2156-215a-446e-9924-647776d9a890
-        -
-          __assoc__:
-            -
-              - width
-              - ''
-      -
-        - ea35875e-adac-45da-8bdd-c68f5099e6af
-        -
-          __assoc__:
-            -
-              - width
-              - ''
-      -
-        - 539ef7b3-fc80-4eff-a351-a9ceb63810a3
-        -
-          __assoc__:
-            -
-              - width
-              - ''
+  createButtonLabel: null
+  defaultIndexViewMode: cards
+  enableVersioning: false
   entryTypes:
-    - 5fb4bcee-9fa6-4a62-b7cb-38f374db85b7 # Storitve in opisi Block
-  fieldLayout: matrix
+    -
+      __assoc__:
+        -
+          - uid
+          - 5fb4bcee-9fa6-4a62-b7cb-38f374db85b7 # Storitve in opisi Block
+  includeTableView: false
   maxEntries: null
-  maxRows: null
   minEntries: null
-  minRows: null
+  pageSize: null
   propagationKeyFormat: null
   propagationMethod: all
-  selectionLabel: null
-  staticField: null
+  showCardsInGrid: false
   viewMode: blocks
+tip: null
 translationKeyFormat: null
 translationMethod: site
-type: verbb\supertable\fields\SuperTableField
+type: craft\fields\Matrix
+warning: null

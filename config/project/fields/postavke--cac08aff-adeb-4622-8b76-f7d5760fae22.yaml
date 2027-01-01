@@ -8,19 +8,26 @@ settings:
   availableTransforms: ''
   availableVolumes: ''
   columnType: text
-  configSelectionMode: choose
   defaultTransform: ''
-  manualConfig: ''
+  enableSourceEditingForNonAdmins: false
+  options:
+    code:
+      indentSequence: '    '
+    link:
+      decorators:
+        openInNewTab:
+          attributes:
+            target: _blank
+          defaultValue: true
+          label: 'Odpri v novem zavihku'
+          mode: manual
   purifierConfig: null
   purifyHtml: true
-  redactorConfig: Simple.json
-  removeEmptyTags: true
-  removeInlineStyles: true
-  removeNbsp: true
-  showHtmlButtonForNonAdmins: false
   showUnpermittedFiles: false
   showUnpermittedVolumes: false
-  uiMode: enlarged
+  toolbar:
+    - bold
+    - italic
 translationKeyFormat: null
 translationMethod: none
-type: craft\redactor\Field
+type: craft\ckeditor\Field

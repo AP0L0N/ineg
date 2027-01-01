@@ -1,47 +1,28 @@
 columnSuffix: null
-contentColumnType: string
 handle: partnerInfo
 instructions: null
 name: 'Partner info'
 searchable: false
 settings:
-  blockTypeFields: 0
-  changedFieldIndicator: null
-  columns:
-    __assoc__:
-      -
-        - fa0e9fa4-35ef-4bb9-8c0e-1bfcaddfee94
-        -
-          __assoc__:
-            -
-              - width
-              - ''
-      -
-        - f6e98df4-97a9-4313-a02f-96585e070333
-        -
-          __assoc__:
-            -
-              - width
-              - ''
-      -
-        - 42da0539-3ed7-4990-9c49-b6d80dc764ea
-        -
-          __assoc__:
-            -
-              - width
-              - ''
+  createButtonLabel: null
+  defaultIndexViewMode: cards
+  enableVersioning: false
   entryTypes:
-    - 0abf57a8-cff0-4676-bcaa-4031e11ebe42 # Partner info Block
-  fieldLayout: matrix
+    -
+      __assoc__:
+        -
+          - uid
+          - 0abf57a8-cff0-4676-bcaa-4031e11ebe42 # Partner info Block
+  includeTableView: false
   maxEntries: 1
-  maxRows: null
   minEntries: 1
-  minRows: null
+  pageSize: null
   propagationKeyFormat: null
   propagationMethod: all
-  selectionLabel: null
-  staticField: true
+  showCardsInGrid: false
   viewMode: blocks
+tip: null
 translationKeyFormat: null
 translationMethod: site
-type: verbb\supertable\fields\SuperTableField
+type: craft\fields\Matrix
+warning: null

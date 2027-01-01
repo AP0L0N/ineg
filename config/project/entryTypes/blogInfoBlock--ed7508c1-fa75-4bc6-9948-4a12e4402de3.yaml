@@ -81,7 +81,7 @@ fieldLayouts:
             editCondition: null
             elementCondition: null
             elementEditCondition: null
-            fieldUid: 42225258-bbf0-400e-acdc-17ab1b80727e
+            fieldUid: 42225258-bbf0-400e-acdc-17ab1b80727e # Blog info - Besedilo
             handle: besedilo
             instructions: null
             label: Besedilo

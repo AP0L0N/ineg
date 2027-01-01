@@ -8,7 +8,11 @@ settings:
   defaultIndexViewMode: cards
   enableVersioning: false
   entryTypes:
-    - 3c66f8ac-e44f-44b1-afa5-a61d6a01a373 # Building blocks - Kontakt - Kontakt Block
+    -
+      __assoc__:
+        -
+          - uid
+          - 3c66f8ac-e44f-44b1-afa5-a61d6a01a373 # Building blocks - Kontakt - Kontakt Block
   includeTableView: false
   maxEntries: null
   minEntries: null
@@ -20,5 +24,5 @@ settings:
 tip: null
 translationKeyFormat: null
 translationMethod: site
-type: verbb\supertable\fields\SuperTableField
+type: craft\fields\Matrix
 warning: null

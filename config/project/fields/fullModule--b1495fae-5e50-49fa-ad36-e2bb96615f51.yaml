@@ -8,7 +8,11 @@ settings:
   defaultIndexViewMode: cards
   enableVersioning: false
   entryTypes:
-    - d7fefea9-0ab3-4226-8476-82c368c84536 # Building blocks - Slika čez ozadje - Slika čez ozadje Block
+    -
+      __assoc__:
+        -
+          - uid
+          - d7fefea9-0ab3-4226-8476-82c368c84536 # Building blocks - Slika čez ozadje - Slika čez ozadje Block
   includeTableView: false
   maxEntries: null
   minEntries: null
@@ -20,5 +24,5 @@ settings:
 tip: null
 translationKeyFormat: null
 translationMethod: site
-type: verbb\supertable\fields\SuperTableField
+type: craft\fields\Matrix
 warning: null

@@ -35,7 +35,7 @@ fieldLayouts:
             editCondition: null
             elementCondition: null
             elementEditCondition: null
-            fieldUid: 99ba8f5e-2f43-4a3e-95bd-ac7edd8744b3
+            fieldUid: 99ba8f5e-2f43-4a3e-95bd-ac7edd8744b3 # Building blocks - Leseni ležalnik — izdelek - Opis
             handle: description
             instructions: null
             label: Opis

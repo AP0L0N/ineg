@@ -8,7 +8,11 @@ settings:
   defaultIndexViewMode: cards
   enableVersioning: false
   entryTypes:
-    - e0f36fa9-6480-49b8-a615-150655269a99 # Building blocks - Comparison table - Rows Block
+    -
+      __assoc__:
+        -
+          - uid
+          - e0f36fa9-6480-49b8-a615-150655269a99 # Building blocks - Comparison table - Rows Block
   includeTableView: false
   maxEntries: null
   minEntries: null
@@ -20,5 +24,5 @@ settings:
 tip: null
 translationKeyFormat: null
 translationMethod: site
-type: verbb\supertable\fields\SuperTableField
+type: craft\fields\Matrix
 warning: null

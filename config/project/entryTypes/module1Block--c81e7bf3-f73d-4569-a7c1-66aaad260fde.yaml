@@ -81,7 +81,7 @@ fieldLayouts:
             editCondition: null
             elementCondition: null
             elementEditCondition: null
-            fieldUid: a5301c2b-1aa9-4ff3-a914-fa0e6367ecf0
+            fieldUid: a5301c2b-1aa9-4ff3-a914-fa0e6367ecf0 # Building blocks - Slika + besedilo - Module 1 - Opis
             handle: description
             instructions: null
             label: Opis

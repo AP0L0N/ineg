@@ -1,24 +1,28 @@
 columnSuffix: null
-contentColumnType: string
 handle: vsebina
 instructions: null
 name: Vsebina
 searchable: false
 settings:
-  blockTypeFields: 0
-  changedFieldIndicator: null
+  createButtonLabel: null
+  defaultIndexViewMode: cards
+  enableVersioning: false
   entryTypes:
-    - 598eef49-56fb-4a11-9275-ed791de3e3ac # Vsebina Block
-  fieldLayout: matrix
+    -
+      __assoc__:
+        -
+          - uid
+          - 598eef49-56fb-4a11-9275-ed791de3e3ac # Vsebina Block
+  includeTableView: false
   maxEntries: 1
-  maxRows: null
   minEntries: 1
-  minRows: null
+  pageSize: null
   propagationKeyFormat: null
   propagationMethod: all
-  selectionLabel: null
-  staticField: true
+  showCardsInGrid: false
   viewMode: blocks
+tip: null
 translationKeyFormat: null
 translationMethod: site
-type: verbb\supertable\fields\SuperTableField
+type: craft\fields\Matrix
+warning: null

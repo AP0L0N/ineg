@@ -40,7 +40,7 @@ fieldLayouts:
             editCondition: null
             elementCondition: null
             elementEditCondition: null
-            fieldUid: 9d3fe21f-24c4-405f-8829-6254bb29aa3d
+            fieldUid: 9d3fe21f-24c4-405f-8829-6254bb29aa3d # Building blocks - Why us banner - Description one
             handle: null
             instructions: null
             label: 'Description one'
@@ -176,7 +176,7 @@ fieldLayouts:
             editCondition: null
             elementCondition: null
             elementEditCondition: null
-            fieldUid: 08a82146-1815-41db-bd98-bd6b15bb74d4
+            fieldUid: 08a82146-1815-41db-bd98-bd6b15bb74d4 # Building blocks - Why us banner - Description two
             handle: null
             instructions: null
             label: 'Description two'

@@ -81,7 +81,7 @@ fieldLayouts:
             editCondition: null
             elementCondition: null
             elementEditCondition: null
-            fieldUid: c97c3d2e-90f0-4818-8eaa-97454e26d192
+            fieldUid: c97c3d2e-90f0-4818-8eaa-97454e26d192 # Building blocks - Kontakt - Kontakt - Opis
             handle: description
             instructions: null
             label: Opis

@@ -53,6 +53,6 @@ showStatusField: true
 slugTranslationKeyFormat: null
 slugTranslationMethod: site
 sortOrder: 1
-titleFormat: '{{ partnerInfo.partner }}'
+titleFormat: '{{ partnerInfo.one().partner ?? null }}'
 titleTranslationKeyFormat: null
 titleTranslationMethod: site

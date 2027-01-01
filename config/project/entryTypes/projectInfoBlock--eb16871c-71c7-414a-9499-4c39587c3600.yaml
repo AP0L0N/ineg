@@ -132,7 +132,7 @@ fieldLayouts:
             editCondition: null
             elementCondition: null
             elementEditCondition: null
-            fieldUid: f0999844-d54a-4204-91b3-a5a266377210
+            fieldUid: f0999844-d54a-4204-91b3-a5a266377210 # Project info - Besedilo
             handle: besedilo
             instructions: null
             label: Besedilo

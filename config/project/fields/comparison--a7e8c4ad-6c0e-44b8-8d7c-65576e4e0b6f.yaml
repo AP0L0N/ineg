@@ -8,7 +8,11 @@ settings:
   defaultIndexViewMode: cards
   enableVersioning: false
   entryTypes:
-    - 942caa9a-bb21-497e-991a-908d4b85d454 # Building blocks - Primerjalni modul - Primerjave Block
+    -
+      __assoc__:
+        -
+          - uid
+          - 942caa9a-bb21-497e-991a-908d4b85d454 # Building blocks - Primerjalni modul - Primerjave Block
   includeTableView: false
   maxEntries: null
   minEntries: null
@@ -20,5 +24,5 @@ settings:
 tip: null
 translationKeyFormat: null
 translationMethod: site
-type: verbb\supertable\fields\SuperTableField
+type: craft\fields\Matrix
 warning: null

@@ -1,4 +1,4 @@
-dateModified: 1798813724
+dateModified: 1798814234
 elementSources:
   craft\elements\Entry:
     -
@@ -149,6 +149,7 @@ meta:
     4e3aac63-7b3c-41b8-b192-d8f5c4eb9546: 'Building blocks - Process steps - Steps Block' # Building blocks - Process steps - Steps Block
     5a78a8b0-e06b-42b3-ba83-d44dcb689a55: FAQ # FAQ
     5bd46058-58ff-46a5-9e63-14f89ff52e99: Kontakt # Kontakt
+    5cb71353-9803-4fee-a8ac-bb4b541ce4b2: 'Building blocks - Primerjalni modul - Primerjave - Opis' # Building blocks - Primerjalni modul - Primerjave - Opis
     5e3122d2-e0ed-4dfd-aeb2-2811e8e485d7: 'Lesene terase' # Lesene terase
     5ea0d0d9-5d26-4839-8994-50eb3994dbd2: 'Newsletter popup' # Newsletter popup
     5ee4a90c-8648-4a14-aaaf-70116ffc2787: 'O inštitutu' # O inštitutu
@@ -157,11 +158,13 @@ meta:
     7bb6a28b-84a8-46b3-8eb2-351a62720628: Vsebina # Vsebina
     7f917a85-a08b-4500-89c4-c4491c7eecbb: 'Mnenje stranke' # Mnenje stranke
     07f2223d-3987-492a-958a-d77171632288: 'Building blocks - Info modul - Info modul Block' # Building blocks - Info modul - Info modul Block
+    08a82146-1815-41db-bd98-bd6b15bb74d4: 'Building blocks - Why us banner - Description two' # Building blocks - Why us banner - Description two
     8b693f15-2c19-4ee8-aee2-63760a7a71cb: 'Project info' # Project info
     8bbc8687-1a81-4985-bb47-ec5ee740303b: 'Size 800' # Size 800
     8f854904-9811-4d3b-91c2-425844259b52: 'Vrtne hiške in nadstreški' # Vrtne hiške in nadstreški
     9afbea8c-b763-44ad-99c1-2f3fb319ea49: Datoteke # Datoteke
     9bdd9fab-54b3-4320-ad2d-544d8e08d741: 'KC - Storitev - Storitev - Postavke' # KC - Storitev - Storitev - Postavke
+    9d3fe21f-24c4-405f-8829-6254bb29aa3d: 'Building blocks - Why us banner - Description one' # Building blocks - Why us banner - Description one
     9eb025d8-45fc-43eb-a398-7bdae4675067: 'Politika zasebnosti' # Politika zasebnosti
     9f759111-b98e-458e-ae32-997bdd29c8d5: SEO # SEO
     14eccf27-6d7b-46e3-90fe-1c8b7d3247a6: 'Mnenje stranke Block' # Mnenje stranke Block
@@ -184,8 +187,10 @@ meta:
     80e273cc-61c2-41ad-8667-179e39a593b6: 'Lesene ograje' # Lesene ograje
     81c32a6d-384a-4902-b676-6f82d656cc1b: 'Building blocks - Hero decking - Slides' # Building blocks - Hero decking - Slides
     87e5cfa6-ebc2-4ded-b8d3-073a5dcff315: 'Size 250' # Size 250
+    93fe217f-1f2e-4522-b185-c04a8f706102: 'Building blocks - O inštitutu - O inštitutu - Opis' # Building blocks - O inštitutu - O inštitutu - Opis
     94c97c88-3a0b-4214-87aa-45fd91194d6d: 'Uporabnik - opombe' # Uporabnik - opombe
     95fc75fe-9ca8-43a8-8ea9-80cd9a7cec92: Projekti # Projekti
+    99ba8f5e-2f43-4a3e-95bd-ac7edd8744b3: 'Building blocks - Leseni ležalnik — izdelek - Opis' # Building blocks - Leseni ležalnik — izdelek - Opis
     193b84a0-182d-49eb-8fef-98bf7a4b3d1e: Blogs # Blogs
     211f3b39-876c-4719-9a7c-9e234ed24e52: 'Lesene terase' # Lesene terase
     260e4364-137f-4717-8005-871edda5835f: Storitve # Storitve
@@ -215,6 +220,7 @@ meta:
     4265a097-47f5-443a-92ca-6fdeb69bbfd7: 'Building blocks - Zupanja vredni - Zaupanja vredni Block' # Building blocks - Zupanja vredni - Zaupanja vredni Block
     4869be24-60b6-4342-94ee-1b794812f36f: 'KC - Storitev - Storitev - Postavke Block' # KC - Storitev - Storitev - Postavke Block
     5772ffb1-79d4-4e6f-ab79-593e6c532409: Projekti # Projekti
+    6386dd2f-49d8-42fa-bb81-dd6ad4cbc835: 'Building blocks - Seznam blogov - Opis' # Building blocks - Seznam blogov - Opis
     6407d505-73e9-4cc5-a78e-aaf561fe48fa: 'Example - price (including VAT)' # Example - price (including VAT)
     6645ade2-76af-4653-9eb0-177312f7e91f: 'Gradnja hiš' # Gradnja hiš
     6962f8de-d25e-4f20-a5f0-31ae008c701c: 'Building blocks - Hero decking - Slides Block' # Building blocks - Hero decking - Slides Block
@@ -229,21 +235,25 @@ meta:
     498470cf-a1e2-4f41-94d0-e5ac65f3b3fa: Opis # Opis
     835248bd-f748-42b9-90dc-9b156e500160: Default # Default
     0864230d-4864-4152-8f0a-25a92402ac47: 'Building blocks - Postopek izdelave - Postopek Block' # Building blocks - Postopek izdelave - Postopek Block
+    42225258-bbf0-400e-acdc-17ab1b80727e: 'Blog info - Besedilo' # Blog info - Besedilo
     55479512-70b9-4795-8983-b8069f9647eb: 'Example - images' # Example - images
     61984713-c8a6-4cf9-9aaa-a9c2e89ccd28: 'Building blocks - Naslovni modul - Naslovni modul' # Building blocks - Naslovni modul - Naslovni modul
     89072628-689b-4113-82bd-95cc8e0bb794: 'Building blocks - Primerjalni modul - Nastavitve Block' # Building blocks - Primerjalni modul - Nastavitve Block
     a0640ab6-84be-4825-aa1a-35d89b8a7b90: 'Building blocks - O inštitutu - O inštitutu' # Building blocks - O inštitutu - O inštitutu
     a7e8c4ad-6c0e-44b8-8d7c-65576e4e0b6f: 'Building blocks - Primerjalni modul - Primerjave' # Building blocks - Primerjalni modul - Primerjave
     a91ce71e-6e6d-4cf2-9cd7-0123f2f1c106: 'Nastavitve konfiguratorja cen' # Nastavitve konfiguratorja cen
+    a5301c2b-1aa9-4ff3-a914-fa0e6367ecf0: 'Building blocks - Slika + besedilo - Module 1 - Opis' # Building blocks - Slika + besedilo - Module 1 - Opis
     aa85015e-4518-4419-a2bc-ed2331c5af3f: 'Zunanji leseni dodatki' # Zunanji leseni dodatki
     aabd0ce8-46b3-4024-9c42-23f6f496af73: 'Example - description' # Example - description
     ac661d33-3dd7-4d7d-a3f6-b5329df8584f: Examples # Examples
     ad7c8a13-6172-43cc-810d-6ddea5830455: 'Building blocks - Examples - Examples Block' # Building blocks - Examples - Examples Block
     ad36e032-d9c4-49c6-86c3-b47cc54260da: 'Building blocks - Naslovni modul - Naslovni modul Block' # Building blocks - Naslovni modul - Naslovni modul Block
     aecc5163-7f79-4985-b4c0-4897bfe78777: 'Building blocks - Info modul (objave) - Info modul (objave)' # Building blocks - Info modul (objave) - Info modul (objave)
+    b0d8c75f-f153-4a42-ae2e-1586b6798baf: 'Vsebina - Besedilo' # Vsebina - Besedilo
     b06776da-e581-46c2-aae9-3bd88aef4f6a: Default # Default
     b1ff2361-63c4-424f-b190-941de6aca7ef: 'Size 570' # Size 570
     b6f01a38-71e5-4af3-ab2d-eca0eeb07896: 'KC - Storitev' # KC - Storitev
+    b7c5de39-11e7-4a6a-8f20-1f61245c8799: 'Building blocks - Slider - Slider - Opis' # Building blocks - Slider - Slider - Opis
     b7dd8164-1403-4989-aac1-429f5ed52cef: 'Blog image' # Blog image
     b262ab44-6371-4369-8c32-57d20e436616: 'Slider image' # Slider image
     b605dff8-2036-46ff-8130-440e1cf5773b: 'Info module' # Info module
@@ -251,6 +261,7 @@ meta:
     b9367740-d138-461c-83b5-67eef45edb34: 'KS - Zahvala za oddano povpraševanje' # KS - Zahvala za oddano povpraševanje
     ba381812-4441-4394-ad5d-73f71125bb77: Blogs # Blogs
     bc1477ce-79cf-4b9a-9b11-7dceeeaef0c6: Partnerji # Partnerji
+    bd6a8058-9eee-4528-8283-6e52908d8ad3: 'Building blocks - Zupanja vredni - Zaupanja vredni - Opis' # Building blocks - Zupanja vredni - Zaupanja vredni - Opis
     c0d24365-27f1-4d35-9bc6-d981242a9a9f: 'Zunanji leseni dodatki' # Zunanji leseni dodatki
     c083a733-f2ea-44e8-a565-5de4ef110d19: 'Building blocks - Slika + besedilo - Module 1' # Building blocks - Slika + besedilo - Module 1
     c2f5dd05-9024-46d7-9524-60371e6e3b93: 'Building blocks - O inštitutu - O inštitutu Block' # Building blocks - O inštitutu - O inštitutu Block
@@ -259,6 +270,7 @@ meta:
     c17aa936-6a99-454b-937a-7b983dcf6b13: Kontakt # Kontakt
     c24b4a49-822d-4e32-a9a5-7f4ceb5cb227: 'Leseni ležalnik' # Leseni ležalnik
     c81e7bf3-f73d-4569-a7c1-66aaad260fde: 'Building blocks - Slika + besedilo - Module 1 Block' # Building blocks - Slika + besedilo - Module 1 Block
+    c97c3d2e-90f0-4818-8eaa-97454e26d192: 'Building blocks - Kontakt - Kontakt - Opis' # Building blocks - Kontakt - Kontakt - Opis
     c884b297-b3fd-4656-a96e-973ab3eac0cd: Navigacija # Navigacija
     cac08aff-adeb-4622-8b76-f7d5760fae22: Postavke # Postavke
     d0018b08-78f1-4774-b4c9-0d109dc99f9f: 'Example - badge' # Example - badge
@@ -277,6 +289,7 @@ meta:
     eb16871c-71c7-414a-9499-4c39587c3600: 'Project info Block' # Project info Block
     ed7508c1-fa75-4bc6-9948-4a12e4402de3: 'Blog info Block' # Blog info Block
     ef6a694f-6ade-4c87-b73d-3891237d885b: 'Leseni ležalnik' # Leseni ležalnik
+    f0999844-d54a-4204-91b3-a5a266377210: 'Project info - Besedilo' # Project info - Besedilo
     f5f4dfc7-89cc-4b77-a360-81c551ffa560: 'Building blocks - Info modul (objave) - Info modul (objave) Block' # Building blocks - Info modul (objave) - Info modul (objave) Block
     f8ab824b-4398-4638-a70d-6166f51cbedf: Stats # Stats
     f9e876c0-dde6-4567-865c-90ea15117494: 'FAQ - answer' # FAQ - answer
@@ -288,6 +301,10 @@ meta:
     ff3b9947-7970-40c9-a13e-7892915fa65f: 'Kontaktni podatki' # Kontaktni podatki
     ff5efa10-0d82-41df-8a1d-c66eab836925: 'Building blocks - Garancije - Garancije Block' # Building blocks - Garancije - Garancije Block
 plugins:
+  ckeditor:
+    edition: standard
+    enabled: true
+    schemaVersion: 5.6.0.0
   enupal-translate:
     edition: standard
     enabled: false
@@ -307,10 +324,6 @@ plugins:
     enabled: false
     licenseKey: FE5R6R5AM31E9NCTI1STV604
     schemaVersion: 4.0.10
-  redactor:
-    edition: standard
-    enabled: true
-    schemaVersion: 2.3.0
   seo:
     edition: standard
     enabled: true
@@ -356,10 +369,6 @@ plugins:
               - ' - {{ siteName }}'
       titleSuffix: null
       twitterHandle: ''
-  super-table:
-    edition: standard
-    enabled: true
-    schemaVersion: 4.0.0
   vite:
     edition: standard
     enabled: true

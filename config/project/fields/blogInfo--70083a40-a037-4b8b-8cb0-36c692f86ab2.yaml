@@ -1,61 +1,28 @@
 columnSuffix: null
-contentColumnType: string
 handle: blogInfo
 instructions: null
 name: 'Blog info'
 searchable: true
 settings:
-  blockTypeFields: 0
-  changedFieldIndicator: null
-  columns:
-    __assoc__:
-      -
-        - c5cc323c-2030-472a-a32c-2b35e8f56c84
-        -
-          __assoc__:
-            -
-              - width
-              - ''
-      -
-        - 27a20311-ffa7-4a8d-8441-2099a93dbbd0
-        -
-          __assoc__:
-            -
-              - width
-              - ''
-      -
-        - c6bf4087-21ef-4dbf-b249-7c2055651ed1
-        -
-          __assoc__:
-            -
-              - width
-              - ''
-      -
-        - 42225258-bbf0-400e-acdc-17ab1b80727e
-        -
-          __assoc__:
-            -
-              - width
-              - ''
-      -
-        - cb95f6d8-9033-439e-b025-15a125218342
-        -
-          __assoc__:
-            -
-              - width
-              - ''
+  createButtonLabel: null
+  defaultIndexViewMode: cards
+  enableVersioning: false
   entryTypes:
-    - ed7508c1-fa75-4bc6-9948-4a12e4402de3 # Blog info Block
-  fieldLayout: matrix
+    -
+      __assoc__:
+        -
+          - uid
+          - ed7508c1-fa75-4bc6-9948-4a12e4402de3 # Blog info Block
+  includeTableView: false
   maxEntries: 1
-  maxRows: null
   minEntries: 1
-  minRows: null
+  pageSize: null
   propagationKeyFormat: null
   propagationMethod: all
-  selectionLabel: null
-  staticField: true
+  showCardsInGrid: false
   viewMode: blocks
+tip: null
 translationKeyFormat: null
 translationMethod: site
-type: verbb\supertable\fields\SuperTableField
+type: craft\fields\Matrix
+warning: null

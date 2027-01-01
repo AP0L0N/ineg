@@ -83,6 +83,6 @@ showStatusField: true
 slugTranslationKeyFormat: null
 slugTranslationMethod: site
 sortOrder: 1
-titleFormat: '{{ blogInfo.naslov }}'
+titleFormat: '{{ blogInfo.one().naslov ?? null }}'
 titleTranslationKeyFormat: null
 titleTranslationMethod: site

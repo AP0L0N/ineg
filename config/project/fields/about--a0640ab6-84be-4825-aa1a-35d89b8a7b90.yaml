@@ -8,7 +8,11 @@ settings:
   defaultIndexViewMode: cards
   enableVersioning: false
   entryTypes:
-    - c2f5dd05-9024-46d7-9524-60371e6e3b93 # Building blocks - O inštitutu - O inštitutu Block
+    -
+      __assoc__:
+        -
+          - uid
+          - c2f5dd05-9024-46d7-9524-60371e6e3b93 # Building blocks - O inštitutu - O inštitutu Block
   includeTableView: false
   maxEntries: null
   minEntries: null
@@ -20,5 +24,5 @@ settings:
 tip: null
 translationKeyFormat: null
 translationMethod: site
-type: verbb\supertable\fields\SuperTableField
+type: craft\fields\Matrix
 warning: null
