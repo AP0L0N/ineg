@@ -47,7 +47,7 @@
                 <div class="col-12 col-md-10">
                     {% set blog = field.blog.one() %}
                     <h2 class="heading-5 line-height-1_8 animated d-block d-md-flex justify-content-center align-items-center" data-animation-in="fadeIn" data-animation-delay="400">
-                        <span class="mr-md-4 d-block d-md-inline-block mb-3 mb-md-0">{{ blog.blogInfo.naslov }}</span>
+                        <span class="mr-md-4 d-block d-md-inline-block mb-3 mb-md-0">{{ blog.blogInfo.one().naslov }}</span>
                         <a href="{{ blog.url }}" target="_blank" class="btn btn-primary">
                             {{ "Preberite si več" | t }}
                         </a>

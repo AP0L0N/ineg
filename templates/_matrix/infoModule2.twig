@@ -35,7 +35,7 @@
                                         {% for blog in item.blogs.all() %}
                                         <li>
                                             <a href="{{ blog.url }}" class="link-with-circle">
-                                                <span class="text">{{ blog.blogInfo.naslov }}</span> <span class="circle"><i class="fal fa-angle-right"></i></span>
+                                                <span class="text">{{ blog.blogInfo.one().naslov }}</span> <span class="circle"><i class="fal fa-angle-right"></i></span>
                                             </a>
                                         </li>
                                         {% endfor %}

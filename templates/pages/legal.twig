@@ -21,12 +21,12 @@
                             </script>
                         </div>
                         <h1 class="heading heading-2 strong-400 text-normal">
-                            {{ entry.blogInfo.naslov }}
+                            {{ entry.blogInfo.one().naslov }}
                         </h1>
                     </div>
 
                     <div class="block-body block-post-body">
-                        {{ entry.blogInfo.besedilo | raw }}
+                        {{ entry.blogInfo.one().besedilo | raw }}
                     </div>
                 </div>
             </div>
@@ -66,7 +66,7 @@
             "@id": {{ entry.url | json_encode | raw }}
         },
         "name": {{ entry.title | json_encode | raw }},
-        "description": {{ (entry.blogInfo.naslov is defined ? entry.blogInfo.naslov : entry.title) | json_encode | raw }},
+        "description": {{ (entry.blogInfo.one().naslov is defined ? entry.blogInfo.one().naslov : entry.title) | json_encode | raw }},
         "url": {{ entry.url | json_encode | raw }}
     }
     </script>

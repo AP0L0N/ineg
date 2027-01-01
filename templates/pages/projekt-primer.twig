@@ -63,7 +63,7 @@
                 {% if items | length %}
                     <div class="project-grid">
                         {% for item in items %}
-                            {% set itemImage = item.projectInfo.galerijaSlik.one() %}
+                            {% set itemImage = item.projectInfo.one().galerijaSlik.one() %}
                             {% set itemCategory = item.kategorija.one() %}
                             <a href="{{ item.url }}" class="project-card">
                                 {% if itemImage %}
@@ -76,8 +76,8 @@
                                         <span class="project-card-category">{{ itemCategory.title }}</span>
                                     {% endif %}
                                     <h2 class="project-card-title">{{ item.title }}</h2>
-                                    {% if item.projectInfo.naslov is not empty %}
-                                        <span class="project-card-location"><i class="fal fa-map-marker-alt"></i> {{ item.projectInfo.naslov }}</span>
+                                    {% if item.projectInfo.one().naslov is not empty %}
+                                        <span class="project-card-location"><i class="fal fa-map-marker-alt"></i> {{ item.projectInfo.one().naslov }}</span>
                                     {% endif %}
                                 </div>
                             </a>

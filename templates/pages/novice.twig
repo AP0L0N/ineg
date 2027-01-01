@@ -35,7 +35,7 @@
                                 <div class="block block-image-holder">
                                     <div class="block-image has-solid-shadow-right">
                                         <a href="{{ item.url }}">
-                                            <img src="{{ item.blogInfo.slika.one().url }}" class="img-fluid img-center">
+                                            <img src="{{ item.blogInfo.one().slika.one().url }}" class="img-fluid img-center">
                                         </a>
                                     </div>
                                 </div>
@@ -49,10 +49,10 @@
                                         </li>
                                     </ul>
                                     <h3 class="heading heading-3 text-normal strong-600 mt-4">
-                                        <a href="{{ item.url }}">{{ item.blogInfo.naslov }}</a>
+                                        <a href="{{ item.url }}">{{ item.blogInfo.one().naslov }}</a>
                                     </h3>
                                     <p class="mt-4">
-                                        {{ item.blogInfo.kratekPovzetek }}
+                                        {{ item.blogInfo.one().kratekPovzetek }}
                                     </p>
                                     <a href="{{ item.url }}" class="btn btn-styled btn-base-1 btn-circle mt-2">Preberite več ...</a>
                                 </div>

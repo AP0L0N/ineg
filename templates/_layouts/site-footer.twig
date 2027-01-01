@@ -27,7 +27,7 @@
                         {% include "helpers/picture" with {desktop: {image: '/assets/images/logo_inverted.png', width: 200 } } %}
                         <p>{{ "INeG" | t }}</p>
                     </div>
-                    <p>{{ contactInfo.contactInfo.misijaPodjetja  }}</p>
+                    <p>{{ contactInfo.contactInfo.one().misijaPodjetja  }}</p>
                 </div>
                 <div class="web-links">
                     <div class="category">

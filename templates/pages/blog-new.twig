@@ -15,8 +15,8 @@
         {% set blogsListEntry = craft.entries().section('seznamObjav').one() %}
         {% set category = entry.kategorija.one() %}
         {% set categoryUrl = (category and blogsListEntry) ? url(blogsListEntry.url, { kategorija: category.slug }) : null %}
-        {% set image = entry.blogInfo.slika.one() %}
-        {% set readingTime = entry.blogInfo.casBranja ?: defaultReadingTime %}
+        {% set image = entry.blogInfo.one().slika.one() %}
+        {% set readingTime = entry.blogInfo.one().casBranja ?: defaultReadingTime %}
 
         {% set relatedItems = craft.entries.section('blogs')
             .relatedTo(entry.kategorija)
@@ -35,7 +35,7 @@
                         <li class="sep">/</li>
                         <li><a href="{{ blogsListEntry.url }}">Blog</a></li>
                         <li class="sep">/</li>
-                        <li class="current">{{ entry.blogInfo.naslov }}</li>
+                        <li class="current">{{ entry.blogInfo.one().naslov }}</li>
                     </ul>
                 </div>
             </div>
@@ -49,7 +49,7 @@
                             <a href="{{ url(blogsListEntry.url, { kategorija: category.slug }) }}" class="post-category">{{ category.title }}</a>
                         {% endfor %}
                     </div>
-                    <h1>{{ entry.blogInfo.naslov }}</h1>
+                    <h1>{{ entry.blogInfo.one().naslov }}</h1>
                     <div class="post-meta">
                         <span class="meta-item"><i class="fal fa-calendar"></i> {{ entry.postDate | date("d. m. Y") }}</span>
                         <span class="meta-item"><i class="fal fa-user"></i> {{ authorName }}</span>
@@ -62,7 +62,7 @@
             {% if image %}
                 <div class="container">
                     <div class="post-feature-image">
-                        <img src="{{ image.getUrl('blogImage') }}" alt="{{ entry.blogInfo.naslov }}" loading="lazy">
+                        <img src="{{ image.getUrl('blogImage') }}" alt="{{ entry.blogInfo.one().naslov }}" loading="lazy">
                     </div>
                 </div>
             {% endif %}
@@ -70,7 +70,7 @@
             {# Vsebina #}
             <div class="container">
                 <article class="post-content">
-                    {{ entry.blogInfo.besedilo | raw }}
+                    {{ entry.blogInfo.one().besedilo | raw }}
 
                     {# Oznake #}
                     {% if category %}
@@ -86,7 +86,7 @@
                             <a href="https://www.facebook.com/sharer/sharer.php?u={{ entry.url | url_encode }}" target="_blank" rel="noopener" aria-label="Deli na Facebooku"><i class="fab fa-facebook-f"></i></a>
                             <a href="https://www.linkedin.com/sharing/share-offsite/?url={{ entry.url | url_encode }}" target="_blank" rel="noopener" aria-label="Deli na LinkedInu"><i class="fab fa-linkedin-in"></i></a>
                             <a href="https://www.instagram.com/?url={{ entry.url | url_encode }}" target="_blank" rel="noopener" aria-label="Deli na Instagramu"><i class="fab fa-instagram"></i></a>
-                            <a href="mailto:?subject={{ entry.blogInfo.naslov | url_encode }}&body={{ entry.url | url_encode }}" aria-label="Deli prek e-pošte"><i class="fal fa-envelope"></i></a>
+                            <a href="mailto:?subject={{ entry.blogInfo.one().naslov | url_encode }}&body={{ entry.url | url_encode }}" aria-label="Deli prek e-pošte"><i class="fal fa-envelope"></i></a>
                         </div>
                     </div>
                 </article>
@@ -114,10 +114,10 @@
                             {% for item in relatedItems %}
                                 {% set itemCategory = item.kategorija.one() %}
                                 <a href="{{ item.url }}" class="related-card">
-                                    <div class="related-image"><img src="{{ item.blogInfo.slika.one().getUrl({ width: 600, format: 'jpg' }) }}" alt="{{ item.blogInfo.naslov }}" loading="lazy"></div>
+                                    <div class="related-image"><img src="{{ item.blogInfo.one().slika.one().getUrl({ width: 600, format: 'jpg' }) }}" alt="{{ item.blogInfo.one().naslov }}" loading="lazy"></div>
                                     <div class="related-body">
                                         {% if itemCategory %}<span class="related-category">{{ itemCategory.title }}</span>{% endif %}
-                                        <div class="related-title">{{ item.blogInfo.naslov }}</div>
+                                        <div class="related-title">{{ item.blogInfo.one().naslov }}</div>
                                     </div>
                                 </a>
                             {% endfor %}
@@ -137,8 +137,8 @@
                     "@type": "WebPage",
                     "@id": {{ entry.url | json_encode | raw }}
                 },
-                "headline": {{ entry.blogInfo.naslov | json_encode | raw }},
-                "description": {{ entry.blogInfo.kratekPovzetek | json_encode | raw }},
+                "headline": {{ entry.blogInfo.one().naslov | json_encode | raw }},
+                "description": {{ entry.blogInfo.one().kratekPovzetek | json_encode | raw }},
                 "image": {{ blogSchemaImage | json_encode | raw }},
                 "datePublished": {{ entry.postDate | date("c") | json_encode | raw }},
                 "dateModified": {{ (entry.dateUpdated ? entry.dateUpdated : entry.postDate) | date("c") | json_encode | raw }},
@@ -160,7 +160,7 @@
             {{ sd.breadcrumb([
                 { name: 'Domov', url: siteUrl },
                 { name: blogsListEntry ? blogsListEntry.title : 'Blog', url: blogsListEntry ? blogsListEntry.url : '/vse-objave' },
-                { name: entry.blogInfo.naslov, url: entry.url }
+                { name: entry.blogInfo.one().naslov, url: entry.url }
             ]) }}
         </div>
 

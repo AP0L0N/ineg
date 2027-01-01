@@ -18,13 +18,13 @@
                         <div class="icon-block icon-block--style-1-v2">
                             <div class="block-content text-left pl-0">
                                 <h3 class="heading heading-5">
-                                    {{ blog.blogInfo.naslov }}
+                                    {{ blog.blogInfo.one().naslov }}
                                 </h3>
                                 <p>
-                                    {% if blog.blogInfo.kratekPovzetek is not empty %}
-                                        {{ blog.blogInfo.kratekPovzetek }}
+                                    {% if blog.blogInfo.one().kratekPovzetek is not empty %}
+                                        {{ blog.blogInfo.one().kratekPovzetek }}
                                     {% else %}
-                                        {{ blog.blogInfo.besedilo | striptags | slice(0,150) ~ "..." }}
+                                        {{ blog.blogInfo.one().besedilo | striptags | slice(0,150) ~ "..." }}
                                     {% endif %}
                                 </p>
                                 <a href="{{ blog.url }}" class="link link-sm mt-3 link-with-circle"><span class="text">{{ "Preberite več" | t }}</span> <span class="circle"><i class="fal fa-angle-right"></i></span></a>

@@ -13,7 +13,7 @@
 #}
 
 {% macro organization() %}
-    {% set info = contactInfo.contactInfo is defined ? contactInfo.contactInfo : null %}
+    {% set info = contactInfo.contactInfo is defined ? contactInfo.contactInfo.one() : null %}
     {% set name = info and info.nazivPodjetja ? info.nazivPodjetja : 'INeG – Inštitut nizkoenergijske gradnje' %}
     {% set address = info and info.naslov ? info.naslov : 'Ropretova cesta 18, 1234 Mengeš' %}
     {% set phone = info and info.telefon ? info.telefon : '+38641661686' %}
@@ -126,7 +126,7 @@
 {% endmacro %}
 
 {% macro localBusiness() %}
-    {% set info = contactInfo.contactInfo is defined ? contactInfo.contactInfo : null %}
+    {% set info = contactInfo.contactInfo is defined ? contactInfo.contactInfo.one() : null %}
     {% set name = info and info.nazivPodjetja ? info.nazivPodjetja : 'INeG – Inštitut nizkoenergijske gradnje' %}
     {% set phone = info and info.telefon ? info.telefon : '+38641661686' %}
     {% set email = info and info.infoEmail ? info.infoEmail : 'info@ineg.si' %}

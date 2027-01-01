@@ -101,7 +101,7 @@
     {% set featuredProjects = craft.entries().section('projekti').orderBy('postDate desc').limit(5).all() %}
     {% set projectItems = [] %}
     {% for p in featuredProjects %}
-        {% set pImage = p.projectInfo.galerijaSlik.one() %}
+        {% set pImage = p.projectInfo.one().galerijaSlik.one() %}
         {% set pCategory = p.kategorija.one() %}
         {% set projectItems = projectItems | merge([{
             image: pImage ? pImage.getUrl('croppedFullModule') : '',

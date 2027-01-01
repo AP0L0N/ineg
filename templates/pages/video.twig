@@ -52,14 +52,14 @@
                                         <div class="col-lg-4">
                                             <div class="block block-image-holder image-animate-wrapper">
                                                 <div class="block-image image-animate--hover">
-                                                    <a href="{{ item.url }}" style="background-image: url({{ item.blogInfo.slika.one().url }})"></a>
+                                                    <a href="{{ item.url }}" style="background-image: url({{ item.blogInfo.one().slika.one().url }})"></a>
                                                 </div>
         
                                                 <div class="pt-4">
                                                     <span class="heading heading-xs text-uppercase strong-300">{{ item.postDate | date("M d, Y") }}</span>
-                                                    <a href="{{ item.url }}" class="heading heading-4 d-block strong-500 mt-1">{{ item.blogInfo.naslov }}</a>
+                                                    <a href="{{ item.url }}" class="heading heading-4 d-block strong-500 mt-1">{{ item.blogInfo.one().naslov }}</a>
                                                     <p class="mt-3">
-                                                        {{ item.blogInfo.kratekPovzetek }}
+                                                        {{ item.blogInfo.one().kratekPovzetek }}
                                                     </p>
                                                 </div>
                                             </div>

@@ -1,7 +1,7 @@
 {#
     Glavni kontaktni modul — kontaktna stran v celoti (2026 redesign)
     Polja bloka (item): image, naslov, podnaslov, opis, customCssClasses
-    Globalni set: contactInfo.contactInfo.* (nazivPodjetja, naslov, infoEmail, telefon, telefon2, googleMapsEmbed)
+    Globalni set: contactInfo.contactInfo.one().* (nazivPodjetja, naslov, infoEmail, telefon, telefon2, googleMapsEmbed)
 
     Opomba: nekatere vsebine (delovni čas, polja obrazca, pogosta vprašanja) še nimajo
     ustreznih CMS polj, zato so v tej predlogi primeroma vpisane statično.
@@ -51,30 +51,30 @@
         <section class="quick-contact">
             <div class="container">
                 <div class="quick-contact-card">
-                    {% if contactInfo.contactInfo.telefon %}
-                        <a href="tel:{{ contactInfo.contactInfo.telefon }}" class="quick-item">
+                    {% if contactInfo.contactInfo.one().telefon %}
+                        <a href="tel:{{ contactInfo.contactInfo.one().telefon }}" class="quick-item">
                             <span class="icon"><i class="fas fa-phone-alt"></i></span>
                             <span class="text">
                                 <span class="label">Pokličite nas</span>
-                                <span class="value">{{ contactInfo.contactInfo.telefon }}</span>
+                                <span class="value">{{ contactInfo.contactInfo.one().telefon }}</span>
                             </span>
                         </a>
                     {% endif %}
-                    {% if contactInfo.contactInfo.infoEmail %}
-                        <a href="mailto:{{ contactInfo.contactInfo.infoEmail }}" class="quick-item">
+                    {% if contactInfo.contactInfo.one().infoEmail %}
+                        <a href="mailto:{{ contactInfo.contactInfo.one().infoEmail }}" class="quick-item">
                             <span class="icon"><i class="fas fa-envelope"></i></span>
                             <span class="text">
                                 <span class="label">Pišite nam</span>
-                                <span class="value">{{ contactInfo.contactInfo.infoEmail }}</span>
+                                <span class="value">{{ contactInfo.contactInfo.one().infoEmail }}</span>
                             </span>
                         </a>
                     {% endif %}
-                    {% if contactInfo.contactInfo.naslov %}
+                    {% if contactInfo.contactInfo.one().naslov %}
                         <a href="https://maps.app.goo.gl/ynR4SBpQZDncNSRQ8" class="quick-item" target="_blank" rel="noopener">
                             <span class="icon"><i class="fas fa-map-marker-alt"></i></span>
                             <span class="text">
                                 <span class="label">Obiščite nas</span>
-                                <span class="value">{{ contactInfo.contactInfo.naslov }}</span>
+                                <span class="value">{{ contactInfo.contactInfo.one().naslov }}</span>
                             </span>
                         </a>
                     {% endif %}
@@ -141,20 +141,20 @@
                 </div>
 
                 <aside class="office-card">
-                    {% if contactInfo.contactInfo.nazivPodjetja %}<h3>{{ contactInfo.contactInfo.nazivPodjetja }}</h3>{% endif %}
+                    {% if contactInfo.contactInfo.one().nazivPodjetja %}<h3>{{ contactInfo.contactInfo.one().nazivPodjetja }}</h3>{% endif %}
                     {% if item.opis %}<p class="office-description">{{ item.opis }}</p>{% endif %}
                     <ul class="office-details">
-                        {% if contactInfo.contactInfo.naslov %}
-                            <li><i class="fal fa-map-marker-alt"></i> <span>{{ contactInfo.contactInfo.naslov }}</span></li>
+                        {% if contactInfo.contactInfo.one().naslov %}
+                            <li><i class="fal fa-map-marker-alt"></i> <span>{{ contactInfo.contactInfo.one().naslov }}</span></li>
                         {% endif %}
-                        {% if contactInfo.contactInfo.infoEmail %}
-                            <li><i class="fal fa-envelope"></i> <a href="mailto:{{ contactInfo.contactInfo.infoEmail }}">{{ contactInfo.contactInfo.infoEmail }}</a></li>
+                        {% if contactInfo.contactInfo.one().infoEmail %}
+                            <li><i class="fal fa-envelope"></i> <a href="mailto:{{ contactInfo.contactInfo.one().infoEmail }}">{{ contactInfo.contactInfo.one().infoEmail }}</a></li>
                         {% endif %}
-                        {% if contactInfo.contactInfo.telefon %}
-                            <li><i class="fal fa-phone"></i> <a href="tel:{{ contactInfo.contactInfo.telefon }}">{{ contactInfo.contactInfo.telefon }}</a></li>
+                        {% if contactInfo.contactInfo.one().telefon %}
+                            <li><i class="fal fa-phone"></i> <a href="tel:{{ contactInfo.contactInfo.one().telefon }}">{{ contactInfo.contactInfo.one().telefon }}</a></li>
                         {% endif %}
-                        {% if contactInfo.contactInfo.telefon2 %}
-                            <li><i class="fal fa-phone"></i> <a href="tel:{{ contactInfo.contactInfo.telefon2 }}">{{ contactInfo.contactInfo.telefon2 }}</a></li>
+                        {% if contactInfo.contactInfo.one().telefon2 %}
+                            <li><i class="fal fa-phone"></i> <a href="tel:{{ contactInfo.contactInfo.one().telefon2 }}">{{ contactInfo.contactInfo.one().telefon2 }}</a></li>
                         {% endif %}
                     </ul>
                     {% include '_includes/contact-people' with { variant: 'dark' } %}
@@ -165,11 +165,11 @@
     </section>
 
     {# ───────────────────── ZEMLJEVID ───────────────────── #}
-    {% if contactInfo.contactInfo.googleMapsEmbed %}
+    {% if contactInfo.contactInfo.one().googleMapsEmbed %}
         <section class="contact-map">
             <div class="container">
                 <div class="map-frame">
-                    {{ contactInfo.contactInfo.googleMapsEmbed | raw }}
+                    {{ contactInfo.contactInfo.one().googleMapsEmbed | raw }}
                 </div>
             </div>
         </section>
@@ -180,10 +180,10 @@
 
 {# ───────────────────── STRUKTURIRANI PODATKI (SEO / AI) ───────────────────── #}
 {% import "helpers/structured-data" as sd %}
-{% set contactName = contactInfo.contactInfo.nazivPodjetja is defined and contactInfo.contactInfo.nazivPodjetja ? contactInfo.contactInfo.nazivPodjetja : 'INeG – Inštitut nizkoenergijske gradnje' %}
-{% set contactPhone = contactInfo.contactInfo.telefon is defined and contactInfo.contactInfo.telefon ? contactInfo.contactInfo.telefon : '+38641661686' %}
-{% set contactEmail = contactInfo.contactInfo.infoEmail is defined and contactInfo.contactInfo.infoEmail ? contactInfo.contactInfo.infoEmail : 'info@ineg.si' %}
-{% set contactAddress = contactInfo.contactInfo.naslov is defined and contactInfo.contactInfo.naslov ? contactInfo.contactInfo.naslov : 'Ropretova cesta 18, 1234 Mengeš' %}
+{% set contactName = contactInfo.contactInfo.one().nazivPodjetja is defined and contactInfo.contactInfo.one().nazivPodjetja ? contactInfo.contactInfo.one().nazivPodjetja : 'INeG – Inštitut nizkoenergijske gradnje' %}
+{% set contactPhone = contactInfo.contactInfo.one().telefon is defined and contactInfo.contactInfo.one().telefon ? contactInfo.contactInfo.one().telefon : '+38641661686' %}
+{% set contactEmail = contactInfo.contactInfo.one().infoEmail is defined and contactInfo.contactInfo.one().infoEmail ? contactInfo.contactInfo.one().infoEmail : 'info@ineg.si' %}
+{% set contactAddress = contactInfo.contactInfo.one().naslov is defined and contactInfo.contactInfo.one().naslov ? contactInfo.contactInfo.one().naslov : 'Ropretova cesta 18, 1234 Mengeš' %}
 <script type="application/ld+json">
 {
     "@context": "https://schema.org",

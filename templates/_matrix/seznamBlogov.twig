@@ -26,11 +26,11 @@
 			{% for item in field.blogs.all() %}
 				<div class="blog-item">
 					<div class="image-wrapper">
-						{% include "helpers/picture" with {desktop: {image: item.blogInfo.slika.one(), width: 800 } } %}
+						{% include "helpers/picture" with {desktop: {image: item.blogInfo.one().slika.one(), width: 800 } } %}
 					</div>
 
 					<div class="content-wrapper">
-						<p>{{ item.blogInfo.kratekPovzetek }}</p>
+						<p>{{ item.blogInfo.one().kratekPovzetek }}</p>
 					</div>
 
 					<a href="{{ item.url }}" class="overlay-link"></a>

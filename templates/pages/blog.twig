@@ -24,16 +24,16 @@
                                     </script>
                                 </div>
                                 <h1 class="heading heading-2 strong-400 text-normal">
-                                    {{ entry.blogInfo.naslov }}
+                                    {{ entry.blogInfo.one().naslov }}
                                 </h1>
                             </div>
 
                             <div class="image-wrapper">
-                                <img src="{{ entry.blogInfo.slika.one().getUrl('blogImage') }}" alt="" role="presentation img-fluid">
+                                <img src="{{ entry.blogInfo.one().slika.one().getUrl('blogImage') }}" alt="" role="presentation img-fluid">
                             </div>
 
                             <div class="block-body block-post-body">
-                                {{ entry.blogInfo.besedilo | raw }}
+                                {{ entry.blogInfo.one().besedilo | raw }}
                             </div>
                         </div>
                     </div>
@@ -56,10 +56,10 @@
                                             {% if item.url != entry.url %}
                                                 <li class="clearfix blog-item-list d-flex justify-content-start w-100 align-items-center">
 
-                                                    <a href="{{ item.url }}" style="background-image: url({{ item.blogInfo.slika.one().getUrl("blogThumbnail") }})" class="post-thumb"></a>
+                                                    <a href="{{ item.url }}" style="background-image: url({{ item.blogInfo.one().slika.one().getUrl("blogThumbnail") }})" class="post-thumb"></a>
 
                                                     <span class="post-entry title">
-                                                        <a href="{{ item.url }}">{{ item.blogInfo.naslov }}</a>
+                                                        <a href="{{ item.url }}">{{ item.blogInfo.one().naslov }}</a>
                                                     </span>
                                                 </li>
                                             {% endif %}

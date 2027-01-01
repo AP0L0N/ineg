@@ -400,7 +400,7 @@
                                     <li>
                                         {% set blog = craft.entries().section('blogs').id(191).one() %}
                                         <a href="{{ blog.url }}">
-                                            <span>{{ blog.blogInfo.naslov }}</span>
+                                            <span>{{ blog.blogInfo.one().naslov }}</span>
                                         </a>
                                     </li>
                                     <li>

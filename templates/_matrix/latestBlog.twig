@@ -32,12 +32,12 @@
                     {% for item in items %}
                         <div class="blog-item">
                             <div class="image-wrapper">
-                                {% include "helpers/picture" with {desktop: {image: item.blogInfo.slika.one(), width: 800 } } %}
+                                {% include "helpers/picture" with {desktop: {image: item.blogInfo.one().slika.one(), width: 800 } } %}
                             </div>
 
                             <div class="content-wrapper">
-                                <p class="title">{{ item.blogInfo.naslov }}</p>
-                                <p class="summary">{{ item.blogInfo.kratekPovzetek }}</p>
+                                <p class="title">{{ item.blogInfo.one().naslov }}</p>
+                                <p class="summary">{{ item.blogInfo.one().kratekPovzetek }}</p>
                             </div>
 
                             <a href="{{ item.url }}" class="overlay-link"></a>

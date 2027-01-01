@@ -4,7 +4,7 @@
     <div class="content-wrapper">
 
         <div class="image-wrapper">
-            <img src="{{ newsletterPopup.vsebina.slika.one().getUrl('newsletterPoupImage') }}" alt="Newsletter banner" class="img-fluid">
+            <img src="{{ newsletterPopup.vsebina.one().slika.one().getUrl('newsletterPoupImage') }}" alt="Newsletter banner" class="img-fluid">
         </div>
 
         <div class="content">            
@@ -18,25 +18,25 @@
             </div>
 
             <div class="incentive">
-                <p class="title">{{ newsletterPopup.vsebina.naslov }}</p>
-                <p class="sub-title">{{ newsletterPopup.vsebina.podnaslov }}</p>
-                <div class="description">{{ newsletterPopup.vsebina.besedilo | raw }}</div>
+                <p class="title">{{ newsletterPopup.vsebina.one().naslov }}</p>
+                <p class="sub-title">{{ newsletterPopup.vsebina.one().podnaslov }}</p>
+                <div class="description">{{ newsletterPopup.vsebina.one().besedilo | raw }}</div>
 
                 <div class="form-wrapper">
                     <form id="newsletterForm" action="/actions/custom-module/newsletter/subscription" method="POST" onsubmit="onNewsletterFormSubmit(event)">                        
-                        <input type="hidden" name="list_id" value="{{ newsletterPopup.vsebina.sendinblueListId }}">
+                        <input type="hidden" name="list_id" value="{{ newsletterPopup.vsebina.one().sendinblueListId }}">
         
                         <div class="input-wrapper">
                             <input type="email" name="email" class="form-control" placeholder="tvoj@email.si" required>
                             <p class="error">Prosimo vpišite vaš e-naslov.</p>
                             <button type="submit">
-                                {{ newsletterPopup.vsebina.napisNaGumbu }}
+                                {{ newsletterPopup.vsebina.one().napisNaGumbu }}
                             </button>
                         </div>
                     </form>
 
                     <div id="thankYou" class="d-none">
-                        <p class="thank-you">{{ newsletterPopup.vsebina.zahvalnoSporocilo }}</p>
+                        <p class="thank-you">{{ newsletterPopup.vsebina.one().zahvalnoSporocilo }}</p>
                         <button class="close-button">Nadaljuj</button>
                     </div>
                 </div>

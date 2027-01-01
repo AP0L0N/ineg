@@ -15,25 +15,25 @@
 
             <div class="cta-actions">
                 <a href="/kontakt" class="btn btn-primary">Kontaktirajte nas</a>
-                {% if contactInfo.contactInfo.telefon %}
-                    <a href="tel:{{ contactInfo.contactInfo.telefon | replace({'(0)': '', ' ': ''}) }}" class="phone-link">
+                {% if contactInfo.contactInfo.one().telefon %}
+                    <a href="tel:{{ contactInfo.contactInfo.one().telefon | replace({'(0)': '', ' ': ''}) }}" class="phone-link">
                         <span class="icon"><i class="fas fa-phone-alt"></i></span>
                         <span class="text">
-                            <span class="label">{{ contactInfo.contactInfo.telefonIme }}</span>
-                            <span class="number">{{ contactInfo.contactInfo.telefon }}</span>
+                            <span class="label">{{ contactInfo.contactInfo.one().telefonIme }}</span>
+                            <span class="number">{{ contactInfo.contactInfo.one().telefon }}</span>
                         </span>
                     </a>
                 {% endif %}
-                {% if contactInfo.contactInfo.telefon2 %}
-                    <a href="tel:{{ contactInfo.contactInfo.telefon2 | replace({'(0)': '', ' ': ''}) }}" class="phone-link">
+                {% if contactInfo.contactInfo.one().telefon2 %}
+                    <a href="tel:{{ contactInfo.contactInfo.one().telefon2 | replace({'(0)': '', ' ': ''}) }}" class="phone-link">
                         <span class="icon"><i class="fas fa-phone-alt"></i></span>
                         <span class="text">
-                            <span class="label">{{ contactInfo.contactInfo.telefon2Ime }}</span>
-                            <span class="number">{{ contactInfo.contactInfo.telefon2 }}</span>
+                            <span class="label">{{ contactInfo.contactInfo.one().telefon2Ime }}</span>
+                            <span class="number">{{ contactInfo.contactInfo.one().telefon2 }}</span>
                         </span>
                     </a>
                 {% endif %}
-                {% if not contactInfo.contactInfo.telefon and not contactInfo.contactInfo.telefon2 %}
+                {% if not contactInfo.contactInfo.one().telefon and not contactInfo.contactInfo.one().telefon2 %}
                     <a href="tel:+38641661686" class="phone-link">
                         <span class="icon"><i class="fas fa-phone-alt"></i></span>
                         <span class="text">

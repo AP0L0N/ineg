@@ -5,14 +5,14 @@
 {% set excludes = ['metadataAndSeo'] %} 
 
 {% block content %} 
-    {% if entry is defined and entry.projectInfo is defined and entry.projectInfo.publicDisplay %}
+    {% if entry is defined and entry.projectInfo is defined and entry.projectInfo.one().publicDisplay %}
 
     <section class="slice sct-color-1">
         <div class="container">
             <div class="row">
                 <div class="col-lg-8">
 
-                    {% for slika in entry.projectInfo.galerijaSlik.all() %}
+                    {% for slika in entry.projectInfo.one().galerijaSlik.all() %}
                     <div class="mb-5">
                         <img src="{{ slika.getUrl("blogImage") }}" class="img-fluid rounded">
                     </div>
@@ -23,11 +23,11 @@
                 <div class="col-lg-4">
 
                     <h3 class="heading heading-lg strong-700 text-capitalize">
-                        {{ entry.projectInfo.nazivProjekta }}
+                        {{ entry.projectInfo.one().nazivProjekta }}
                     </h3>
 
                     <p>
-                        {{ entry.projectInfo.kratekOpis | nl2br }}
+                        {{ entry.projectInfo.one().kratekOpis | nl2br }}
                     </p>
 
                     <hr>
@@ -41,22 +41,22 @@
                         </span>
                     </div>
 
-                    {% if entry.projectInfo.naslov is not empty %}
+                    {% if entry.projectInfo.one().naslov is not empty %}
                     <div class="mb-2">
                         <strong>
                             Naslov:
                         </strong>
                         <span>
-                            {{ entry.projectInfo.naslov }}
+                            {{ entry.projectInfo.one().naslov }}
                         </span>
                     </div>
-                    {% endif %} {% if entry.projectInfo.cena is not empty %}
+                    {% endif %} {% if entry.projectInfo.one().cena is not empty %}
                     <div>
                         <strong>
                             Cena:
                         </strong>
                         <span class="text-primary">
-                            {{ entry.projectInfo.cena }}
+                            {{ entry.projectInfo.one().cena }}
                         </span>
                     </div>
                     {% endif %}

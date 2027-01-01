@@ -92,7 +92,7 @@
                             {% set itemCategory = item.kategorija.one() %}
                             <a href="{{ item.url }}" class="blog-card">
                                 <div class="blog-card-image">
-                                    <img src="{{ item.blogInfo.slika.one().getUrl({ width: 600, format: 'jpg' }) }}" alt="{{ item.blogInfo.naslov }}" loading="lazy">
+                                    <img src="{{ item.blogInfo.one().slika.one().getUrl({ width: 600, format: 'jpg' }) }}" alt="{{ item.blogInfo.one().naslov }}" loading="lazy">
                                 </div>
 
                                 <div class="blog-card-body">
@@ -100,8 +100,8 @@
                                         <span class="blog-card-category">{{ itemCategory.title }}</span>
                                     {% endif %}
                                     <span class="blog-card-date">{{ item.postDate | date("d. m. Y") }}</span>
-                                    <h2 class="blog-card-title">{{ item.blogInfo.naslov }}</h2>
-                                    <p class="blog-card-excerpt">{{ item.blogInfo.kratekPovzetek }}</p>
+                                    <h2 class="blog-card-title">{{ item.blogInfo.one().naslov }}</h2>
+                                    <p class="blog-card-excerpt">{{ item.blogInfo.one().kratekPovzetek }}</p>
                                 </div>
                             </a>
                         {% endfor %}
@@ -143,13 +143,13 @@
     {% import "helpers/structured-data" as sd %}
     {% set blogPosts = [] %}
     {% for item in items %}
-        {% set itemImage = item.blogInfo.slika.one() %}
+        {% set itemImage = item.blogInfo.one().slika.one() %}
         {% set itemCategory = item.kategorija.one() %}
         {% set blogPosts = blogPosts | merge([{
             "@type": "BlogPosting",
             "mainEntityOfPage": { "@type": "WebPage", "@id": item.url },
-            "headline": item.blogInfo.naslov,
-            "description": item.blogInfo.kratekPovzetek,
+            "headline": item.blogInfo.one().naslov,
+            "description": item.blogInfo.one().kratekPovzetek,
             "url": item.url,
             "image": itemImage ? url(itemImage.getUrl('croppedFullModule')) : 'https://ineg.si/assets/images/terase_1.jpg',
             "datePublished": item.postDate | date("c"),

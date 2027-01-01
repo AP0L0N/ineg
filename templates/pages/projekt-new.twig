@@ -10,7 +10,7 @@
 
         {% set projectsListEntry = craft.entries().section('nasiProjekti').one() %}
         {% set categories = entry.kategorija.all() %}
-        {% set images = entry.projectInfo.galerijaSlik.all() %}
+        {% set images = entry.projectInfo.one().galerijaSlik.all() %}
         {% set heroImage = images | first %}
         {% set galleryImages = images %}
 
@@ -41,8 +41,8 @@
                             </div>
                         {% endif %}
                         <h1>{{ entry.title }}</h1>
-                        {% if entry.projectInfo.naslov is not empty %}
-                            <span class="location"><i class="fal fa-map-marker-alt"></i> {{ entry.projectInfo.naslov }}</span>
+                        {% if entry.projectInfo.one().naslov is not empty %}
+                            <span class="location"><i class="fal fa-map-marker-alt"></i> {{ entry.projectInfo.one().naslov }}</span>
                         {% endif %}
                     </div>
                 </div>
@@ -54,29 +54,29 @@
                     <div class="project-layout">
 
                         <div class="project-content">
-                            {% if entry.projectInfo.kratekOpis is not empty %}
-                                <p class="lead">{{ entry.projectInfo.kratekOpis }}</p>
+                            {% if entry.projectInfo.one().kratekOpis is not empty %}
+                                <p class="lead">{{ entry.projectInfo.one().kratekOpis }}</p>
                             {% endif %}
 
-                            {{ entry.projectInfo.besedilo | raw }}
+                            {{ entry.projectInfo.one().besedilo | raw }}
                         </div>
 
                         <aside class="project-sidebar">
                             <h3>Podatki o projektu</h3>
                             <ul class="spec-list">
-                                {% if entry.projectInfo.naslov is not empty %}
-                                    <li><span class="label">Lokacija</span> <span class="value">{{ entry.projectInfo.naslov }}</span></li>
+                                {% if entry.projectInfo.one().naslov is not empty %}
+                                    <li><span class="label">Lokacija</span> <span class="value">{{ entry.projectInfo.one().naslov }}</span></li>
                                 {% endif %}
-                                {% for row in entry.projectInfo.metaPodatki %}
+                                {% for row in entry.projectInfo.one().metaPodatki %}
                                     {% if row.metaTitle is not empty or row.metaValue is not empty %}
                                         <li><span class="label">{{ row.metaTitle }}</span> <span class="value">{{ row.metaValue }}</span></li>
                                     {% endif %}
                                 {% endfor %}
-                                {% if entry.projectInfo.cena is not empty %}
-                                    <li><span class="label">Cena</span> <span class="value">{{ entry.projectInfo.cena }}</span></li>
+                                {% if entry.projectInfo.one().cena is not empty %}
+                                    <li><span class="label">Cena</span> <span class="value">{{ entry.projectInfo.one().cena }}</span></li>
                                 {% endif %}
-                                {% if entry.projectInfo.cenaNaM2 is not empty %}
-                                    <li><span class="label">Cena na m²</span> <span class="value">{{ entry.projectInfo.cenaNaM2 }}</span></li>
+                                {% if entry.projectInfo.one().cenaNaM2 is not empty %}
+                                    <li><span class="label">Cena na m²</span> <span class="value">{{ entry.projectInfo.one().cenaNaM2 }}</span></li>
                                 {% endif %}
                             </ul>
                             <div class="sidebar-cta">
@@ -134,8 +134,8 @@
                     "@id": {{ entry.url | json_encode | raw }}
                 },
                 "name": {{ entry.title | json_encode | raw }},
-                "description": {{ (entry.projectInfo.kratekOpis is not empty ? entry.projectInfo.kratekOpis : entry.title) | json_encode | raw }},
-                "about": {{ (entry.projectInfo.kratekOpis is not empty ? entry.projectInfo.kratekOpis : entry.title) | json_encode | raw }},
+                "description": {{ (entry.projectInfo.one().kratekOpis is not empty ? entry.projectInfo.one().kratekOpis : entry.title) | json_encode | raw }},
+                "about": {{ (entry.projectInfo.one().kratekOpis is not empty ? entry.projectInfo.one().kratekOpis : entry.title) | json_encode | raw }},
                 "datePublished": {{ entry.postDate | date("c") | json_encode | raw }},
                 "creator": {
                     "@type": "HomeAndConstructionBusiness",
@@ -152,7 +152,7 @@
                 },
                 "locationCreated": {
                     "@type": "Place",
-                    "name": {{ (entry.projectInfo.naslov is not empty ? entry.projectInfo.naslov : 'Slovenija') | json_encode | raw }}
+                    "name": {{ (entry.projectInfo.one().naslov is not empty ? entry.projectInfo.one().naslov : 'Slovenija') | json_encode | raw }}
                 },
                 "image": {{ projectImages | json_encode | raw }}
             }

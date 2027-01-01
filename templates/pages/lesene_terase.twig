@@ -26,7 +26,7 @@
                             {% set blog = craft.entries().section('blogs').id(125).one() %}
                             <a href="{{ blog.url }}" class="d-flex justify-content-center align-items-center main-link mt-4">
                                 <span class="text">
-                                    {{ blog.blogInfo.naslov }}
+                                    {{ blog.blogInfo.one().naslov }}
                                 </span>
                                 <span class="button">
                                     <i class="fal fa-angle-right"></i>
@@ -397,13 +397,13 @@
                                     <div class="block-content text-left pl-0">
                                         {% set blog = craft.entries().section('blogs').id(88).one() %}
                                         <h3 class="heading heading-5 strong-600">
-                                            {{ blog.blogInfo.naslov }}
+                                            {{ blog.blogInfo.one().naslov }}
                                         </h3>
                                         <p>
-                                            {% if blog.blogInfo.kratekPovzetek is not empty %}
-                                                {{ blog.blogInfo.kratekPovzetek }}
+                                            {% if blog.blogInfo.one().kratekPovzetek is not empty %}
+                                                {{ blog.blogInfo.one().kratekPovzetek }}
                                             {% else %}
-                                                {{ blog.blogInfo.besedilo | striptags | slice(0,150) ~ "..." }}
+                                                {{ blog.blogInfo.one().besedilo | striptags | slice(0,150) ~ "..." }}
                                             {% endif %}
                                         </p>
                                         <a href="{{ blog.url }}" class="link link-sm mt-3 link-with-circle"><span class="text">Preberite več</span> <span class="circle"><i class="fal fa-angle-right"></i></span></a>
@@ -418,13 +418,13 @@
                                     <div class="block-content text-left pl-0">
                                         {% set blog = craft.entries().section('blogs').id(445).one() %}
                                         <h3 class="heading heading-5 strong-600">
-                                            {{ blog.blogInfo.naslov }}
+                                            {{ blog.blogInfo.one().naslov }}
                                         </h3>
                                         <p>
-                                            {% if blog.blogInfo.kratekPovzetek is not empty %}
-                                                {{ blog.blogInfo.kratekPovzetek }}
+                                            {% if blog.blogInfo.one().kratekPovzetek is not empty %}
+                                                {{ blog.blogInfo.one().kratekPovzetek }}
                                             {% else %}
-                                                {{ blog.blogInfo.besedilo | striptags | slice(0,150) ~ "..." }}
+                                                {{ blog.blogInfo.one().besedilo | striptags | slice(0,150) ~ "..." }}
                                             {% endif %}
                                         </p>
                                         <a href="{{ blog.url }}" class="link link-sm mt-3 link-with-circle"><span class="text">Preberite več</span> <span class="circle"><i class="fal fa-angle-right"></i></span></a>
@@ -439,13 +439,13 @@
                                     <div class="block-content text-left pl-0">
                                         {% set blog = craft.entries().section('blogs').id(98).one() %}
                                         <h3 class="heading heading-5 strong-600">
-                                            {{ blog.blogInfo.naslov }}
+                                            {{ blog.blogInfo.one().naslov }}
                                         </h3>
                                         <p>
-                                            {% if blog.blogInfo.kratekPovzetek is not empty %}
-                                                {{ blog.blogInfo.kratekPovzetek }}
+                                            {% if blog.blogInfo.one().kratekPovzetek is not empty %}
+                                                {{ blog.blogInfo.one().kratekPovzetek }}
                                             {% else %}
-                                                {{ blog.blogInfo.besedilo | striptags | slice(0,150) ~ "..." }}
+                                                {{ blog.blogInfo.one().besedilo | striptags | slice(0,150) ~ "..." }}
                                             {% endif %}
                                         </p>
                                         <a href="{{ blog.url }}" class="link link-sm mt-3 link-with-circle"><span class="text">Preberite več</span> <span class="circle"><i class="fal fa-angle-right"></i></span></a>
@@ -511,7 +511,7 @@
                                         <li>
                                             {% set blog = craft.entries().section('blogs').id(115).one() %}
                                             <a href="{{ blog.url }}" class="link-with-circle">
-                                                <span class="text">{{ blog.blogInfo.naslov }}</span> <span class="circle"><i class="fal fa-angle-right"></i></span>
+                                                <span class="text">{{ blog.blogInfo.one().naslov }}</span> <span class="circle"><i class="fal fa-angle-right"></i></span>
                                             </a>
                                         </li>
                                     </ul>
@@ -542,19 +542,19 @@
                                         <li>
                                             {% set blog = craft.entries().section('blogs').id(435).one() %}
                                             <a href="{{ blog.url }}" class="link-with-circle">
-                                                <span class="text">{{ blog.blogInfo.naslov }}</span> <span class="circle"><i class="fal fa-angle-right"></i></span>
+                                                <span class="text">{{ blog.blogInfo.one().naslov }}</span> <span class="circle"><i class="fal fa-angle-right"></i></span>
                                             </a>
                                         </li>
                                         <li>
                                             {% set blog = craft.entries().section('blogs').id(145).one() %}
                                             <a href="{{ blog.url }}" class="link-with-circle">
-                                                <span class="text">{{ blog.blogInfo.naslov }}</span> <span class="circle"><i class="fal fa-angle-right"></i></span>
+                                                <span class="text">{{ blog.blogInfo.one().naslov }}</span> <span class="circle"><i class="fal fa-angle-right"></i></span>
                                             </a>
                                         </li>
                                         <li>
                                             {% set blog = craft.entries().section('blogs').id(135).one() %}
                                             <a href="{{ blog.url }}" class="link-with-circle">
-                                                <span class="text">{{ blog.blogInfo.naslov }}</span> <span class="circle"><i class="fal fa-angle-right"></i></span>
+                                                <span class="text">{{ blog.blogInfo.one().naslov }}</span> <span class="circle"><i class="fal fa-angle-right"></i></span>
                                             </a>
                                         </li>
                                     </ul>
@@ -587,13 +587,13 @@
                                         <li>
                                             {% set blog = craft.entries().section('blogs').id(191).one() %}
                                             <a href="{{ blog.url }}" class="link-with-circle">
-                                                <span>{{ blog.blogInfo.naslov }}</span> <span class="circle"><i class="fal fa-angle-right"></i></span>
+                                                <span>{{ blog.blogInfo.one().naslov }}</span> <span class="circle"><i class="fal fa-angle-right"></i></span>
                                             </a>
                                         </li>
                                         <li>
                                             {% set blog = craft.entries().section('blogs').id(445).one() %}
                                             <a href="{{ blog.url }}" class="link-with-circle">
-                                                <span class="text">{{ blog.blogInfo.naslov }}</span> <span class="circle"><i class="fal fa-angle-right"></i></span>
+                                                <span class="text">{{ blog.blogInfo.one().naslov }}</span> <span class="circle"><i class="fal fa-angle-right"></i></span>
                                             </a>
                                         </li>
                                     </ul>
@@ -768,7 +768,7 @@
                         <div class="col-12 col-md-10">
                             {% set blog = craft.entries().section('blogs').id(78).one() %}
                             <h2 class="heading-5 line-height-1_8 animated d-flex justify-content-center align-items-center" data-animation-in="fadeIn" data-animation-delay="400">
-                                <span class="mr-4">{{ blog.blogInfo.naslov }}</span>
+                                <span class="mr-4">{{ blog.blogInfo.one().naslov }}</span>
                                 <a href="{{ blog.url }}" target="_blank" class="btn btn-styled btn-base-3 btn-circle btn-shadow px-4 py-2 c-white">Preberite si več</a>
                             </h2>
                         </div>
@@ -799,13 +799,13 @@
                                     <div class="block-content text-left pl-0">
                                         {% set blog = craft.entries().section('blogs').id(41).one() %}
                                         <h3 class="heading heading-5 strong-600">
-                                            {{ blog.blogInfo.naslov }}
+                                            {{ blog.blogInfo.one().naslov }}
                                         </h3>
                                         <p>
-                                            {% if blog.blogInfo.kratekPovzetek is not empty %}
-                                                {{ blog.blogInfo.kratekPovzetek }}
+                                            {% if blog.blogInfo.one().kratekPovzetek is not empty %}
+                                                {{ blog.blogInfo.one().kratekPovzetek }}
                                             {% else %}
-                                                {{ blog.blogInfo.besedilo | striptags | slice(0,150) ~ "..." }}
+                                                {{ blog.blogInfo.one().besedilo | striptags | slice(0,150) ~ "..." }}
                                             {% endif %}
                                         </p>
                                         <a href="{{ blog.url }}" class="link link-sm mt-3 link-with-circle"><span class="text">Preberite več</span> <span class="circle"><i class="fal fa-angle-right"></i></span></a>
@@ -820,13 +820,13 @@
                                     <div class="block-content text-left pl-0">
                                         {% set blog = craft.entries().section('blogs').id(58).one() %}
                                         <h3 class="heading heading-5 strong-600">
-                                            {{ blog.blogInfo.naslov }}
+                                            {{ blog.blogInfo.one().naslov }}
                                         </h3>
                                         <p>
-                                            {% if blog.blogInfo.kratekPovzetek is not empty %}
-                                                {{ blog.blogInfo.kratekPovzetek }}
+                                            {% if blog.blogInfo.one().kratekPovzetek is not empty %}
+                                                {{ blog.blogInfo.one().kratekPovzetek }}
                                             {% else %}
-                                                {{ blog.blogInfo.besedilo | striptags | slice(0,150) ~ "..." }}
+                                                {{ blog.blogInfo.one().besedilo | striptags | slice(0,150) ~ "..." }}
                                             {% endif %}
                                         </p>
                                         <a href="{{ blog.url }}" class="link link-sm mt-3 link-with-circle"><span class="text">Preberite več</span> <span class="circle"><i class="fal fa-angle-right"></i></span></a>
@@ -841,13 +841,13 @@
                                     <div class="block-content text-left pl-0">
                                         {% set blog = craft.entries().section('blogs').id(68).one() %}
                                         <h3 class="heading heading-5 strong-600">
-                                            {{ blog.blogInfo.naslov }}
+                                            {{ blog.blogInfo.one().naslov }}
                                         </h3>
                                         <p>
-                                            {% if blog.blogInfo.kratekPovzetek is not empty %}
-                                                {{ blog.blogInfo.kratekPovzetek }}
+                                            {% if blog.blogInfo.one().kratekPovzetek is not empty %}
+                                                {{ blog.blogInfo.one().kratekPovzetek }}
                                             {% else %}
-                                                {{ blog.blogInfo.besedilo | striptags | slice(0,150) ~ "..." }}
+                                                {{ blog.blogInfo.one().besedilo | striptags | slice(0,150) ~ "..." }}
                                             {% endif %}
                                         </p>
                                         <a href="{{ blog.url }}" class="link link-sm mt-3 link-with-circle"><span class="text">Preberite več</span> <span class="circle"><i class="fal fa-angle-right"></i></span></a>

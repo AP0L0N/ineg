@@ -40,13 +40,13 @@
     {% if entry is defined %}
         {% set childEntries = entry.children().all() %}
         {% for child in childEntries %}
-            {% set childImage = child.projectInfo.galerijaSlik.one() %}
+            {% set childImage = child.projectInfo.one().galerijaSlik.one() %}
             {% set projectSchemas = projectSchemas | merge([{
                 "@type": "CreativeWork",
                 "name": child.title,
                 "url": child.url,
                 "image": childImage ? url(childImage.getUrl('full')) : 'https://ineg.si/assets/images/terase_1.jpg',
-                "description": child.projectInfo.kratekOpis is defined and child.projectInfo.kratekOpis ? child.projectInfo.kratekOpis : child.title
+                "description": child.projectInfo.one().kratekOpis is defined and child.projectInfo.one().kratekOpis ? child.projectInfo.one().kratekOpis : child.title
             }]) %}
         {% endfor %}
     {% endif %}

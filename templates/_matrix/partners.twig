@@ -6,12 +6,12 @@
         <div class="swiper-wrapper">
             {% for item in partners %}
                 <div class="swiper-slide">
-                    {% if item.partnerInfo.partnerUrl is not empty %}
-                        <a href="{{ item.partnerInfo.partnerUrl }}" target="_blank">
-                            {% include "helpers/picture" with {desktop: {image: item.partnerInfo.logo.one(), width: 175 } } %}
+                    {% if item.partnerInfo.one().partnerUrl is not empty %}
+                        <a href="{{ item.partnerInfo.one().partnerUrl }}" target="_blank">
+                            {% include "helpers/picture" with {desktop: {image: item.partnerInfo.one().logo.one(), width: 175 } } %}
                         </a>
                     {% else %}
-                        {% include "helpers/picture" with {desktop: {image: item.partnerInfo.logo.one(), width: 175 } } %}
+                        {% include "helpers/picture" with {desktop: {image: item.partnerInfo.one().logo.one(), width: 175 } } %}
                     {% endif %}
                 </div>
             {% endfor %}
