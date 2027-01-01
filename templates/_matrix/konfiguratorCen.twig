@@ -184,7 +184,7 @@
                 "storitev": s.povezanaStoritev.one(),
 	            "nazivStoritve": s.nazivStoritve,
 	            "cenaDelo": s.cenaDelo,
-	            "postavke": s.postavke.all()
+	            "postavke": s.postavke.all() | map(p => p.toArray() | merge({'postavke': p.postavke}))
             }) | json_encode | raw }};
 
 			console.log('this.services[0].postavke[0] >>', this.services[0].postavke[0].postavke);
