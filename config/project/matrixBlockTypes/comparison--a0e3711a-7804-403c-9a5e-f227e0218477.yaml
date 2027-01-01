@@ -3,52 +3,63 @@ fieldLayouts:
   785fc2db-800c-486b-92db-876d2da75fdd:
     tabs:
       -
+        elementCondition: null
         elements:
           -
+            elementCondition: null
             fieldUid: 1e1e02a5-ce5e-40b2-a558-5318f7097dbc # Naziv
             instructions: null
             label: null
             required: true
             tip: null
             type: craft\fieldlayoutelements\CustomField
+            uid: 5406346c-24e2-4790-a197-b0d239dd13e8
+            userCondition: null
             warning: null
             width: 100
           -
+            elementCondition: null
             fieldUid: a7e8c4ad-6c0e-44b8-8d7c-65576e4e0b6f # Primerjave
             instructions: null
             label: null
             required: true
             tip: null
             type: craft\fieldlayoutelements\CustomField
+            uid: 0c5b93a6-7e1c-47e2-8797-eea1640cd8de
+            userCondition: null
             warning: null
             width: 100
           -
+            elementCondition: null
             fieldUid: e749d307-f528-48d5-8c6b-a3912b03c9f9 # Nastavitve
             instructions: null
             label: null
             required: true
             tip: null
             type: craft\fieldlayoutelements\CustomField
+            uid: 70fee124-6691-405a-a999-490b41742052
+            userCondition: null
             warning: null
             width: 100
         name: Content
-        sortOrder: 1
+        uid: 7ab544ca-4d0a-4722-ae58-150620ef83f0
+        userCondition: null
 fields:
   1e1e02a5-ce5e-40b2-a558-5318f7097dbc: # Naziv
     columnSuffix: null
     contentColumnType: text
     fieldGroup: null
     handle: heading
-    instructions: ''
+    instructions: null
     name: Naziv
     searchable: false
     settings:
       byteLimit: null
       charLimit: null
-      code: ''
+      code: false
       columnType: null
-      initialRows: '2'
-      multiline: '1'
+      initialRows: 2
+      multiline: true
       placeholder: null
       uiMode: normal
     translationKeyFormat: null
@@ -59,10 +70,12 @@ fields:
     contentColumnType: string
     fieldGroup: null
     handle: comparison
-    instructions: ''
+    instructions: null
     name: Primerjave
     searchable: false
     settings:
+      blockTypeFields: 0
+      changedFieldIndicator: null
       columns:
         __assoc__:
           -
@@ -102,13 +115,12 @@ fields:
                   - ''
       contentTable: '{{%stc_12_comparison}}'
       fieldLayout: matrix
-      maxRows: ''
-      minRows: ''
-      placeholderKey: null
+      maxRows: null
+      minRows: null
       propagationKeyFormat: null
       propagationMethod: all
-      selectionLabel: ''
-      staticField: ''
+      selectionLabel: null
+      staticField: null
     translationKeyFormat: null
     translationMethod: site
     type: verbb\supertable\fields\SuperTableField
@@ -117,10 +129,12 @@ fields:
     contentColumnType: string
     fieldGroup: null
     handle: options
-    instructions: ''
+    instructions: null
     name: Nastavitve
     searchable: false
     settings:
+      blockTypeFields: 0
+      changedFieldIndicator: null
       columns:
         __assoc__:
           -
@@ -132,13 +146,12 @@ fields:
                   - ''
       contentTable: '{{%stc_12_options}}'
       fieldLayout: table
-      maxRows: ''
-      minRows: ''
-      placeholderKey: null
+      maxRows: null
+      minRows: null
       propagationKeyFormat: null
       propagationMethod: all
-      selectionLabel: ''
-      staticField: '1'
+      selectionLabel: null
+      staticField: true
     translationKeyFormat: null
     translationMethod: site
     type: verbb\supertable\fields\SuperTableField

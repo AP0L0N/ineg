@@ -2,13 +2,13 @@ columnSuffix: null
 contentColumnType: string
 fieldGroup: d1d7f658-1dde-4d5b-a2d7-b63ef7696221 # Blocks
 handle: buildingBlocks
-instructions: ''
+instructions: null
 name: 'Building blocks'
 searchable: true
 settings:
   contentTable: '{{%matrixcontent_buildingblocks}}'
-  maxBlocks: ''
-  minBlocks: ''
+  maxBlocks: null
+  minBlocks: null
   propagationKeyFormat: null
   propagationMethod: all
 translationKeyFormat: null

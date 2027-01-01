@@ -2,7 +2,7 @@ handle: mainNavigation
 instructions: ''
 maxNodes: ''
 name: Navigacija
-propagateNodes: false
+propagationMethod: none
 sortOrder: 1
 structure:
   maxLevels: '1'

@@ -3,43 +3,51 @@ fieldLayouts:
   b461332f-6ec4-4cc5-99d0-5654e2a4e31d:
     tabs:
       -
+        elementCondition: null
         elements:
           -
+            elementCondition: null
             fieldUid: f0d275d4-d385-4390-92ae-1f8b572cd2a5 # Heading
             instructions: null
             label: null
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
+            uid: 63621e73-080c-4ea1-a87b-3a0e4c3b615d
+            userCondition: null
             warning: null
             width: 100
           -
+            elementCondition: null
             fieldUid: cb7955f0-171e-4149-b862-25a3357b6337 # Heading highlight
             instructions: null
             label: null
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
+            uid: b1459f92-2d39-448a-bf8b-0288253b59bf
+            userCondition: null
             warning: null
             width: 100
         name: Content
-        sortOrder: 1
+        uid: a73f6915-8787-4655-8739-31dc91149cd2
+        userCondition: null
 fields:
   cb7955f0-171e-4149-b862-25a3357b6337: # Heading highlight
     columnSuffix: rzaifaet
     contentColumnType: text
     fieldGroup: null
     handle: headingHighlight
-    instructions: ''
+    instructions: null
     name: 'Heading highlight'
     searchable: false
     settings:
       byteLimit: null
       charLimit: null
-      code: ''
+      code: false
       columnType: null
-      initialRows: '4'
-      multiline: ''
+      initialRows: 4
+      multiline: false
       placeholder: null
       uiMode: normal
     translationKeyFormat: null
@@ -50,16 +58,16 @@ fields:
     contentColumnType: text
     fieldGroup: null
     handle: heading
-    instructions: ''
+    instructions: null
     name: Heading
     searchable: false
     settings:
       byteLimit: null
       charLimit: null
-      code: ''
+      code: false
       columnType: null
-      initialRows: '4'
-      multiline: ''
+      initialRows: 4
+      multiline: false
       placeholder: null
       uiMode: normal
     translationKeyFormat: null

@@ -2,6 +2,7 @@ fieldLayouts:
   2d0d396a-fd82-4e7d-b67b-12bc0f9fd298:
     tabs:
       -
+        elementCondition: null
         elements:
           -
             autocapitalize: true
@@ -9,7 +10,9 @@ fieldLayouts:
             autocorrect: true
             class: null
             disabled: false
+            elementCondition: null
             id: null
+            inputType: null
             instructions: null
             label: null
             max: null
@@ -23,37 +26,51 @@ fieldLayouts:
             step: null
             tip: null
             title: null
-            type: craft\fieldlayoutelements\EntryTitleField
+            type: craft\fieldlayoutelements\entries\EntryTitleField
+            uid: b07c6345-b7f7-4d9a-8731-d8dae8adb5bd
+            userCondition: null
             warning: null
             width: 100
           -
+            elementCondition: null
             fieldUid: 56976fc8-b729-4b9b-bb45-d97776945165 # Building blocks
             instructions: null
             label: null
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
+            uid: 277ee1c9-ab14-4123-bd12-a839942138b9
+            userCondition: null
             warning: null
             width: 100
         name: Content
-        sortOrder: 1
+        uid: a4385a8c-581d-434b-b9a0-c47d311e2216
+        userCondition: null
       -
+        elementCondition: null
         elements:
           -
+            elementCondition: null
             fieldUid: 9f759111-b98e-458e-ae32-997bdd29c8d5 # SEO
             instructions: null
             label: null
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
+            uid: a0b6fa0e-a2cb-4018-bec3-69c698bd04e2
+            userCondition: null
             warning: null
             width: 100
         name: SEO
-        sortOrder: 2
+        uid: c215a58d-9e5f-40d8-8bd8-f353e1a30f14
+        userCondition: null
 handle: vrtneHiskeInLope
 hasTitleField: false
 name: 'Vrtne hiške in nadstreški'
 section: 8f854904-9811-4d3b-91c2-425844259b52 # Vrtne hiške in nadstreški
+showStatusField: true
+slugTranslationKeyFormat: null
+slugTranslationMethod: site
 sortOrder: 1
 titleFormat: '{section.name|raw}'
 titleTranslationKeyFormat: null

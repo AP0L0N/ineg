@@ -2,14 +2,18 @@ fieldLayouts:
   9a652d62-9240-4a78-b06e-98adc385cc0e:
     tabs:
       -
+        elementCondition: null
         elements:
           -
+            elementCondition: null
             fieldUid: d0018b08-78f1-4774-b4c9-0d109dc99f9f # Example - badge
             instructions: null
             label: null
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
+            uid: b78bbac7-5bbf-4ae5-acdf-9f923999af7a
+            userCondition: null
             warning: null
             width: 100
           -
@@ -18,7 +22,9 @@ fieldLayouts:
             autocorrect: true
             class: null
             disabled: false
+            elementCondition: null
             id: null
+            inputType: null
             instructions: null
             label: null
             max: null
@@ -32,60 +38,81 @@ fieldLayouts:
             step: null
             tip: null
             title: null
-            type: craft\fieldlayoutelements\EntryTitleField
+            type: craft\fieldlayoutelements\entries\EntryTitleField
+            uid: 87de4167-b70b-4d0e-aba6-31a201d0ad04
+            userCondition: null
             warning: null
             width: 100
           -
+            elementCondition: null
             fieldUid: aabd0ce8-46b3-4024-9c42-23f6f496af73 # Example - description
             instructions: null
             label: null
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
+            uid: a03e89ef-081e-42d3-968d-c3f5f79d0514
+            userCondition: null
             warning: null
             width: 100
           -
+            elementCondition: null
             fieldUid: 55479512-70b9-4795-8983-b8069f9647eb # Example - images
             instructions: null
             label: null
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
+            uid: 71686bd7-4710-44d8-905e-f6901d166218
+            userCondition: null
             warning: null
             width: 100
           -
+            elementCondition: null
             fieldUid: 976f6cf3-1cd5-413d-b4fd-c28f2e9458c3 # Example - specs
             instructions: null
             label: null
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
+            uid: 22748eb5-d79d-4bd8-a215-c374746baff5
+            userCondition: null
             warning: null
             width: 100
           -
+            elementCondition: null
             fieldUid: de366bcb-5537-4935-94b2-81f703aafc37 # Example - price (m²)
             instructions: null
             label: null
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
+            uid: f35572d4-6e3b-447d-9a75-784aef99881d
+            userCondition: null
             warning: null
             width: 100
           -
+            elementCondition: null
             fieldUid: 6407d505-73e9-4cc5-a78e-aaf561fe48fa # Example - price (including VAT)
             instructions: null
             label: null
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
+            uid: 82b1390e-24b6-41d9-a027-7f78c0accb28
+            userCondition: null
             warning: null
             width: 100
         name: Content
-        sortOrder: 1
+        uid: 017459be-be38-431f-beaa-fe5b8d7b5351
+        userCondition: null
 handle: default
 hasTitleField: true
 name: Default
 section: ac661d33-3dd7-4d7d-a3f6-b5329df8584f # Examples
+showStatusField: true
+slugTranslationKeyFormat: null
+slugTranslationMethod: site
 sortOrder: 1
 titleFormat: null
 titleTranslationKeyFormat: null

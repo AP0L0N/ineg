@@ -1,3 +1,4 @@
+fill: null
 format: jpg
 handle: newsletterPoupImage
 height: 550
@@ -6,4 +7,5 @@ mode: crop
 name: 'Newsletter poup image'
 position: center-center
 quality: 82
+upscale: true
 width: 1140

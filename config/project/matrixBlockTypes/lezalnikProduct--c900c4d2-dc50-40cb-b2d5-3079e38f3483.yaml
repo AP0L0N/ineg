@@ -3,115 +3,98 @@ fieldLayouts:
   d48853bb-1766-4acd-a3d8-b0139e4009ad:
     tabs:
       -
+        elementCondition: null
         elements:
           -
+            elementCondition: null
             fieldUid: 16c4d8b9-bac1-4116-bbf1-b4ae6f82374b # Naslov
             instructions: null
             label: null
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
+            uid: 586c8038-be51-4fd9-aa1b-305e0f14d449
+            userCondition: null
             warning: null
             width: 100
           -
+            elementCondition: null
             fieldUid: 99ba8f5e-2f43-4a3e-95bd-ac7edd8744b3 # Opis
             instructions: null
             label: null
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
+            uid: 63d61d6f-e4b9-4155-9826-61761dfb4a35
+            userCondition: null
             warning: null
             width: 100
           -
+            elementCondition: null
             fieldUid: 51730284-bffb-4bea-8529-2d72568a3472 # Slike
             instructions: null
             label: null
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
+            uid: 8dc9221f-966c-4805-a4ad-397f693b1fde
+            userCondition: null
             warning: null
             width: 100
           -
+            elementCondition: null
             fieldUid: b8850d51-2c80-455a-bd80-2552060f6093 # Cena
             instructions: null
             label: null
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
+            uid: 8271f0a5-1f13-4760-99d8-5c408787898a
+            userCondition: null
             warning: null
             width: 50
           -
+            elementCondition: null
             fieldUid: afe7832e-9601-4e50-a34d-049774db5b32 # Specifikacije
             instructions: null
             label: null
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
+            uid: 7b5c0227-9389-44fa-8936-3f0888282fba
+            userCondition: null
             warning: null
             width: 50
         name: Content
-        sortOrder: 1
+        uid: 5e6c2cd9-595b-49fd-9a7c-eae3c6148f93
+        userCondition: null
 fields:
   16c4d8b9-bac1-4116-bbf1-b4ae6f82374b: # Naslov
     columnSuffix: kqwmnepz
     contentColumnType: text
     fieldGroup: null
     handle: heading
-    instructions: ''
+    instructions: null
     name: Naslov
     searchable: true
     settings:
       byteLimit: null
       charLimit: null
-      code: ''
+      code: false
       columnType: null
-      initialRows: '2'
-      multiline: ''
+      initialRows: 2
+      multiline: false
       placeholder: null
       uiMode: normal
     translationKeyFormat: null
     translationMethod: none
     type: craft\fields\PlainText
-  51730284-bffb-4bea-8529-2d72568a3472: # Slike
-    columnSuffix: null
-    contentColumnType: string
-    fieldGroup: null
-    handle: images
-    instructions: ''
-    name: Slike
-    searchable: false
-    settings:
-      allowSelfRelations: false
-      allowUploads: true
-      allowedKinds:
-        - image
-      defaultUploadLocationSource: 'volume:840e2501-1cc7-4112-ac2f-5ef95840022c' # Images
-      defaultUploadLocationSubpath: lezalnik
-      limit: ''
-      localizeRelations: false
-      previewMode: full
-      restrictFiles: '1'
-      selectionLabel: ''
-      showSiteMenu: true
-      showUnpermittedFiles: false
-      showUnpermittedVolumes: false
-      singleUploadLocationSource: 'volume:840e2501-1cc7-4112-ac2f-5ef95840022c' # Images
-      singleUploadLocationSubpath: lezalnik
-      source: null
-      sources: '*'
-      targetSiteId: null
-      useSingleFolder: true
-      validateRelatedElements: false
-      viewMode: large
-    translationKeyFormat: null
-    translationMethod: site
-    type: craft\fields\Assets
   99ba8f5e-2f43-4a3e-95bd-ac7edd8744b3: # Opis
     columnSuffix: rtyuioas
     contentColumnType: text
     fieldGroup: null
     handle: description
-    instructions: ''
+    instructions: null
     name: Opis
     searchable: true
     settings:
@@ -121,19 +104,57 @@ fields:
       configSelectionMode: choose
       defaultTransform: ''
       manualConfig: ''
-      purifierConfig: ''
-      purifyHtml: '1'
+      purifierConfig: null
+      purifyHtml: true
       redactorConfig: Standard.json
-      removeEmptyTags: '1'
-      removeInlineStyles: '1'
-      removeNbsp: '1'
-      showHtmlButtonForNonAdmins: ''
+      removeEmptyTags: true
+      removeInlineStyles: true
+      removeNbsp: true
+      showHtmlButtonForNonAdmins: false
       showUnpermittedFiles: false
       showUnpermittedVolumes: false
       uiMode: enlarged
     translationKeyFormat: null
     translationMethod: none
     type: craft\redactor\Field
+  51730284-bffb-4bea-8529-2d72568a3472: # Slike
+    columnSuffix: null
+    contentColumnType: string
+    fieldGroup: null
+    handle: images
+    instructions: null
+    name: Slike
+    searchable: false
+    settings:
+      allowSelfRelations: false
+      allowSubfolders: false
+      allowUploads: true
+      allowedKinds:
+        - image
+      branchLimit: null
+      defaultUploadLocationSource: 'volume:840e2501-1cc7-4112-ac2f-5ef95840022c' # Images
+      defaultUploadLocationSubpath: lezalnik
+      localizeRelations: false
+      maintainHierarchy: false
+      maxRelations: null
+      minRelations: null
+      previewMode: full
+      restrictFiles: true
+      restrictLocation: true
+      restrictedDefaultUploadSubpath: null
+      restrictedLocationSource: 'volume:840e2501-1cc7-4112-ac2f-5ef95840022c' # Images
+      restrictedLocationSubpath: lezalnik
+      selectionLabel: null
+      showSiteMenu: true
+      showUnpermittedFiles: false
+      showUnpermittedVolumes: false
+      sources: '*'
+      targetSiteId: null
+      validateRelatedElements: false
+      viewMode: large
+    translationKeyFormat: null
+    translationMethod: site
+    type: craft\fields\Assets
   afe7832e-9601-4e50-a34d-049774db5b32: # Specifikacije
     columnSuffix: asdfghjk
     contentColumnType: text
@@ -145,10 +166,10 @@ fields:
     settings:
       byteLimit: null
       charLimit: null
-      code: ''
+      code: false
       columnType: null
-      initialRows: '6'
-      multiline: '1'
+      initialRows: 6
+      multiline: true
       placeholder: null
       uiMode: normal
     translationKeyFormat: null
@@ -165,10 +186,10 @@ fields:
     settings:
       byteLimit: null
       charLimit: null
-      code: ''
+      code: false
       columnType: null
-      initialRows: '4'
-      multiline: ''
+      initialRows: 4
+      multiline: false
       placeholder: null
       uiMode: normal
     translationKeyFormat: null

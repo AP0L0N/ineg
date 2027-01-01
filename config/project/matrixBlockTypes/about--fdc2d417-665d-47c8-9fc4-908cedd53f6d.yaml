@@ -3,28 +3,35 @@ fieldLayouts:
   37c7c6ac-0a71-46bb-8b40-07cb1ca781cf:
     tabs:
       -
+        elementCondition: null
         elements:
           -
+            elementCondition: null
             fieldUid: a0640ab6-84be-4825-aa1a-35d89b8a7b90 # O inštitutu
             instructions: null
             label: null
             required: true
             tip: null
             type: craft\fieldlayoutelements\CustomField
+            uid: 90e34dfd-237f-4f5c-894c-d770331a7c35
+            userCondition: null
             warning: null
             width: 100
         name: Content
-        sortOrder: 1
+        uid: 256cc883-e4b4-452b-85bf-c44c1e564504
+        userCondition: null
 fields:
   a0640ab6-84be-4825-aa1a-35d89b8a7b90: # O inštitutu
     columnSuffix: null
     contentColumnType: string
     fieldGroup: null
     handle: about
-    instructions: ''
+    instructions: null
     name: 'O inštitutu'
     searchable: false
     settings:
+      blockTypeFields: 0
+      changedFieldIndicator: null
       columns:
         __assoc__:
           -
@@ -50,13 +57,12 @@ fields:
                   - ''
       contentTable: '{{%stc_18_about}}'
       fieldLayout: matrix
-      maxRows: ''
-      minRows: ''
-      placeholderKey: null
+      maxRows: null
+      minRows: null
       propagationKeyFormat: null
       propagationMethod: all
-      selectionLabel: ''
-      staticField: '1'
+      selectionLabel: null
+      staticField: true
     translationKeyFormat: null
     translationMethod: site
     type: verbb\supertable\fields\SuperTableField

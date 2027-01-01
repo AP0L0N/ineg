@@ -2,27 +2,35 @@ fieldLayouts:
   109e0600-8805-429c-b315-c370baa5f831:
     tabs:
       -
+        elementCondition: null
         elements:
           -
+            elementCondition: null
             fieldUid: 784e228e-9710-46ee-a8e8-81b1e07b4a01 # Naslov
             instructions: null
             label: null
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
+            uid: e5b554a8-6a91-4ee7-a168-5ed02b64458c
+            userCondition: null
             warning: null
             width: 100
           -
+            elementCondition: null
             fieldUid: 498470cf-a1e2-4f41-94d0-e5ac65f3b3fa # Opis
             instructions: null
             label: null
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
+            uid: 8f5e26ab-492d-45d3-a526-838520a5eb58
+            userCondition: null
             warning: null
             width: 100
         name: 'Tab 1'
-        sortOrder: 1
+        uid: 64caa4a9-2465-4169-8de5-c2058c5f8f1c
+        userCondition: null
 handle: cookiesBanner
 name: 'Cookies banner'
 sortOrder: 4

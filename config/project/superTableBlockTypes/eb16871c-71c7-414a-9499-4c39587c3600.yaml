@@ -1,99 +1,126 @@
+changedFieldIndicator: null
 field: 8b693f15-2c19-4ee8-aee2-63760a7a71cb # Project info
 fieldLayouts:
   124f3b09-cd21-4b34-8864-518f6b77da87:
     tabs:
       -
+        elementCondition: null
         elements:
           -
+            elementCondition: null
             fieldUid: 1cc578ce-1bdc-4a2f-bedc-bddf160f0f71 # Naziv projekta
             instructions: null
             label: null
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
+            uid: 1ffe8690-11c6-48b1-8324-fc61b457e1e5
+            userCondition: null
             warning: null
             width: 100
           -
+            elementCondition: null
             fieldUid: fae29ee3-847e-45f1-8210-7fc11d40ed31 # Opis
             instructions: null
             label: null
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
+            uid: 50f861d6-f980-405d-8382-bf8b4b552920
+            userCondition: null
             warning: null
             width: 100
           -
+            elementCondition: null
             fieldUid: 141b5a28-695a-47e8-9cee-2b03ee4cda42 # Naslov (lokacija)
             instructions: null
             label: null
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
+            uid: 67041e69-6604-4b2b-8d15-5d486b08446c
+            userCondition: null
             warning: null
             width: 100
           -
+            elementCondition: null
             fieldUid: 03275503-e4f2-4ecf-8213-a4c7721768ad # Meta podatki
             instructions: null
             label: null
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
+            uid: 284b7363-52c4-4dce-9565-e55d4fff2417
+            userCondition: null
             warning: null
             width: 100
           -
+            elementCondition: null
             fieldUid: 22bdda27-7218-4b53-8731-2baa65201af4 # Cena projekta
             instructions: null
             label: null
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
+            uid: 7f695afd-bfb6-4cfe-ab36-16a3f5a25c50
+            userCondition: null
             warning: null
             width: 100
           -
+            elementCondition: null
             fieldUid: c45a6bf5-2ad8-462a-b1cb-b95293cafb33 # Cena na m2
             instructions: null
             label: null
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
+            uid: e83c1826-3ac9-4bc8-ba6a-05c58568754d
+            userCondition: null
             warning: null
             width: 100
           -
+            elementCondition: null
             fieldUid: 06d51d8a-2795-492c-8e5a-e905f8b52c78 # Galerija slik
             instructions: null
             label: null
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
+            uid: ccee8d26-ee8f-41b0-90c4-1326e2bab9c7
+            userCondition: null
             warning: null
             width: 100
           -
+            elementCondition: null
             fieldUid: f0999844-d54a-4204-91b3-a5a266377210 # Besedilo
             instructions: null
             label: null
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
+            uid: 86a6b301-fe29-4ccd-b486-9cdebe41b32b
+            userCondition: null
             warning: null
             width: 100
         name: Content
-        sortOrder: 1
+        uid: 0893a573-01ad-4c91-8be0-9449979cfc9b
+        userCondition: null
 fields:
   1cc578ce-1bdc-4a2f-bedc-bddf160f0f71: # Naziv projekta
     columnSuffix: null
     contentColumnType: text
     fieldGroup: null
     handle: nazivProjekta
-    instructions: ''
+    instructions: null
     name: 'Naziv projekta'
     searchable: true
     settings:
       byteLimit: null
       charLimit: null
-      code: ''
+      code: false
       columnType: null
-      initialRows: '4'
-      multiline: ''
+      initialRows: 4
+      multiline: false
       placeholder: null
       uiMode: normal
     translationKeyFormat: null
@@ -104,30 +131,34 @@ fields:
     contentColumnType: string
     fieldGroup: null
     handle: galerijaSlik
-    instructions: ''
+    instructions: null
     name: 'Galerija slik'
     searchable: true
     settings:
       allowSelfRelations: false
+      allowSubfolders: false
       allowUploads: true
       allowedKinds:
         - image
+      branchLimit: null
       defaultUploadLocationSource: 'volume:840e2501-1cc7-4112-ac2f-5ef95840022c' # Images
-      defaultUploadLocationSubpath: ''
-      limit: ''
+      defaultUploadLocationSubpath: null
       localizeRelations: false
+      maintainHierarchy: false
+      maxRelations: null
+      minRelations: null
       previewMode: full
-      restrictFiles: '1'
-      selectionLabel: ''
+      restrictFiles: true
+      restrictLocation: true
+      restrictedDefaultUploadSubpath: null
+      restrictedLocationSource: 'volume:840e2501-1cc7-4112-ac2f-5ef95840022c' # Images
+      restrictedLocationSubpath: null
+      selectionLabel: null
       showSiteMenu: true
       showUnpermittedFiles: false
       showUnpermittedVolumes: false
-      singleUploadLocationSource: 'volume:840e2501-1cc7-4112-ac2f-5ef95840022c' # Images
-      singleUploadLocationSubpath: ''
-      source: null
       sources: '*'
       targetSiteId: null
-      useSingleFolder: true
       validateRelatedElements: false
       viewMode: list
     translationKeyFormat: null
@@ -138,16 +169,16 @@ fields:
     contentColumnType: text
     fieldGroup: null
     handle: cena
-    instructions: ''
+    instructions: null
     name: 'Cena projekta'
     searchable: true
     settings:
       byteLimit: null
       charLimit: null
-      code: ''
+      code: false
       columnType: null
-      initialRows: '4'
-      multiline: ''
+      initialRows: 4
+      multiline: false
       placeholder: null
       uiMode: normal
     translationKeyFormat: null
@@ -158,16 +189,16 @@ fields:
     contentColumnType: text
     fieldGroup: null
     handle: naslov
-    instructions: ''
+    instructions: null
     name: 'Naslov (lokacija)'
     searchable: true
     settings:
       byteLimit: null
       charLimit: null
-      code: ''
+      code: false
       columnType: null
-      initialRows: '4'
-      multiline: ''
+      initialRows: 4
+      multiline: false
       placeholder: null
       uiMode: normal
     translationKeyFormat: null
@@ -178,7 +209,7 @@ fields:
     contentColumnType: text
     fieldGroup: null
     handle: metaPodatki
-    instructions: ''
+    instructions: null
     name: 'Meta podatki'
     searchable: false
     settings:
@@ -227,8 +258,9 @@ fields:
             -
               - col2
               - ''
-      maxRows: ''
-      minRows: ''
+      maxRows: null
+      minRows: null
+      staticRows: false
     translationKeyFormat: null
     translationMethod: none
     type: craft\fields\Table
@@ -237,16 +269,16 @@ fields:
     contentColumnType: text
     fieldGroup: null
     handle: cenaNaM2
-    instructions: ''
+    instructions: null
     name: 'Cena na m2'
     searchable: false
     settings:
       byteLimit: null
       charLimit: null
-      code: ''
+      code: false
       columnType: null
-      initialRows: '4'
-      multiline: ''
+      initialRows: 4
+      multiline: false
       placeholder: null
       uiMode: normal
     translationKeyFormat: null
@@ -257,7 +289,7 @@ fields:
     contentColumnType: text
     fieldGroup: null
     handle: besedilo
-    instructions: ''
+    instructions: null
     name: Besedilo
     searchable: false
     settings:
@@ -267,13 +299,13 @@ fields:
       configSelectionMode: choose
       defaultTransform: 543ed75f-f18f-4a15-b38a-c9a85f16d91e # Size 1200
       manualConfig: ''
-      purifierConfig: ''
-      purifyHtml: '1'
+      purifierConfig: null
+      purifyHtml: true
       redactorConfig: Standard.json
-      removeEmptyTags: '1'
-      removeInlineStyles: '1'
-      removeNbsp: '1'
-      showHtmlButtonForNonAdmins: '1'
+      removeEmptyTags: true
+      removeInlineStyles: true
+      removeNbsp: true
+      showHtmlButtonForNonAdmins: true
       showUnpermittedFiles: false
       showUnpermittedVolumes: false
       uiMode: enlarged
@@ -285,16 +317,16 @@ fields:
     contentColumnType: text
     fieldGroup: null
     handle: kratekOpis
-    instructions: ''
+    instructions: null
     name: Opis
     searchable: true
     settings:
       byteLimit: null
       charLimit: null
-      code: ''
+      code: false
       columnType: null
-      initialRows: '4'
-      multiline: '1'
+      initialRows: 4
+      multiline: true
       placeholder: null
       uiMode: normal
     translationKeyFormat: null

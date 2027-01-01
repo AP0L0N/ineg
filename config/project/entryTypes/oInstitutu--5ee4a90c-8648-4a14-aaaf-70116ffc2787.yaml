@@ -2,6 +2,7 @@ fieldLayouts:
   d3ea91b3-1bff-4426-bbe2-f08db2ce93f2:
     tabs:
       -
+        elementCondition: null
         elements:
           -
             autocapitalize: true
@@ -9,7 +10,9 @@ fieldLayouts:
             autocorrect: true
             class: null
             disabled: false
+            elementCondition: null
             id: null
+            inputType: null
             instructions: null
             label: null
             max: null
@@ -23,37 +26,51 @@ fieldLayouts:
             step: null
             tip: null
             title: null
-            type: craft\fieldlayoutelements\EntryTitleField
+            type: craft\fieldlayoutelements\entries\EntryTitleField
+            uid: 0f3a6ead-f0ea-4db5-9407-8d549a93eb12
+            userCondition: null
             warning: null
             width: 100
           -
+            elementCondition: null
             fieldUid: 56976fc8-b729-4b9b-bb45-d97776945165 # Building blocks
             instructions: null
             label: null
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
+            uid: 2e324199-2638-46ab-a82b-712e9e8ee3b1
+            userCondition: null
             warning: null
             width: 100
         name: Content
-        sortOrder: 1
+        uid: 1015d530-ccf3-479d-8e01-a98e1b7c7bee
+        userCondition: null
       -
+        elementCondition: null
         elements:
           -
+            elementCondition: null
             fieldUid: 9f759111-b98e-458e-ae32-997bdd29c8d5 # SEO
             instructions: null
             label: null
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
+            uid: f8b2f35b-f4f1-49e2-8001-51fcdb031ba2
+            userCondition: null
             warning: null
             width: 100
         name: SEO
-        sortOrder: 2
+        uid: e37971b3-75f7-41d9-aef8-f76e2f1837a8
+        userCondition: null
 handle: oInstitutu
 hasTitleField: true
 name: 'O inštitutu'
 section: 18dd1580-3306-463c-90d8-15005458d83a # O inštitutu
+showStatusField: true
+slugTranslationKeyFormat: null
+slugTranslationMethod: site
 sortOrder: 1
 titleFormat: '{section.name|raw}'
 titleTranslationKeyFormat: null

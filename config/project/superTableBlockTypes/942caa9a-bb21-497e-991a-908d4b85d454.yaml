@@ -1,72 +1,90 @@
+changedFieldIndicator: null
 field: a7e8c4ad-6c0e-44b8-8d7c-65576e4e0b6f # Primerjave
 fieldLayouts:
   9f5c8ea0-6c39-4909-bfc2-d0ba31855534:
     tabs:
       -
+        elementCondition: null
         elements:
           -
+            elementCondition: null
             fieldUid: 84d8e957-1e32-49b0-9f26-39a0aedace71 # Naziv
             instructions: null
             label: null
             required: true
             tip: null
             type: craft\fieldlayoutelements\CustomField
+            uid: 9ce671a8-77d5-4ec9-bc33-756800002880
+            userCondition: null
             warning: null
             width: 100
           -
+            elementCondition: null
             fieldUid: b5d272b2-e774-400f-a921-0968558b07fd # Slike
             instructions: null
             label: null
             required: true
             tip: null
             type: craft\fieldlayoutelements\CustomField
+            uid: 6a4962b7-597a-436f-bdbb-ee7eb123db15
+            userCondition: null
             warning: null
             width: 100
           -
+            elementCondition: null
             fieldUid: 5cb71353-9803-4fee-a8ac-bb4b541ce4b2 # Opis
             instructions: null
             label: null
             required: true
             tip: null
             type: craft\fieldlayoutelements\CustomField
+            uid: 4dd685ca-d095-49ea-b4b8-3c71b33d569e
+            userCondition: null
             warning: null
             width: 100
           -
+            elementCondition: null
             fieldUid: 38eb48ed-8726-447b-8fbd-b2fdd146f7b2 # Polna cena
             instructions: null
             label: null
             required: true
             tip: null
             type: craft\fieldlayoutelements\CustomField
+            uid: 11680d91-1b1e-4f4d-898a-a7b3d31edca3
+            userCondition: null
             warning: null
             width: 100
           -
+            elementCondition: null
             fieldUid: 1c49ff36-5481-4e91-a869-1be92b7dcc69 # Cena na m2
             instructions: null
             label: null
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
+            uid: c288dd24-4169-4fdc-8fab-cc7429c9d27a
+            userCondition: null
             warning: null
             width: 100
         name: Content
-        sortOrder: 1
+        uid: 48c7eaf9-53ed-4457-a21b-a6537ec5b7bd
+        userCondition: null
 fields:
   1c49ff36-5481-4e91-a869-1be92b7dcc69: # Cena na m2
     columnSuffix: null
     contentColumnType: text
     fieldGroup: null
     handle: pricem2
-    instructions: ''
+    instructions: null
     name: 'Cena na m2'
     searchable: true
     settings:
       byteLimit: null
       charLimit: null
-      code: ''
+      code: false
       columnType: null
-      initialRows: '4'
-      multiline: ''
+      initialRows: 4
+      multiline: false
       placeholder: null
       uiMode: normal
     translationKeyFormat: null
@@ -77,7 +95,7 @@ fields:
     contentColumnType: text
     fieldGroup: null
     handle: description
-    instructions: ''
+    instructions: null
     name: Opis
     searchable: true
     settings:
@@ -87,13 +105,13 @@ fields:
       configSelectionMode: choose
       defaultTransform: ''
       manualConfig: ''
-      purifierConfig: ''
-      purifyHtml: '1'
+      purifierConfig: null
+      purifyHtml: true
       redactorConfig: Standard.json
-      removeEmptyTags: '1'
-      removeInlineStyles: '1'
-      removeNbsp: '1'
-      showHtmlButtonForNonAdmins: ''
+      removeEmptyTags: true
+      removeInlineStyles: true
+      removeNbsp: true
+      showHtmlButtonForNonAdmins: false
       showUnpermittedFiles: false
       showUnpermittedVolumes: false
       uiMode: enlarged
@@ -105,16 +123,16 @@ fields:
     contentColumnType: text
     fieldGroup: null
     handle: price
-    instructions: ''
+    instructions: null
     name: 'Polna cena'
     searchable: true
     settings:
       byteLimit: null
       charLimit: null
-      code: ''
+      code: false
       columnType: null
-      initialRows: '4'
-      multiline: ''
+      initialRows: 4
+      multiline: false
       placeholder: null
       uiMode: normal
     translationKeyFormat: null
@@ -125,16 +143,16 @@ fields:
     contentColumnType: text
     fieldGroup: null
     handle: heading
-    instructions: ''
+    instructions: null
     name: Naziv
     searchable: true
     settings:
       byteLimit: null
       charLimit: null
-      code: ''
+      code: false
       columnType: null
-      initialRows: '2'
-      multiline: '1'
+      initialRows: 2
+      multiline: true
       placeholder: null
       uiMode: normal
     translationKeyFormat: null
@@ -145,30 +163,34 @@ fields:
     contentColumnType: string
     fieldGroup: null
     handle: images
-    instructions: ''
+    instructions: null
     name: Slike
     searchable: true
     settings:
       allowSelfRelations: false
+      allowSubfolders: false
       allowUploads: true
       allowedKinds:
         - image
+      branchLimit: null
       defaultUploadLocationSource: 'volume:840e2501-1cc7-4112-ac2f-5ef95840022c' # Images
-      defaultUploadLocationSubpath: ''
-      limit: ''
+      defaultUploadLocationSubpath: null
       localizeRelations: false
+      maintainHierarchy: false
+      maxRelations: null
+      minRelations: null
       previewMode: full
-      restrictFiles: '1'
-      selectionLabel: ''
+      restrictFiles: true
+      restrictLocation: true
+      restrictedDefaultUploadSubpath: null
+      restrictedLocationSource: 'volume:840e2501-1cc7-4112-ac2f-5ef95840022c' # Images
+      restrictedLocationSubpath: null
+      selectionLabel: null
       showSiteMenu: true
       showUnpermittedFiles: false
       showUnpermittedVolumes: false
-      singleUploadLocationSource: 'volume:840e2501-1cc7-4112-ac2f-5ef95840022c' # Images
-      singleUploadLocationSubpath: ''
-      source: null
       sources: '*'
       targetSiteId: null
-      useSingleFolder: true
       validateRelatedElements: false
       viewMode: list
     translationKeyFormat: null

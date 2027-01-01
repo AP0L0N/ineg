@@ -2,16 +2,16 @@ columnSuffix: ilchzppj
 contentColumnType: text
 fieldGroup: 9865aeb4-5dfc-4359-a8e3-e876e61edf16 # Povpraševanja
 handle: uporabnikOpombe
-instructions: ''
+instructions: null
 name: 'Uporabnik - opombe'
 searchable: false
 settings:
   byteLimit: null
   charLimit: null
-  code: ''
+  code: false
   columnType: null
-  initialRows: '4'
-  multiline: '1'
+  initialRows: 4
+  multiline: true
   placeholder: null
   uiMode: normal
 translationKeyFormat: null

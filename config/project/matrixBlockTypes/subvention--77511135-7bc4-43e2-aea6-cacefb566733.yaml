@@ -3,28 +3,35 @@ fieldLayouts:
   12e42127-af75-487a-992e-f7da167cd52c:
     tabs:
       -
+        elementCondition: null
         elements:
           -
+            elementCondition: null
             fieldUid: 323b5c8a-4880-4d8b-a460-eec55ff15f37 # Subvencija
             instructions: null
             label: null
             required: true
             tip: null
             type: craft\fieldlayoutelements\CustomField
+            uid: cfdc6e4b-09e0-42bc-b4c8-ac39572b6cf3
+            userCondition: null
             warning: null
             width: 100
         name: Content
-        sortOrder: 1
+        uid: 81d435e6-4f0a-4e48-8909-6b19ba7fca6f
+        userCondition: null
 fields:
   323b5c8a-4880-4d8b-a460-eec55ff15f37: # Subvencija
     columnSuffix: null
     contentColumnType: string
     fieldGroup: null
     handle: subvention
-    instructions: ''
+    instructions: null
     name: Subvencija
     searchable: false
     settings:
+      blockTypeFields: 0
+      changedFieldIndicator: null
       columns:
         __assoc__:
           -
@@ -113,13 +120,12 @@ fields:
                   - ''
       contentTable: '{{%stc_3_subvention}}'
       fieldLayout: matrix
-      maxRows: ''
-      minRows: ''
-      placeholderKey: null
+      maxRows: null
+      minRows: null
       propagationKeyFormat: null
       propagationMethod: all
-      selectionLabel: ''
-      staticField: '1'
+      selectionLabel: null
+      staticField: true
     translationKeyFormat: null
     translationMethod: site
     type: verbb\supertable\fields\SuperTableField

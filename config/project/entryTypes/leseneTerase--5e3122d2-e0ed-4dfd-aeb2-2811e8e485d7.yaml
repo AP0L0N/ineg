@@ -2,6 +2,7 @@ fieldLayouts:
   4d045037-41bb-4ee4-8b77-d1abf0c8ff65:
     tabs:
       -
+        elementCondition: null
         elements:
           -
             autocapitalize: true
@@ -9,7 +10,9 @@ fieldLayouts:
             autocorrect: true
             class: null
             disabled: false
+            elementCondition: null
             id: null
+            inputType: null
             instructions: null
             label: null
             max: null
@@ -23,37 +26,51 @@ fieldLayouts:
             step: null
             tip: null
             title: null
-            type: craft\fieldlayoutelements\EntryTitleField
+            type: craft\fieldlayoutelements\entries\EntryTitleField
+            uid: 42980613-6e42-43c9-9e80-b738f7b0516f
+            userCondition: null
             warning: null
             width: 100
           -
+            elementCondition: null
             fieldUid: 56976fc8-b729-4b9b-bb45-d97776945165 # Building blocks
             instructions: null
             label: null
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
+            uid: 868b3d34-1904-491e-9bfa-1aff3c679041
+            userCondition: null
             warning: null
             width: 100
         name: Content
-        sortOrder: 1
+        uid: 370faae3-5a75-42c3-9bbc-37fa82da56a1
+        userCondition: null
       -
+        elementCondition: null
         elements:
           -
+            elementCondition: null
             fieldUid: 9f759111-b98e-458e-ae32-997bdd29c8d5 # SEO
             instructions: null
             label: null
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
+            uid: fb0b0809-3465-4500-af4f-88f9f48f114e
+            userCondition: null
             warning: null
             width: 100
         name: SEO
-        sortOrder: 2
+        uid: 00fcf6e1-e147-470e-9de1-db13bc991d0f
+        userCondition: null
 handle: leseneTerase
 hasTitleField: false
 name: 'Lesene terase'
 section: 211f3b39-876c-4719-9a7c-9e234ed24e52 # Lesene terase
+showStatusField: true
+slugTranslationKeyFormat: null
+slugTranslationMethod: site
 sortOrder: 1
 titleFormat: '{section.name|raw}'
 titleTranslationKeyFormat: null

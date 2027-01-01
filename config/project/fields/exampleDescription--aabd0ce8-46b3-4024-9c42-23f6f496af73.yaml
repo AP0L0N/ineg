@@ -2,16 +2,16 @@ columnSuffix: fwcsbitz
 contentColumnType: text
 fieldGroup: bf345460-d5e2-4b3d-a6d9-ee2c32f0c747 # Examples
 handle: exampleDescription
-instructions: ''
+instructions: null
 name: 'Example - description'
 searchable: false
 settings:
   byteLimit: null
   charLimit: null
-  code: ''
+  code: false
   columnType: null
-  initialRows: '4'
-  multiline: '1'
+  initialRows: 4
+  multiline: true
   placeholder: null
   uiMode: normal
 translationKeyFormat: null

@@ -2,6 +2,7 @@ fieldLayouts:
   43a074dc-32af-419b-8e3d-6612a87dc02f:
     tabs:
       -
+        elementCondition: null
         elements:
           -
             autocapitalize: true
@@ -9,7 +10,9 @@ fieldLayouts:
             autocorrect: true
             class: null
             disabled: false
+            elementCondition: null
             id: null
+            inputType: null
             instructions: null
             label: null
             max: null
@@ -23,37 +26,51 @@ fieldLayouts:
             step: null
             tip: null
             title: null
-            type: craft\fieldlayoutelements\EntryTitleField
+            type: craft\fieldlayoutelements\entries\EntryTitleField
+            uid: fed5efc1-0641-4b83-9d8f-1a138f7affce
+            userCondition: null
             warning: null
             width: 100
           -
+            elementCondition: null
             fieldUid: 56976fc8-b729-4b9b-bb45-d97776945165 # Building blocks
             instructions: null
             label: null
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
+            uid: 4037a93b-f8e2-459e-a685-5a7e889e440c
+            userCondition: null
             warning: null
             width: 100
         name: Content
-        sortOrder: 1
+        uid: 750fc3ca-098d-4106-82c7-f98db07ab57c
+        userCondition: null
       -
+        elementCondition: null
         elements:
           -
+            elementCondition: null
             fieldUid: 9f759111-b98e-458e-ae32-997bdd29c8d5 # SEO
             instructions: null
             label: null
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
+            uid: 8dcf1e5a-bbaf-4eea-a00c-7bfe9b4cac76
+            userCondition: null
             warning: null
             width: 100
         name: SEO
-        sortOrder: 2
+        uid: f95b0d76-1b5a-456e-ae71-9c705a804f37
+        userCondition: null
 handle: gradnjaHis
 hasTitleField: false
 name: 'Gradnja hiš'
 section: 929a2ea6-e079-4dcb-b4bd-9b86dadead42 # Gradnja hiš
+showStatusField: true
+slugTranslationKeyFormat: null
+slugTranslationMethod: site
 sortOrder: 1
 titleFormat: '{section.name|raw}'
 titleTranslationKeyFormat: null

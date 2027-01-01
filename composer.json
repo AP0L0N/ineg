@@ -1,16 +1,16 @@
 {
   "require": {
-    "craftcms/cms": "^3.9.15",
-    "craftcms/redactor": "^2.9.1",
-    "enupal/translate": "^2.3.3",
-    "ether/seo": "^3.7.7",
-    "nystudio107/craft-vite": "^1.0",
+    "craftcms/cms": "4.18.10",
+    "craftcms/redactor": "3.1.0",
+    "enupal/translate": "3.2.1",
+    "ether/seo": "4.2.5",
+    "nystudio107/craft-vite": "4.0.11",
     "sendinblue/api-v3-sdk": "^7.4.0",
-    "spacecatninja/imager-x": "^3.6",
-    "verbb/expanded-singles": "^1.2.0",
-    "verbb/navigation": "^1.3.26",
-    "verbb/super-table": "^2.6.8",
-    "vlucas/phpdotenv": "^3.4.0"
+    "spacecatninja/imager-x": "4.5.3",
+    "verbb/expanded-singles": "2.0.6",
+    "verbb/navigation": "2.1.7",
+    "verbb/super-table": "3.0.16",
+    "vlucas/phpdotenv": "^5.6.0"
   },
   "require-dev": {
     "yiisoft/yii2-shell": "^2.0.3"
@@ -25,16 +25,11 @@
     "sort-packages": true,
     "optimize-autoloader": true,
     "platform": {
-      "php": "8.0"
+      "php": "8.2"
     },
     "allow-plugins": {
       "yiisoft/yii2-composer": true,
       "craftcms/plugin-installer": true
-    },
-    "policy": {
-        "advisories": {
-            "block": false
-        }
     }
   },
   "scripts": {

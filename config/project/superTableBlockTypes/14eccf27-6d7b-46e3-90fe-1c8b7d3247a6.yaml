@@ -1,45 +1,54 @@
+changedFieldIndicator: null
 field: 7f917a85-a08b-4500-89c4-c4491c7eecbb # Mnenje stranke
 fieldLayouts:
   2478380d-e763-46ef-84c9-0391ce100c18:
     tabs:
       -
+        elementCondition: null
         elements:
           -
+            elementCondition: null
             fieldUid: 0804ed7d-d3bc-4bca-bb30-c5bcb5be6a51 # Mnenje
             instructions: null
             label: null
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
+            uid: ef8954a4-f4c8-432f-8a50-6c54e5b5c8b8
+            userCondition: null
             warning: null
             width: 100
           -
+            elementCondition: null
             fieldUid: a558760a-0e15-4746-a1d3-d76126d46fd2 # Avtor
             instructions: null
             label: null
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
+            uid: e348c5dc-a638-40b0-ad84-b8529c50b70e
+            userCondition: null
             warning: null
             width: 100
         name: Content
-        sortOrder: 1
+        uid: e115ffa2-3d0d-41ec-8ed4-1d93faca1bc4
+        userCondition: null
 fields:
   0804ed7d-d3bc-4bca-bb30-c5bcb5be6a51: # Mnenje
     columnSuffix: lpwlqfyf
     contentColumnType: text
     fieldGroup: null
     handle: mnenje
-    instructions: ''
+    instructions: null
     name: Mnenje
     searchable: false
     settings:
       byteLimit: null
       charLimit: null
-      code: ''
+      code: false
       columnType: null
-      initialRows: '4'
-      multiline: '1'
+      initialRows: 4
+      multiline: true
       placeholder: null
       uiMode: normal
     translationKeyFormat: null
@@ -50,16 +59,16 @@ fields:
     contentColumnType: text
     fieldGroup: null
     handle: avtor
-    instructions: ''
+    instructions: null
     name: Avtor
     searchable: false
     settings:
       byteLimit: null
       charLimit: null
-      code: ''
+      code: false
       columnType: null
-      initialRows: '4'
-      multiline: ''
+      initialRows: 4
+      multiline: false
       placeholder: null
       uiMode: normal
     translationKeyFormat: null

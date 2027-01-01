@@ -2,18 +2,23 @@ fieldLayouts:
   0e07310d-50ba-4f43-9922-008c407f7fc2:
     tabs:
       -
+        elementCondition: null
         elements:
           -
+            elementCondition: null
             fieldUid: 1abde69a-e874-4aff-a9b1-582f7758b899 # Kontaktni podatki
             instructions: null
             label: null
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
+            uid: 12702c6b-c2ad-4541-b21f-da142fe23a54
+            userCondition: null
             warning: null
             width: 100
         name: 'Tab 1'
-        sortOrder: 1
+        uid: a181357e-6834-4652-97d3-6a82cdfdb5ff
+        userCondition: null
 handle: contactInfo
 name: 'Kontaktni podatki'
 sortOrder: 1

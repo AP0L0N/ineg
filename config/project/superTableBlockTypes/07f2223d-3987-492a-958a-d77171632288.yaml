@@ -1,36 +1,44 @@
+changedFieldIndicator: null
 field: 322a86f0-629b-4606-92b3-89d0c27e3b6e # Info modul
 fieldLayouts:
   0a5bd2c2-8a8d-449b-a8e8-42aafd9f7188:
     tabs:
       -
+        elementCondition: null
         elements:
           -
+            elementCondition: null
             fieldUid: 269798a3-ba08-42e9-8ade-b199ced358f4 # Objave
             instructions: null
             label: null
             required: true
             tip: null
             type: craft\fieldlayoutelements\CustomField
+            uid: 64b18c03-402e-4239-a212-7439bda7f5fc
+            userCondition: null
             warning: null
             width: 100
         name: Content
-        sortOrder: 1
+        uid: 583e16c1-edfe-46ea-acec-d1ba8974532f
+        userCondition: null
 fields:
   269798a3-ba08-42e9-8ade-b199ced358f4: # Objave
     columnSuffix: null
     contentColumnType: string
     fieldGroup: null
     handle: blogs
-    instructions: ''
+    instructions: null
     name: Objave
     searchable: true
     settings:
       allowSelfRelations: false
-      limit: '3'
+      branchLimit: null
       localizeRelations: false
-      selectionLabel: ''
+      maintainHierarchy: false
+      maxRelations: 3
+      minRelations: null
+      selectionLabel: null
       showSiteMenu: true
-      source: null
       sources:
         - 'section:ba381812-4441-4394-ad5d-73f71125bb77' # Blogs
       targetSiteId: null

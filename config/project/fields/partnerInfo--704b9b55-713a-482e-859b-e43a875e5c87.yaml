@@ -2,10 +2,12 @@ columnSuffix: null
 contentColumnType: string
 fieldGroup: d6ccaee0-40ea-4489-84c1-754c604b5d60 # Partners
 handle: partnerInfo
-instructions: ''
+instructions: null
 name: 'Partner info'
 searchable: false
 settings:
+  blockTypeFields: 0
+  changedFieldIndicator: null
   columns:
     __assoc__:
       -
@@ -31,13 +33,12 @@ settings:
               - ''
   contentTable: '{{%stc_partnerinfo}}'
   fieldLayout: matrix
-  maxRows: ''
-  minRows: ''
-  placeholderKey: null
+  maxRows: null
+  minRows: null
   propagationKeyFormat: null
   propagationMethod: all
-  selectionLabel: ''
-  staticField: '1'
+  selectionLabel: null
+  staticField: true
 translationKeyFormat: null
 translationMethod: site
 type: verbb\supertable\fields\SuperTableField

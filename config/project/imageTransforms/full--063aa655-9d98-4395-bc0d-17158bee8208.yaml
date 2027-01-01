@@ -1,3 +1,4 @@
+fill: null
 format: jpg
 handle: full
 height: null
@@ -6,4 +7,5 @@ mode: crop
 name: 'Full width'
 position: center-center
 quality: 82
+upscale: true
 width: 2200

@@ -1,3 +1,4 @@
+fill: null
 format: jpg
 handle: infoModule
 height: 280
@@ -6,4 +7,5 @@ mode: crop
 name: 'Info module'
 position: center-center
 quality: 82
+upscale: true
 width: 350

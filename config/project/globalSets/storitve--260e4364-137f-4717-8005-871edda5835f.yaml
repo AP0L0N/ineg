@@ -2,18 +2,23 @@ fieldLayouts:
   8d2d55d1-e615-4395-a50f-8c7160214a83:
     tabs:
       -
+        elementCondition: null
         elements:
           -
+            elementCondition: null
             fieldUid: 1ba263b9-68c8-4619-9a94-dcd98c2d31fa # Storitve in opisi
             instructions: null
             label: null
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
+            uid: e04e44e1-ca9e-4c24-a3a0-5cd77a3e21f7
+            userCondition: null
             warning: null
             width: 100
         name: 'Tab 1'
-        sortOrder: 1
+        uid: 25f5f9d6-1a5e-4c2c-92a6-0422dbd489cc
+        userCondition: null
 handle: storitve
 name: Storitve
 sortOrder: 3

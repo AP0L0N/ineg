@@ -19,12 +19,9 @@
 
 return [
     'modules' => [
-        'custom-module' => [
-            'class' => \modules\custommodule\CustomModule::class
-        ],
+        'custom-module' => \modules\custommodule\CustomModule::class,
     ],
     'bootstrap' => [
-        'custom-module'
-    ]
-    //'bootstrap' => ['my-module'],
+        'custom-module',
+    ],
 ];

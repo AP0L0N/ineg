@@ -2,6 +2,7 @@ fieldLayouts:
   04c22247-190a-4b63-b6a5-db104a4ea6c9:
     tabs:
       -
+        elementCondition: null
         elements:
           -
             autocapitalize: true
@@ -9,7 +10,9 @@ fieldLayouts:
             autocorrect: true
             class: null
             disabled: false
+            elementCondition: null
             id: null
+            inputType: null
             instructions: null
             label: null
             max: null
@@ -23,24 +26,33 @@ fieldLayouts:
             step: null
             tip: null
             title: null
-            type: craft\fieldlayoutelements\EntryTitleField
+            type: craft\fieldlayoutelements\entries\EntryTitleField
+            uid: 91b2c643-75e3-4f25-a388-b071099a8228
+            userCondition: null
             warning: null
             width: 100
           -
+            elementCondition: null
             fieldUid: 704b9b55-713a-482e-859b-e43a875e5c87 # Partner info
             instructions: null
             label: null
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
+            uid: 61a45bcd-8e71-4020-8245-841b8eab5b2b
+            userCondition: null
             warning: null
             width: 100
         name: Content
-        sortOrder: 1
+        uid: 0ef8a53b-cf73-4b5d-a72e-d9ddc93917b6
+        userCondition: null
 handle: partners
 hasTitleField: false
 name: Partnerji
 section: 675d914f-c974-474e-8684-c5fadb70b6f4 # Partnerji
+showStatusField: true
+slugTranslationKeyFormat: null
+slugTranslationMethod: site
 sortOrder: 1
 titleFormat: '{{ partnerInfo.partner }}'
 titleTranslationKeyFormat: null

@@ -1,3 +1,4 @@
+fill: null
 format: jpg
 handle: module1
 height: null
@@ -6,4 +7,5 @@ mode: crop
 name: 'Modul 1'
 position: center-center
 quality: 82
+upscale: true
 width: 540

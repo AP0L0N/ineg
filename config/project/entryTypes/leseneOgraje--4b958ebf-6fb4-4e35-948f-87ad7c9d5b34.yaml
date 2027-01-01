@@ -2,6 +2,7 @@ fieldLayouts:
   2a9e44f6-062a-4324-ac7f-18773ea31268:
     tabs:
       -
+        elementCondition: null
         elements:
           -
             autocapitalize: true
@@ -9,7 +10,9 @@ fieldLayouts:
             autocorrect: true
             class: null
             disabled: false
+            elementCondition: null
             id: null
+            inputType: null
             instructions: null
             label: null
             max: null
@@ -23,37 +26,51 @@ fieldLayouts:
             step: null
             tip: null
             title: null
-            type: craft\fieldlayoutelements\EntryTitleField
+            type: craft\fieldlayoutelements\entries\EntryTitleField
+            uid: 21247bc4-69aa-4a6f-a1a7-29f99acd43d2
+            userCondition: null
             warning: null
             width: 100
           -
+            elementCondition: null
             fieldUid: 56976fc8-b729-4b9b-bb45-d97776945165 # Building blocks
             instructions: null
             label: null
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
+            uid: 907f04bc-55c2-4e4c-8379-0b16ce78760c
+            userCondition: null
             warning: null
             width: 100
         name: Content
-        sortOrder: 1
+        uid: 527a50da-1ac7-4a78-88f2-9089e0cfc958
+        userCondition: null
       -
+        elementCondition: null
         elements:
           -
+            elementCondition: null
             fieldUid: 9f759111-b98e-458e-ae32-997bdd29c8d5 # SEO
             instructions: null
             label: null
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
+            uid: 00d79f11-897c-4f76-9377-b1f7e6e2ba64
+            userCondition: null
             warning: null
             width: 100
         name: SEO
-        sortOrder: 2
+        uid: fc4b6807-556f-4cbb-929c-eaa0faf00899
+        userCondition: null
 handle: leseneOgraje
 hasTitleField: false
 name: 'Lesene ograje'
 section: 80e273cc-61c2-41ad-8667-179e39a593b6 # Lesene ograje
+showStatusField: true
+slugTranslationKeyFormat: null
+slugTranslationMethod: site
 sortOrder: 1
 titleFormat: '{section.name|raw}'
 titleTranslationKeyFormat: null

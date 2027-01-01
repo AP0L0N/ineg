@@ -3,70 +3,87 @@ fieldLayouts:
   463c4406-e0d5-4fc9-b898-86e61441fd79:
     tabs:
       -
+        elementCondition: null
         elements:
           -
+            elementCondition: null
             fieldUid: e9ca8a8b-da55-4b9b-b0ea-0f4279fe5205 # Eyebrow
             instructions: null
             label: null
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
+            uid: 16e19051-ff4a-4d4c-bd62-21bc2ea18f1b
+            userCondition: null
             warning: null
             width: 100
           -
+            elementCondition: null
             fieldUid: 2d815770-7571-42fa-acc9-a560c29785b0 # Heading
             instructions: null
             label: null
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
+            uid: 91628f01-9ba3-4b72-9c60-2492701819f3
+            userCondition: null
             warning: null
             width: 100
           -
+            elementCondition: null
             fieldUid: e8a69c72-2ac9-4b0e-a845-a88883e1cdde # Heading highlight
             instructions: null
             label: null
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
+            uid: 64ed0871-47d3-438b-a276-c6743fdde107
+            userCondition: null
             warning: null
             width: 100
           -
+            elementCondition: null
             fieldUid: 4027e006-74a1-40c3-a272-f73817ff1995 # Description
             instructions: null
             label: null
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
+            uid: dd2b96ee-da89-48bd-8866-50fb61238475
+            userCondition: null
             warning: null
             width: 100
           -
+            elementCondition: null
             fieldUid: 3488cf67-6772-48b4-869c-322dd83eb302 # Props
             instructions: null
             label: null
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
+            uid: b3140b77-1f44-4750-a440-30aecfa5e465
+            userCondition: null
             warning: null
             width: 100
         name: Content
-        sortOrder: 1
+        uid: 9d2f3ca1-1f84-4ac9-a061-c6fbc6e56600
+        userCondition: null
 fields:
   2d815770-7571-42fa-acc9-a560c29785b0: # Heading
     columnSuffix: alcvtctp
     contentColumnType: text
     fieldGroup: null
     handle: heading
-    instructions: ''
+    instructions: null
     name: Heading
     searchable: false
     settings:
       byteLimit: null
       charLimit: null
-      code: ''
+      code: false
       columnType: null
-      initialRows: '4'
-      multiline: ''
+      initialRows: 4
+      multiline: false
       placeholder: null
       uiMode: normal
     translationKeyFormat: null
@@ -77,10 +94,12 @@ fields:
     contentColumnType: string
     fieldGroup: null
     handle: props
-    instructions: ''
+    instructions: null
     name: Props
     searchable: false
     settings:
+      blockTypeFields: 0
+      changedFieldIndicator: null
       columns:
         __assoc__:
           -
@@ -106,13 +125,12 @@ fields:
                   - ''
       contentTable: '{{%stc_32_props}}'
       fieldLayout: table
-      maxRows: '4'
-      minRows: ''
-      placeholderKey: null
+      maxRows: 4
+      minRows: null
       propagationKeyFormat: null
       propagationMethod: all
-      selectionLabel: ''
-      staticField: ''
+      selectionLabel: null
+      staticField: null
     translationKeyFormat: null
     translationMethod: site
     type: verbb\supertable\fields\SuperTableField
@@ -121,16 +139,16 @@ fields:
     contentColumnType: text
     fieldGroup: null
     handle: description
-    instructions: ''
+    instructions: null
     name: Description
     searchable: false
     settings:
       byteLimit: null
       charLimit: null
-      code: ''
+      code: false
       columnType: null
-      initialRows: '4'
-      multiline: '1'
+      initialRows: 4
+      multiline: true
       placeholder: null
       uiMode: normal
     translationKeyFormat: null
@@ -141,16 +159,16 @@ fields:
     contentColumnType: text
     fieldGroup: null
     handle: headingHighlight
-    instructions: ''
+    instructions: null
     name: 'Heading highlight'
     searchable: false
     settings:
       byteLimit: null
       charLimit: null
-      code: ''
+      code: false
       columnType: null
-      initialRows: '4'
-      multiline: ''
+      initialRows: 4
+      multiline: false
       placeholder: null
       uiMode: normal
     translationKeyFormat: null
@@ -161,16 +179,16 @@ fields:
     contentColumnType: text
     fieldGroup: null
     handle: eyebrow
-    instructions: ''
+    instructions: null
     name: Eyebrow
     searchable: false
     settings:
       byteLimit: null
       charLimit: null
-      code: ''
+      code: false
       columnType: null
-      initialRows: '4'
-      multiline: ''
+      initialRows: 4
+      multiline: false
       placeholder: null
       uiMode: normal
     translationKeyFormat: null

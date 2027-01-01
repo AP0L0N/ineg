@@ -1,3 +1,4 @@
+fill: null
 format: jpg
 handle: comparisonSize
 height: 350
@@ -6,4 +7,5 @@ mode: crop
 name: 'Comparison size'
 position: center-center
 quality: 82
+upscale: true
 width: 370

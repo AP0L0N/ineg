@@ -3,52 +3,63 @@ fieldLayouts:
   15a97278-9e14-4b57-9a98-03a0aed886b7:
     tabs:
       -
+        elementCondition: null
         elements:
           -
+            elementCondition: null
             fieldUid: 77e25f76-224a-4544-a2af-42c02cfc3889 # Poziv
             instructions: null
             label: null
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
+            uid: 052886ea-f629-404e-ad23-104ae109d8eb
+            userCondition: null
             warning: null
             width: 100
           -
+            elementCondition: null
             fieldUid: 2e7571c8-1a40-49f8-b8a4-1006a88dbaf9 # Dodaten opis
             instructions: null
             label: null
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
+            uid: f5ef6320-9f4d-45e8-bd72-9cacfb86b1ca
+            userCondition: null
             warning: null
             width: 100
           -
+            elementCondition: null
             fieldUid: e58eeb3e-2801-4cf6-b7b6-0a20b9350d82 # Custom CSS Classes
             instructions: null
             label: null
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
+            uid: 56728313-6e97-4296-aae0-3638e3e78848
+            userCondition: null
             warning: null
             width: 100
         name: Content
-        sortOrder: 1
+        uid: f9547f77-c72d-4eaa-a3b5-ec85350f32ba
+        userCondition: null
 fields:
   2e7571c8-1a40-49f8-b8a4-1006a88dbaf9: # Dodaten opis
     columnSuffix: chkvfzhv
     contentColumnType: text
     fieldGroup: null
     handle: dodatenOpis
-    instructions: ''
+    instructions: null
     name: 'Dodaten opis'
     searchable: false
     settings:
       byteLimit: null
       charLimit: null
-      code: ''
+      code: false
       columnType: null
-      initialRows: '4'
-      multiline: '1'
+      initialRows: 4
+      multiline: true
       placeholder: null
       uiMode: normal
     translationKeyFormat: null
@@ -59,16 +70,16 @@ fields:
     contentColumnType: text
     fieldGroup: null
     handle: poziv
-    instructions: ''
+    instructions: null
     name: Poziv
     searchable: false
     settings:
       byteLimit: null
       charLimit: null
-      code: ''
+      code: false
       columnType: null
-      initialRows: '4'
-      multiline: ''
+      initialRows: 4
+      multiline: false
       placeholder: null
       uiMode: normal
     translationKeyFormat: null
@@ -79,16 +90,16 @@ fields:
     contentColumnType: text
     fieldGroup: null
     handle: customCssClasses
-    instructions: ''
+    instructions: null
     name: 'Custom CSS Classes'
     searchable: false
     settings:
       byteLimit: null
       charLimit: null
-      code: ''
+      code: false
       columnType: null
-      initialRows: '4'
-      multiline: ''
+      initialRows: 4
+      multiline: false
       placeholder: null
       uiMode: normal
     translationKeyFormat: null

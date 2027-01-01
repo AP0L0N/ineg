@@ -3,6 +3,7 @@ fieldLayouts:
   efcc4b94-8e4c-4568-a45d-cc5113a145f4:
     tabs:
       -
+        elementCondition: null
         elements:
           -
             autocapitalize: true
@@ -10,7 +11,9 @@ fieldLayouts:
             autocorrect: true
             class: null
             disabled: false
+            elementCondition: null
             id: null
+            inputType: null
             instructions: null
             label: null
             max: null
@@ -25,10 +28,13 @@ fieldLayouts:
             tip: null
             title: null
             type: craft\fieldlayoutelements\TitleField
+            uid: bc722218-2050-427e-a537-026811d840a8
+            userCondition: null
             warning: null
             width: 100
         name: Content
-        sortOrder: 1
+        uid: 19339fd4-46da-4a36-83f6-0e301216a8a1
+        userCondition: null
 handle: kategorija
 name: Kategorija
 siteSettings:

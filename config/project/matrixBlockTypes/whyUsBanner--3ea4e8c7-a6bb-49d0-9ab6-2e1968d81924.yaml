@@ -3,129 +3,165 @@ fieldLayouts:
   41819b51-c4fa-4dae-8494-6cc05116312a:
     tabs:
       -
+        elementCondition: null
         elements:
           -
+            elementCondition: null
             fieldUid: 139ac94a-be40-4d5f-9677-7d39a95bae78 # Main title one
             instructions: null
             label: null
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
+            uid: 3dc5defa-194a-4fb1-aa21-c17df6846c1d
+            userCondition: null
             warning: null
             width: 100
           -
+            elementCondition: null
             fieldUid: 9d3fe21f-24c4-405f-8829-6254bb29aa3d # Description one
             instructions: null
             label: null
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
+            uid: b3e6a61e-ba1b-4606-a918-4e145e948c1d
+            userCondition: null
             warning: null
             width: 100
           -
+            elementCondition: null
             fieldUid: 164ac93c-f6ae-451a-834a-7e1543e10e83 # Image one
             instructions: null
             label: null
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
+            uid: 9c3b3b86-c20b-40c2-bfd7-79d0c7325696
+            userCondition: null
             warning: null
             width: 100
           -
+            elementCondition: null
             fieldUid: 3bebd5e1-4ccf-4d2d-8419-be6d3281ac3c # Image two
             instructions: null
             label: null
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
+            uid: df2d9d53-a208-47e1-b645-c405d5a2407a
+            userCondition: null
             warning: null
             width: 100
           -
+            elementCondition: null
             fieldUid: ce0cee10-c0c2-46b3-bb7b-c7f994bd40b9 # Quote
             instructions: null
             label: null
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
+            uid: 35d4a1a2-fb6b-4c00-b305-e57a1b390113
+            userCondition: null
             warning: null
             width: 100
           -
+            elementCondition: null
             fieldUid: 92f1c4ce-2368-4c70-bae9-efc831869807 # Quote author
             instructions: null
             label: null
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
+            uid: 570534f8-8723-4f03-a703-fde14b815b4f
+            userCondition: null
             warning: null
             width: 100
           -
+            elementCondition: null
             fieldUid: ed9e412c-2bf7-46b8-8080-55df2f39d32d # Image three
             instructions: null
             label: null
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
+            uid: 188ef234-bb8f-4f19-a8da-285711415554
+            userCondition: null
             warning: null
             width: 100
           -
+            elementCondition: null
             fieldUid: 4b449361-11bb-4cdc-b751-49e876686d25 # Image four
             instructions: null
             label: null
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
+            uid: 3f4736be-5a9f-4965-9c3d-328a8d07f980
+            userCondition: null
             warning: null
             width: 100
           -
+            elementCondition: null
             fieldUid: f0d3cbdb-79ef-46a6-a6e7-880400c68687 # Main title two
             instructions: null
             label: null
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
+            uid: eb93bfc3-24bb-44ff-ab60-09857609d42d
+            userCondition: null
             warning: null
             width: 100
           -
+            elementCondition: null
             fieldUid: 08a82146-1815-41db-bd98-bd6b15bb74d4 # Description two
             instructions: null
             label: null
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
+            uid: 3cf4db29-d6af-4af6-89fc-551c18b6b90a
+            userCondition: null
             warning: null
             width: 100
         name: Content
-        sortOrder: 1
+        uid: ce195955-a2a1-4e43-b069-6790d180d7c2
+        userCondition: null
 fields:
   3bebd5e1-4ccf-4d2d-8419-be6d3281ac3c: # Image two
     columnSuffix: null
     contentColumnType: string
     fieldGroup: null
     handle: imageTwo
-    instructions: ''
+    instructions: null
     name: 'Image two'
     searchable: false
     settings:
       allowSelfRelations: false
+      allowSubfolders: false
       allowUploads: true
       allowedKinds:
         - image
+      branchLimit: null
       defaultUploadLocationSource: 'volume:840e2501-1cc7-4112-ac2f-5ef95840022c' # Images
-      defaultUploadLocationSubpath: ''
-      limit: '1'
+      defaultUploadLocationSubpath: null
       localizeRelations: false
+      maintainHierarchy: false
+      maxRelations: 1
+      minRelations: null
       previewMode: full
-      restrictFiles: '1'
-      selectionLabel: ''
+      restrictFiles: true
+      restrictLocation: true
+      restrictedDefaultUploadSubpath: null
+      restrictedLocationSource: 'volume:840e2501-1cc7-4112-ac2f-5ef95840022c' # Images
+      restrictedLocationSubpath: null
+      selectionLabel: null
       showSiteMenu: true
       showUnpermittedFiles: false
       showUnpermittedVolumes: false
-      singleUploadLocationSource: 'volume:840e2501-1cc7-4112-ac2f-5ef95840022c' # Images
-      singleUploadLocationSubpath: ''
-      source: null
       sources: '*'
       targetSiteId: null
-      useSingleFolder: true
       validateRelatedElements: false
       viewMode: large
     translationKeyFormat: null
@@ -136,30 +172,34 @@ fields:
     contentColumnType: string
     fieldGroup: null
     handle: imageFour
-    instructions: ''
+    instructions: null
     name: 'Image four'
     searchable: false
     settings:
       allowSelfRelations: false
+      allowSubfolders: false
       allowUploads: true
       allowedKinds:
         - image
+      branchLimit: null
       defaultUploadLocationSource: 'volume:840e2501-1cc7-4112-ac2f-5ef95840022c' # Images
-      defaultUploadLocationSubpath: ''
-      limit: '1'
+      defaultUploadLocationSubpath: null
       localizeRelations: false
+      maintainHierarchy: false
+      maxRelations: 1
+      minRelations: null
       previewMode: full
-      restrictFiles: '1'
-      selectionLabel: ''
+      restrictFiles: true
+      restrictLocation: true
+      restrictedDefaultUploadSubpath: null
+      restrictedLocationSource: 'volume:840e2501-1cc7-4112-ac2f-5ef95840022c' # Images
+      restrictedLocationSubpath: null
+      selectionLabel: null
       showSiteMenu: true
       showUnpermittedFiles: false
       showUnpermittedVolumes: false
-      singleUploadLocationSource: 'volume:840e2501-1cc7-4112-ac2f-5ef95840022c' # Images
-      singleUploadLocationSubpath: ''
-      source: null
       sources: '*'
       targetSiteId: null
-      useSingleFolder: true
       validateRelatedElements: false
       viewMode: large
     translationKeyFormat: null
@@ -170,7 +210,7 @@ fields:
     contentColumnType: text
     fieldGroup: null
     handle: descriptionTwo
-    instructions: ''
+    instructions: null
     name: 'Description two'
     searchable: false
     settings:
@@ -180,13 +220,13 @@ fields:
       configSelectionMode: choose
       defaultTransform: ''
       manualConfig: ''
-      purifierConfig: ''
-      purifyHtml: '1'
+      purifierConfig: null
+      purifyHtml: true
       redactorConfig: Simple.json
-      removeEmptyTags: '1'
-      removeInlineStyles: '1'
-      removeNbsp: '1'
-      showHtmlButtonForNonAdmins: ''
+      removeEmptyTags: true
+      removeInlineStyles: true
+      removeNbsp: true
+      showHtmlButtonForNonAdmins: false
       showUnpermittedFiles: false
       showUnpermittedVolumes: false
       uiMode: enlarged
@@ -198,7 +238,7 @@ fields:
     contentColumnType: text
     fieldGroup: null
     handle: descriptionOne
-    instructions: ''
+    instructions: null
     name: 'Description one'
     searchable: false
     settings:
@@ -208,13 +248,13 @@ fields:
       configSelectionMode: choose
       defaultTransform: ''
       manualConfig: ''
-      purifierConfig: ''
-      purifyHtml: '1'
+      purifierConfig: null
+      purifyHtml: true
       redactorConfig: Simple.json
-      removeEmptyTags: '1'
-      removeInlineStyles: '1'
-      removeNbsp: '1'
-      showHtmlButtonForNonAdmins: ''
+      removeEmptyTags: true
+      removeInlineStyles: true
+      removeNbsp: true
+      showHtmlButtonForNonAdmins: false
       showUnpermittedFiles: false
       showUnpermittedVolumes: false
       uiMode: enlarged
@@ -226,16 +266,16 @@ fields:
     contentColumnType: text
     fieldGroup: null
     handle: quoteAuthor
-    instructions: ''
+    instructions: null
     name: 'Quote author'
     searchable: false
     settings:
       byteLimit: null
       charLimit: null
-      code: ''
+      code: false
       columnType: null
-      initialRows: '4'
-      multiline: ''
+      initialRows: 4
+      multiline: false
       placeholder: null
       uiMode: normal
     translationKeyFormat: null
@@ -246,16 +286,16 @@ fields:
     contentColumnType: text
     fieldGroup: null
     handle: mainTitleOne
-    instructions: ''
+    instructions: null
     name: 'Main title one'
     searchable: false
     settings:
       byteLimit: null
       charLimit: null
-      code: ''
+      code: false
       columnType: null
-      initialRows: '4'
-      multiline: ''
+      initialRows: 4
+      multiline: false
       placeholder: null
       uiMode: normal
     translationKeyFormat: null
@@ -266,30 +306,34 @@ fields:
     contentColumnType: string
     fieldGroup: null
     handle: imageOne
-    instructions: ''
+    instructions: null
     name: 'Image one'
     searchable: false
     settings:
       allowSelfRelations: false
+      allowSubfolders: false
       allowUploads: true
       allowedKinds:
         - image
+      branchLimit: null
       defaultUploadLocationSource: 'volume:840e2501-1cc7-4112-ac2f-5ef95840022c' # Images
-      defaultUploadLocationSubpath: ''
-      limit: '1'
+      defaultUploadLocationSubpath: null
       localizeRelations: false
+      maintainHierarchy: false
+      maxRelations: 1
+      minRelations: null
       previewMode: full
-      restrictFiles: '1'
-      selectionLabel: ''
+      restrictFiles: true
+      restrictLocation: true
+      restrictedDefaultUploadSubpath: null
+      restrictedLocationSource: 'volume:840e2501-1cc7-4112-ac2f-5ef95840022c' # Images
+      restrictedLocationSubpath: null
+      selectionLabel: null
       showSiteMenu: true
       showUnpermittedFiles: false
       showUnpermittedVolumes: false
-      singleUploadLocationSource: 'volume:840e2501-1cc7-4112-ac2f-5ef95840022c' # Images
-      singleUploadLocationSubpath: ''
-      source: null
       sources: '*'
       targetSiteId: null
-      useSingleFolder: true
       validateRelatedElements: false
       viewMode: large
     translationKeyFormat: null
@@ -300,16 +344,16 @@ fields:
     contentColumnType: text
     fieldGroup: null
     handle: quote
-    instructions: ''
+    instructions: null
     name: Quote
     searchable: false
     settings:
       byteLimit: null
       charLimit: null
-      code: ''
+      code: false
       columnType: null
-      initialRows: '4'
-      multiline: ''
+      initialRows: 4
+      multiline: false
       placeholder: null
       uiMode: normal
     translationKeyFormat: null
@@ -320,30 +364,34 @@ fields:
     contentColumnType: string
     fieldGroup: null
     handle: imageThree
-    instructions: ''
+    instructions: null
     name: 'Image three'
     searchable: false
     settings:
       allowSelfRelations: false
+      allowSubfolders: false
       allowUploads: true
       allowedKinds:
         - image
+      branchLimit: null
       defaultUploadLocationSource: 'volume:840e2501-1cc7-4112-ac2f-5ef95840022c' # Images
-      defaultUploadLocationSubpath: ''
-      limit: '1'
+      defaultUploadLocationSubpath: null
       localizeRelations: false
+      maintainHierarchy: false
+      maxRelations: 1
+      minRelations: null
       previewMode: full
-      restrictFiles: '1'
-      selectionLabel: ''
+      restrictFiles: true
+      restrictLocation: true
+      restrictedDefaultUploadSubpath: null
+      restrictedLocationSource: 'volume:840e2501-1cc7-4112-ac2f-5ef95840022c' # Images
+      restrictedLocationSubpath: null
+      selectionLabel: null
       showSiteMenu: true
       showUnpermittedFiles: false
       showUnpermittedVolumes: false
-      singleUploadLocationSource: 'volume:840e2501-1cc7-4112-ac2f-5ef95840022c' # Images
-      singleUploadLocationSubpath: ''
-      source: null
       sources: '*'
       targetSiteId: null
-      useSingleFolder: true
       validateRelatedElements: false
       viewMode: large
     translationKeyFormat: null
@@ -354,16 +402,16 @@ fields:
     contentColumnType: text
     fieldGroup: null
     handle: mainTitleTwo
-    instructions: ''
+    instructions: null
     name: 'Main title two'
     searchable: false
     settings:
       byteLimit: null
       charLimit: null
-      code: ''
+      code: false
       columnType: null
-      initialRows: '4'
-      multiline: ''
+      initialRows: 4
+      multiline: false
       placeholder: null
       uiMode: normal
     translationKeyFormat: null

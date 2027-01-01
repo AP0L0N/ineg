@@ -1,81 +1,102 @@
+changedFieldIndicator: null
 field: 69f71b79-4a92-4284-8c0d-3322e48f91f8 # Garancije
 fieldLayouts:
   7ec5f5f1-7dd2-4169-85de-3ffe14618f34:
     tabs:
       -
+        elementCondition: null
         elements:
           -
+            elementCondition: null
             fieldUid: 8337375a-daf9-46cb-b511-edc7a3756043 # Naslov 1
             instructions: null
             label: null
             required: true
             tip: null
             type: craft\fieldlayoutelements\CustomField
+            uid: 2cda2c9f-0810-46de-8b97-dbed3b77777a
+            userCondition: null
             warning: null
             width: 100
           -
+            elementCondition: null
             fieldUid: a0590213-7db8-43a6-90e2-9d4a1954062e # Opis 1
             instructions: null
             label: null
             required: true
             tip: null
             type: craft\fieldlayoutelements\CustomField
+            uid: 8bf8e446-4b34-4558-b036-e0c395e156e2
+            userCondition: null
             warning: null
             width: 100
           -
+            elementCondition: null
             fieldUid: 276a1f53-7bc3-45ab-a7e8-774baf3f33ff # Naslov 2
             instructions: null
             label: null
             required: true
             tip: null
             type: craft\fieldlayoutelements\CustomField
+            uid: a4183e32-3417-4bfe-9db8-2146140b886c
+            userCondition: null
             warning: null
             width: 100
           -
+            elementCondition: null
             fieldUid: 97e5b560-e8c3-4c6a-85cb-8c58af3948c3 # Opis 2
             instructions: null
             label: null
             required: true
             tip: null
             type: craft\fieldlayoutelements\CustomField
+            uid: ef37e01c-a524-43c6-ba24-30ec966fbc53
+            userCondition: null
             warning: null
             width: 100
           -
+            elementCondition: null
             fieldUid: d0d8d851-1d62-4c05-8198-6bc16b2f25b7 # Naslov 3
             instructions: null
             label: null
             required: true
             tip: null
             type: craft\fieldlayoutelements\CustomField
+            uid: 24ae6a32-694a-4b23-bac5-250ed26537d3
+            userCondition: null
             warning: null
             width: 100
           -
+            elementCondition: null
             fieldUid: 1aa2f4ff-d729-48bb-bc4a-b0e8371cd600 # Opis 3
             instructions: null
             label: null
             required: true
             tip: null
             type: craft\fieldlayoutelements\CustomField
+            uid: 64ab7efe-3f7d-40e8-b582-e69657aed721
+            userCondition: null
             warning: null
             width: 100
         name: Content
-        sortOrder: 1
+        uid: bbb55328-eed3-4795-97b3-6652c23a5c31
+        userCondition: null
 fields:
   1aa2f4ff-d729-48bb-bc4a-b0e8371cd600: # Opis 3
     columnSuffix: null
     contentColumnType: text
     fieldGroup: null
     handle: description_3
-    instructions: ''
+    instructions: null
     name: 'Opis 3'
     searchable: true
     settings:
       byteLimit: null
       charLimit: null
-      code: ''
+      code: false
       columnType: null
-      initialRows: '4'
-      multiline: '1'
+      initialRows: 4
+      multiline: true
       placeholder: null
       uiMode: normal
     translationKeyFormat: null
@@ -86,16 +107,16 @@ fields:
     contentColumnType: text
     fieldGroup: null
     handle: description_2
-    instructions: ''
+    instructions: null
     name: 'Opis 2'
     searchable: true
     settings:
       byteLimit: null
       charLimit: null
-      code: ''
+      code: false
       columnType: null
-      initialRows: '4'
-      multiline: '1'
+      initialRows: 4
+      multiline: true
       placeholder: null
       uiMode: normal
     translationKeyFormat: null
@@ -106,16 +127,16 @@ fields:
     contentColumnType: text
     fieldGroup: null
     handle: heading_2
-    instructions: ''
+    instructions: null
     name: 'Naslov 2'
     searchable: true
     settings:
       byteLimit: null
       charLimit: null
-      code: ''
+      code: false
       columnType: null
-      initialRows: '2'
-      multiline: '1'
+      initialRows: 2
+      multiline: true
       placeholder: null
       uiMode: normal
     translationKeyFormat: null
@@ -126,16 +147,16 @@ fields:
     contentColumnType: text
     fieldGroup: null
     handle: heading_1
-    instructions: ''
+    instructions: null
     name: 'Naslov 1'
     searchable: true
     settings:
       byteLimit: null
       charLimit: null
-      code: ''
+      code: false
       columnType: null
-      initialRows: '2'
-      multiline: '1'
+      initialRows: 2
+      multiline: true
       placeholder: null
       uiMode: normal
     translationKeyFormat: null
@@ -146,16 +167,16 @@ fields:
     contentColumnType: text
     fieldGroup: null
     handle: description_1
-    instructions: ''
+    instructions: null
     name: 'Opis 1'
     searchable: true
     settings:
       byteLimit: null
       charLimit: null
-      code: ''
+      code: false
       columnType: null
-      initialRows: '4'
-      multiline: '1'
+      initialRows: 4
+      multiline: true
       placeholder: null
       uiMode: normal
     translationKeyFormat: null
@@ -166,16 +187,16 @@ fields:
     contentColumnType: text
     fieldGroup: null
     handle: heading_3
-    instructions: ''
+    instructions: null
     name: 'Naslov 3'
     searchable: true
     settings:
       byteLimit: null
       charLimit: null
-      code: ''
+      code: false
       columnType: null
-      initialRows: '2'
-      multiline: '1'
+      initialRows: 2
+      multiline: true
       placeholder: null
       uiMode: normal
     translationKeyFormat: null

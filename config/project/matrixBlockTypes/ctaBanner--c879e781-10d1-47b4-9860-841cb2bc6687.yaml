@@ -3,70 +3,87 @@ fieldLayouts:
   6487f2af-23af-485d-b264-970b6466ec96:
     tabs:
       -
+        elementCondition: null
         elements:
           -
+            elementCondition: null
             fieldUid: 9a70ef86-584b-4229-a447-6e65f68bd505 # Background
             instructions: null
             label: null
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
+            uid: b999673e-2c62-4b71-aba8-17f226f750b6
+            userCondition: null
             warning: null
             width: 100
           -
+            elementCondition: null
             fieldUid: 61500791-3979-4002-b4eb-951ee5e4df78 # Eyebrow
             instructions: null
             label: null
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
+            uid: 0fa76dd0-dad2-4218-a528-b13793cae5f7
+            userCondition: null
             warning: null
             width: 100
           -
+            elementCondition: null
             fieldUid: 3551b665-01b2-4999-a729-d807a26f7797 # Heading
             instructions: null
             label: null
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
+            uid: 6fcfbb46-cd73-423b-8290-1e31235f0e27
+            userCondition: null
             warning: null
             width: 100
           -
+            elementCondition: null
             fieldUid: 82ff59a1-ecf9-4ad0-8b99-76483cb517ab # Heading highlight
             instructions: null
             label: null
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
+            uid: 9392c56e-4bb7-4d4c-b4fa-ef54db2b2a50
+            userCondition: null
             warning: null
             width: 100
           -
+            elementCondition: null
             fieldUid: 8be45aa4-1a1f-4cee-9ab9-8d361579c3a6 # Description
             instructions: null
             label: null
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
+            uid: 6553cc90-0c5c-4150-b453-e476cb88a04d
+            userCondition: null
             warning: null
             width: 100
         name: Content
-        sortOrder: 1
+        uid: 6e9f2a6e-01ae-4990-882a-95071d6c96ef
+        userCondition: null
 fields:
   8be45aa4-1a1f-4cee-9ab9-8d361579c3a6: # Description
     columnSuffix: uvowuhdz
     contentColumnType: text
     fieldGroup: null
     handle: description
-    instructions: ''
+    instructions: null
     name: Description
     searchable: false
     settings:
       byteLimit: null
       charLimit: null
-      code: ''
+      code: false
       columnType: null
-      initialRows: '2'
-      multiline: '1'
+      initialRows: 2
+      multiline: true
       placeholder: null
       uiMode: normal
     translationKeyFormat: null
@@ -77,30 +94,34 @@ fields:
     contentColumnType: string
     fieldGroup: null
     handle: background
-    instructions: ''
+    instructions: null
     name: Background
     searchable: false
     settings:
       allowSelfRelations: false
+      allowSubfolders: false
       allowUploads: true
       allowedKinds:
         - image
+      branchLimit: null
       defaultUploadLocationSource: 'volume:840e2501-1cc7-4112-ac2f-5ef95840022c' # Images
-      defaultUploadLocationSubpath: ''
-      limit: '1'
+      defaultUploadLocationSubpath: null
       localizeRelations: false
+      maintainHierarchy: false
+      maxRelations: 1
+      minRelations: null
       previewMode: full
-      restrictFiles: '1'
-      selectionLabel: ''
+      restrictFiles: true
+      restrictLocation: true
+      restrictedDefaultUploadSubpath: null
+      restrictedLocationSource: 'volume:840e2501-1cc7-4112-ac2f-5ef95840022c' # Images
+      restrictedLocationSubpath: cta-banner
+      selectionLabel: null
       showSiteMenu: false
       showUnpermittedFiles: false
       showUnpermittedVolumes: false
-      singleUploadLocationSource: 'volume:840e2501-1cc7-4112-ac2f-5ef95840022c' # Images
-      singleUploadLocationSubpath: cta-banner
-      source: null
       sources: '*'
       targetSiteId: null
-      useSingleFolder: true
       validateRelatedElements: false
       viewMode: large
     translationKeyFormat: null
@@ -111,16 +132,16 @@ fields:
     contentColumnType: text
     fieldGroup: null
     handle: headingHighlight
-    instructions: ''
+    instructions: null
     name: 'Heading highlight'
     searchable: false
     settings:
       byteLimit: null
       charLimit: null
-      code: ''
+      code: false
       columnType: null
-      initialRows: '4'
-      multiline: ''
+      initialRows: 4
+      multiline: false
       placeholder: null
       uiMode: normal
     translationKeyFormat: null
@@ -131,16 +152,16 @@ fields:
     contentColumnType: text
     fieldGroup: null
     handle: heading
-    instructions: ''
+    instructions: null
     name: Heading
     searchable: false
     settings:
       byteLimit: null
       charLimit: null
-      code: ''
+      code: false
       columnType: null
-      initialRows: '4'
-      multiline: ''
+      initialRows: 4
+      multiline: false
       placeholder: null
       uiMode: normal
     translationKeyFormat: null
@@ -151,16 +172,16 @@ fields:
     contentColumnType: text
     fieldGroup: null
     handle: eyebrow
-    instructions: ''
+    instructions: null
     name: Eyebrow
     searchable: false
     settings:
       byteLimit: null
       charLimit: null
-      code: ''
+      code: false
       columnType: null
-      initialRows: '4'
-      multiline: ''
+      initialRows: 4
+      multiline: false
       placeholder: null
       uiMode: normal
     translationKeyFormat: null

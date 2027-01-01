@@ -3,28 +3,35 @@ fieldLayouts:
   1280d39d-ee6d-4cda-874b-99851d05cf84:
     tabs:
       -
+        elementCondition: null
         elements:
           -
+            elementCondition: null
             fieldUid: c3f27eca-6f57-4125-a33b-2d89d4c4dd44 # Slider
             instructions: null
             label: null
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
+            uid: 3426df2b-9dfe-4efe-b6f6-562d059d3a7d
+            userCondition: null
             warning: null
             width: 100
         name: Content
-        sortOrder: 1
+        uid: 73726b5f-e954-4520-b2dc-b2b13aecad2f
+        userCondition: null
 fields:
   c3f27eca-6f57-4125-a33b-2d89d4c4dd44: # Slider
     columnSuffix: null
     contentColumnType: string
     fieldGroup: null
     handle: slider
-    instructions: ''
+    instructions: null
     name: Slider
     searchable: true
     settings:
+      blockTypeFields: 0
+      changedFieldIndicator: null
       columns:
         __assoc__:
           -
@@ -64,13 +71,12 @@ fields:
                   - ''
       contentTable: '{{%stc_1_slider}}'
       fieldLayout: matrix
-      maxRows: ''
-      minRows: '1'
-      placeholderKey: null
+      maxRows: null
+      minRows: 1
       propagationKeyFormat: null
       propagationMethod: all
-      selectionLabel: ''
-      staticField: ''
+      selectionLabel: null
+      staticField: null
     translationKeyFormat: null
     translationMethod: site
     type: verbb\supertable\fields\SuperTableField

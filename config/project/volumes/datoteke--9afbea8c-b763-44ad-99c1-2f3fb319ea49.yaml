@@ -2,6 +2,7 @@ fieldLayouts:
   576508be-f6c0-4734-8717-5e927daa827c:
     tabs:
       -
+        elementCondition: null
         elements:
           -
             autocapitalize: true
@@ -9,7 +10,9 @@ fieldLayouts:
             autocorrect: true
             class: null
             disabled: false
+            elementCondition: null
             id: null
+            inputType: null
             instructions: null
             label: null
             max: null
@@ -23,18 +26,19 @@ fieldLayouts:
             step: null
             tip: null
             title: null
-            type: craft\fieldlayoutelements\AssetTitleField
+            type: craft\fieldlayoutelements\assets\AssetTitleField
+            uid: ad6c61e8-e6a4-45a1-8b21-56ed6d3eade8
+            userCondition: null
             warning: null
             width: 100
         name: Content
-        sortOrder: 1
+        uid: 8bb2ddfc-537d-42fe-9bec-206633f4779f
+        userCondition: null
+fs: datoteke
 handle: datoteke
-hasUrls: false
 name: Datoteke
-settings:
-  path: '@webroot/assets/uploads/files'
 sortOrder: 2
 titleTranslationKeyFormat: null
 titleTranslationMethod: site
-type: craft\volumes\Local
-url: null
+transformFs: null
+transformSubpath: ''

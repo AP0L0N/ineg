@@ -3,61 +3,77 @@ fieldLayouts:
   ca952485-ee44-4078-bfa9-c53ae0d87566:
     tabs:
       -
+        elementCondition: null
         elements:
           -
+            elementCondition: null
             fieldUid: 1d976231-8448-46ae-9aaf-bc5bb5f185b1 # Povezana storitev
             instructions: null
             label: null
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
+            uid: 7f44ab4f-edfc-4c4c-96fc-af9ec1872953
+            userCondition: null
             warning: null
             width: 100
           -
+            elementCondition: null
             fieldUid: 16858311-ecea-4bd9-9e4a-379a06225a07 # Naziv storitve
             instructions: null
             label: null
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
+            uid: 7c641ca1-bb59-40fc-a393-b8810f981da9
+            userCondition: null
             warning: null
             width: 100
           -
+            elementCondition: null
             fieldUid: dd381054-a6c0-41f5-af5b-6fdffa6f365e # Cena - delo
             instructions: null
             label: null
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
+            uid: be309221-0b08-44b9-8023-65f53adb9e5e
+            userCondition: null
             warning: null
             width: 100
           -
+            elementCondition: null
             fieldUid: 9bdd9fab-54b3-4320-ad2d-544d8e08d741 # Postavke
             instructions: null
             label: null
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
+            uid: 5363b005-0d2f-4002-a6df-69923dadfe5b
+            userCondition: null
             warning: null
             width: 100
         name: Content
-        sortOrder: 1
+        uid: 876e0f41-00b1-4623-9aef-65018ee31aee
+        userCondition: null
 fields:
   1d976231-8448-46ae-9aaf-bc5bb5f185b1: # Povezana storitev
     columnSuffix: null
     contentColumnType: string
     fieldGroup: null
     handle: povezanaStoritev
-    instructions: ''
+    instructions: null
     name: 'Povezana storitev'
     searchable: false
     settings:
       allowSelfRelations: false
-      limit: ''
+      branchLimit: null
       localizeRelations: false
-      selectionLabel: ''
+      maintainHierarchy: false
+      maxRelations: null
+      minRelations: null
+      selectionLabel: null
       showSiteMenu: true
-      source: null
       sources:
         - 'single:929a2ea6-e079-4dcb-b4bd-9b86dadead42' # Gradnja hiš
         - 'single:80e273cc-61c2-41ad-8667-179e39a593b6' # Lesene ograje
@@ -76,10 +92,12 @@ fields:
     contentColumnType: string
     fieldGroup: null
     handle: postavke
-    instructions: ''
+    instructions: null
     name: Postavke
     searchable: false
     settings:
+      blockTypeFields: 0
+      changedFieldIndicator: null
       columns:
         __assoc__:
           -
@@ -98,13 +116,12 @@ fields:
                   - ''
       contentTable: '{{%stc_28_postavke}}'
       fieldLayout: table
-      maxRows: ''
-      minRows: ''
-      placeholderKey: null
+      maxRows: null
+      minRows: null
       propagationKeyFormat: null
       propagationMethod: all
-      selectionLabel: ''
-      staticField: ''
+      selectionLabel: null
+      staticField: null
     translationKeyFormat: null
     translationMethod: site
     type: verbb\supertable\fields\SuperTableField
@@ -113,16 +130,16 @@ fields:
     contentColumnType: text
     fieldGroup: null
     handle: nazivStoritve
-    instructions: ''
+    instructions: null
     name: 'Naziv storitve'
     searchable: false
     settings:
       byteLimit: null
       charLimit: null
-      code: ''
+      code: false
       columnType: null
-      initialRows: '4'
-      multiline: ''
+      initialRows: 4
+      multiline: false
       placeholder: null
       uiMode: normal
     translationKeyFormat: null
@@ -133,7 +150,7 @@ fields:
     contentColumnType: integer(10)
     fieldGroup: null
     handle: cenaDelo
-    instructions: ''
+    instructions: null
     name: 'Cena - delo'
     searchable: false
     settings:
@@ -142,7 +159,7 @@ fields:
       max: null
       min: 0
       prefix: null
-      previewCurrency: ''
+      previewCurrency: null
       previewFormat: decimal
       size: null
       suffix: null

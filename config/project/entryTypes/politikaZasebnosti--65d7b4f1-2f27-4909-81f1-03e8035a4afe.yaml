@@ -2,6 +2,7 @@ fieldLayouts:
   7fa3ed9d-342f-4d3d-9f34-d65b6dabd6e5:
     tabs:
       -
+        elementCondition: null
         elements:
           -
             autocapitalize: true
@@ -9,7 +10,9 @@ fieldLayouts:
             autocorrect: true
             class: null
             disabled: false
+            elementCondition: null
             id: null
+            inputType: null
             instructions: null
             label: null
             max: null
@@ -23,37 +26,51 @@ fieldLayouts:
             step: null
             tip: null
             title: null
-            type: craft\fieldlayoutelements\EntryTitleField
+            type: craft\fieldlayoutelements\entries\EntryTitleField
+            uid: be219e3d-5bdf-43af-9767-66ea195d7a2d
+            userCondition: null
             warning: null
             width: 100
           -
+            elementCondition: null
             fieldUid: 70083a40-a037-4b8b-8cb0-36c692f86ab2 # Blog info
             instructions: null
             label: null
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
+            uid: 7703c302-1260-4004-bf81-a4ecb3d0710a
+            userCondition: null
             warning: null
             width: 100
         name: Content
-        sortOrder: 1
+        uid: 85cb6770-1824-4a57-a9b6-16286ad35e10
+        userCondition: null
       -
+        elementCondition: null
         elements:
           -
+            elementCondition: null
             fieldUid: 9f759111-b98e-458e-ae32-997bdd29c8d5 # SEO
             instructions: null
             label: null
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
+            uid: 989c163d-ee74-427e-8e3f-8daefac901ad
+            userCondition: null
             warning: null
             width: 100
         name: SEO
-        sortOrder: 2
+        uid: 17125b41-0665-4d0f-b42f-61d0d68ea8b2
+        userCondition: null
 handle: politikaZasebnosti
 hasTitleField: false
 name: 'Politika zasebnosti'
 section: 9eb025d8-45fc-43eb-a398-7bdae4675067 # Politika zasebnosti
+showStatusField: true
+slugTranslationKeyFormat: null
+slugTranslationMethod: site
 sortOrder: 1
 titleFormat: '{section.name|raw}'
 titleTranslationKeyFormat: null

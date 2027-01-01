@@ -2,6 +2,7 @@ fieldLayouts:
   e35f9216-44e0-4ae1-b262-caf8a58ba9a8:
     tabs:
       -
+        elementCondition: null
         elements:
           -
             autocapitalize: true
@@ -9,7 +10,9 @@ fieldLayouts:
             autocorrect: true
             class: null
             disabled: false
+            elementCondition: null
             id: null
+            inputType: null
             instructions: null
             label: null
             max: null
@@ -23,37 +26,51 @@ fieldLayouts:
             step: null
             tip: null
             title: null
-            type: craft\fieldlayoutelements\EntryTitleField
+            type: craft\fieldlayoutelements\entries\EntryTitleField
+            uid: faefbd14-17ea-40e2-9e1e-faebe4f2edb7
+            userCondition: null
             warning: null
             width: 100
           -
+            elementCondition: null
             fieldUid: 70083a40-a037-4b8b-8cb0-36c692f86ab2 # Blog info
             instructions: null
             label: null
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
+            uid: d8e37d0a-f567-42b8-8d6d-efb73f03fec4
+            userCondition: null
             warning: null
             width: 100
         name: Content
-        sortOrder: 1
+        uid: 1ff824a5-960c-4211-8144-bbed73110138
+        userCondition: null
       -
+        elementCondition: null
         elements:
           -
+            elementCondition: null
             fieldUid: 9f759111-b98e-458e-ae32-997bdd29c8d5 # SEO
             instructions: null
             label: null
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
+            uid: eb257353-697c-456a-8567-a98cbc417fac
+            userCondition: null
             warning: null
             width: 100
         name: SEO
-        sortOrder: 2
+        uid: ef2993bb-c617-48c4-ba43-2802136b1f27
+        userCondition: null
 handle: pogojiUporabe
 hasTitleField: false
 name: 'Pogoji uporabe'
 section: 31d581ae-ec2f-4b92-9600-3ace1580a7b1 # Pogoji uporabe
+showStatusField: true
+slugTranslationKeyFormat: null
+slugTranslationMethod: site
 sortOrder: 1
 titleFormat: '{section.name|raw}'
 titleTranslationKeyFormat: null

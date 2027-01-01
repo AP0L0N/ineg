@@ -2,10 +2,12 @@ columnSuffix: null
 contentColumnType: string
 fieldGroup: 07272e42-3e7d-4087-98a4-6eeb9adaf23b # Projects
 handle: projectInfo
-instructions: ''
+instructions: null
 name: 'Project info'
 searchable: true
 settings:
+  blockTypeFields: 0
+  changedFieldIndicator: null
   columns:
     __assoc__:
       -
@@ -59,13 +61,12 @@ settings:
               - ''
   contentTable: '{{%stc_projectinfo}}'
   fieldLayout: matrix
-  maxRows: ''
-  minRows: ''
-  placeholderKey: null
+  maxRows: null
+  minRows: null
   propagationKeyFormat: null
   propagationMethod: all
-  selectionLabel: ''
-  staticField: '1'
+  selectionLabel: null
+  staticField: true
 translationKeyFormat: null
 translationMethod: site
 type: verbb\supertable\fields\SuperTableField

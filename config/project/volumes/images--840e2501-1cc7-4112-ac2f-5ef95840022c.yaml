@@ -2,6 +2,7 @@ fieldLayouts:
   39a4a65f-5756-49ec-a0fc-6493f60ffe30:
     tabs:
       -
+        elementCondition: null
         elements:
           -
             autocapitalize: true
@@ -9,7 +10,9 @@ fieldLayouts:
             autocorrect: true
             class: null
             disabled: false
+            elementCondition: null
             id: null
+            inputType: null
             instructions: null
             label: null
             max: null
@@ -23,18 +26,19 @@ fieldLayouts:
             step: null
             tip: null
             title: null
-            type: craft\fieldlayoutelements\AssetTitleField
+            type: craft\fieldlayoutelements\assets\AssetTitleField
+            uid: 74272168-7c4d-4f6e-bcfa-222dff7754a4
+            userCondition: null
             warning: null
             width: 100
         name: Content
-        sortOrder: 1
+        uid: d5ffc981-c92a-4ddd-908c-c8c300ce62d1
+        userCondition: null
+fs: images
 handle: images
-hasUrls: true
 name: Images
-settings:
-  path: '@webroot/assets/uploads/images'
 sortOrder: 1
 titleTranslationKeyFormat: null
 titleTranslationMethod: site
-type: craft\volumes\Local
-url: '@web/assets/uploads/images'
+transformFs: null
+transformSubpath: ''

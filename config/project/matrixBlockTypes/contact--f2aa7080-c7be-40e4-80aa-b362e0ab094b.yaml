@@ -3,28 +3,35 @@ fieldLayouts:
   a27f8d61-7438-4d8d-a152-a4abb91551af:
     tabs:
       -
+        elementCondition: null
         elements:
           -
+            elementCondition: null
             fieldUid: d7e96fa9-afd3-4a3f-acca-354f9b154d51 # Kontakt
             instructions: null
             label: null
             required: true
             tip: null
             type: craft\fieldlayoutelements\CustomField
+            uid: e7501e09-86b3-49e3-9ddc-24a82d1ef6d1
+            userCondition: null
             warning: null
             width: 100
         name: Content
-        sortOrder: 1
+        uid: 2eb1d44f-1554-4aa2-8efc-68acc3e6a835
+        userCondition: null
 fields:
   d7e96fa9-afd3-4a3f-acca-354f9b154d51: # Kontakt
     columnSuffix: null
     contentColumnType: string
     fieldGroup: null
     handle: contact
-    instructions: ''
+    instructions: null
     name: Kontakt
     searchable: false
     settings:
+      blockTypeFields: 0
+      changedFieldIndicator: null
       columns:
         __assoc__:
           -
@@ -78,13 +85,12 @@ fields:
                   - ''
       contentTable: '{{%stc_6_contact}}'
       fieldLayout: matrix
-      maxRows: ''
-      minRows: ''
-      placeholderKey: null
+      maxRows: null
+      minRows: null
       propagationKeyFormat: null
       propagationMethod: all
-      selectionLabel: ''
-      staticField: '1'
+      selectionLabel: null
+      staticField: true
     translationKeyFormat: null
     translationMethod: site
     type: verbb\supertable\fields\SuperTableField

@@ -1,3 +1,4 @@
+fill: null
 format: jpg
 handle: fullModule
 height: 600
@@ -6,4 +7,5 @@ mode: crop
 name: 'Full module'
 position: center-center
 quality: 82
+upscale: true
 width: 2200

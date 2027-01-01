@@ -2,10 +2,12 @@ columnSuffix: null
 contentColumnType: string
 fieldGroup: 9e23dd8e-79e5-40d4-9264-8106bed610cf # Blog
 handle: blogInfo
-instructions: ''
+instructions: null
 name: 'Blog info'
 searchable: true
 settings:
+  blockTypeFields: 0
+  changedFieldIndicator: null
   columns:
     __assoc__:
       -
@@ -45,13 +47,12 @@ settings:
               - ''
   contentTable: '{{%stc_bloginfo}}'
   fieldLayout: matrix
-  maxRows: ''
-  minRows: ''
-  placeholderKey: null
+  maxRows: null
+  minRows: null
   propagationKeyFormat: null
   propagationMethod: all
-  selectionLabel: ''
-  staticField: '1'
+  selectionLabel: null
+  staticField: true
 translationKeyFormat: null
 translationMethod: site
 type: verbb\supertable\fields\SuperTableField

@@ -1,104 +1,132 @@
+changedFieldIndicator: null
 field: d7e96fa9-afd3-4a3f-acca-354f9b154d51 # Kontakt
 fieldLayouts:
   2d5bf6dc-2441-48de-8c70-5c8d7e659db9:
     tabs:
       -
+        elementCondition: null
         elements:
           -
+            elementCondition: null
             fieldUid: 541d6f1f-6c1d-4318-b2bf-6e0a1d021227 # Slika ozadja
             instructions: null
             label: null
             required: true
             tip: null
             type: craft\fieldlayoutelements\CustomField
+            uid: 4dfee365-54db-40c3-941c-1bfb099f159a
+            userCondition: null
             warning: null
             width: 100
           -
+            elementCondition: null
             fieldUid: 749496c6-f872-4765-a6d0-f05ed420e88b # Naslov
             instructions: null
             label: null
             required: true
             tip: null
             type: craft\fieldlayoutelements\CustomField
+            uid: 95612040-82a4-48ce-966c-7dd4ae7272b2
+            userCondition: null
             warning: null
             width: 100
           -
+            elementCondition: null
             fieldUid: 24dc210e-38c4-4001-95be-c55411153807 # Podnaslov
             instructions: null
             label: null
             required: true
             tip: null
             type: craft\fieldlayoutelements\CustomField
+            uid: a7e344cd-358a-41f8-b2ef-5ae036d20d7c
+            userCondition: null
             warning: null
             width: 100
           -
+            elementCondition: null
             fieldUid: 7e7d9b29-8e4f-46a9-9ab0-3dd77631f809 # Slika mape
             instructions: null
             label: null
             required: true
             tip: null
             type: craft\fieldlayoutelements\CustomField
+            uid: 55bfb4eb-e2b0-4a25-b970-0e1a926cc122
+            userCondition: null
             warning: null
             width: 100
           -
+            elementCondition: null
             fieldUid: c97c3d2e-90f0-4818-8eaa-97454e26d192 # Opis
             instructions: null
             label: null
             required: true
             tip: null
             type: craft\fieldlayoutelements\CustomField
+            uid: 6f0ffb76-046f-499d-a64b-2d2db68f8618
+            userCondition: null
             warning: null
             width: 100
           -
+            elementCondition: null
             fieldUid: c5672212-4033-4f25-8062-4e9d57f6ef79 # Povezava
             instructions: null
             label: null
             required: true
             tip: null
             type: craft\fieldlayoutelements\CustomField
+            uid: a9217602-01f7-435c-a796-b1eddc3e3358
+            userCondition: null
             warning: null
             width: 100
           -
+            elementCondition: null
             fieldUid: f08fdb5b-8fe2-47af-883b-5ee2950d182d # Naziv povezave
             instructions: null
             label: null
             required: true
             tip: null
             type: craft\fieldlayoutelements\CustomField
+            uid: 6a2fa68f-668b-4077-bd30-5fb0a8c43ebc
+            userCondition: null
             warning: null
             width: 100
         name: Content
-        sortOrder: 1
+        uid: 32dba2c9-ed7f-4bb7-a35f-70099e302938
+        userCondition: null
 fields:
   7e7d9b29-8e4f-46a9-9ab0-3dd77631f809: # Slika mape
     columnSuffix: null
     contentColumnType: string
     fieldGroup: null
     handle: image
-    instructions: ''
+    instructions: null
     name: 'Slika mape'
     searchable: true
     settings:
       allowSelfRelations: false
+      allowSubfolders: false
       allowUploads: true
       allowedKinds:
         - image
+      branchLimit: null
       defaultUploadLocationSource: 'volume:840e2501-1cc7-4112-ac2f-5ef95840022c' # Images
-      defaultUploadLocationSubpath: ''
-      limit: '1'
+      defaultUploadLocationSubpath: null
       localizeRelations: false
+      maintainHierarchy: false
+      maxRelations: 1
+      minRelations: null
       previewMode: full
-      restrictFiles: '1'
-      selectionLabel: ''
+      restrictFiles: true
+      restrictLocation: true
+      restrictedDefaultUploadSubpath: null
+      restrictedLocationSource: 'volume:840e2501-1cc7-4112-ac2f-5ef95840022c' # Images
+      restrictedLocationSubpath: null
+      selectionLabel: null
       showSiteMenu: true
       showUnpermittedFiles: false
       showUnpermittedVolumes: false
-      singleUploadLocationSource: 'volume:840e2501-1cc7-4112-ac2f-5ef95840022c' # Images
-      singleUploadLocationSubpath: ''
-      source: null
       sources: '*'
       targetSiteId: null
-      useSingleFolder: true
       validateRelatedElements: false
       viewMode: large
     translationKeyFormat: null
@@ -109,16 +137,16 @@ fields:
     contentColumnType: text
     fieldGroup: null
     handle: subTitle
-    instructions: ''
+    instructions: null
     name: Podnaslov
     searchable: true
     settings:
       byteLimit: null
       charLimit: null
-      code: ''
+      code: false
       columnType: null
-      initialRows: '4'
-      multiline: ''
+      initialRows: 4
+      multiline: false
       placeholder: null
       uiMode: normal
     translationKeyFormat: null
@@ -129,30 +157,34 @@ fields:
     contentColumnType: string
     fieldGroup: null
     handle: backgroundImage
-    instructions: ''
+    instructions: null
     name: 'Slika ozadja'
     searchable: true
     settings:
       allowSelfRelations: false
+      allowSubfolders: false
       allowUploads: true
       allowedKinds:
         - image
+      branchLimit: null
       defaultUploadLocationSource: 'volume:840e2501-1cc7-4112-ac2f-5ef95840022c' # Images
-      defaultUploadLocationSubpath: ''
-      limit: '1'
+      defaultUploadLocationSubpath: null
       localizeRelations: false
+      maintainHierarchy: false
+      maxRelations: 1
+      minRelations: null
       previewMode: full
-      restrictFiles: '1'
-      selectionLabel: ''
+      restrictFiles: true
+      restrictLocation: true
+      restrictedDefaultUploadSubpath: null
+      restrictedLocationSource: 'volume:840e2501-1cc7-4112-ac2f-5ef95840022c' # Images
+      restrictedLocationSubpath: null
+      selectionLabel: null
       showSiteMenu: true
       showUnpermittedFiles: false
       showUnpermittedVolumes: false
-      singleUploadLocationSource: 'volume:840e2501-1cc7-4112-ac2f-5ef95840022c' # Images
-      singleUploadLocationSubpath: ''
-      source: null
       sources: '*'
       targetSiteId: null
-      useSingleFolder: true
       validateRelatedElements: false
       viewMode: large
     translationKeyFormat: null
@@ -163,16 +195,16 @@ fields:
     contentColumnType: text
     fieldGroup: null
     handle: heading
-    instructions: ''
+    instructions: null
     name: Naslov
     searchable: true
     settings:
       byteLimit: null
       charLimit: null
-      code: ''
+      code: false
       columnType: null
-      initialRows: '4'
-      multiline: ''
+      initialRows: 4
+      multiline: false
       placeholder: null
       uiMode: normal
     translationKeyFormat: null
@@ -183,7 +215,7 @@ fields:
     contentColumnType: text
     fieldGroup: null
     handle: description
-    instructions: ''
+    instructions: null
     name: Opis
     searchable: true
     settings:
@@ -193,13 +225,13 @@ fields:
       configSelectionMode: choose
       defaultTransform: ''
       manualConfig: ''
-      purifierConfig: ''
-      purifyHtml: '1'
+      purifierConfig: null
+      purifyHtml: true
       redactorConfig: Standard.json
-      removeEmptyTags: '1'
-      removeInlineStyles: '1'
-      removeNbsp: '1'
-      showHtmlButtonForNonAdmins: ''
+      removeEmptyTags: true
+      removeInlineStyles: true
+      removeNbsp: true
+      showHtmlButtonForNonAdmins: false
       showUnpermittedFiles: false
       showUnpermittedVolumes: false
       uiMode: enlarged
@@ -211,12 +243,11 @@ fields:
     contentColumnType: string(255)
     fieldGroup: null
     handle: buttonUrl
-    instructions: ''
+    instructions: null
     name: Povezava
     searchable: true
     settings:
-      maxLength: '255'
-      placeholder: null
+      maxLength: 255
       types:
         - url
     translationKeyFormat: null
@@ -227,16 +258,16 @@ fields:
     contentColumnType: text
     fieldGroup: null
     handle: buttonTitle
-    instructions: ''
+    instructions: null
     name: 'Naziv povezave'
     searchable: true
     settings:
       byteLimit: null
       charLimit: null
-      code: ''
+      code: false
       columnType: null
-      initialRows: '4'
-      multiline: ''
+      initialRows: 4
+      multiline: false
       placeholder: null
       uiMode: normal
     translationKeyFormat: null

@@ -2,6 +2,7 @@ fieldLayouts:
   249b7fe2-c072-480b-9077-161cbd7d79c1:
     tabs:
       -
+        elementCondition: null
         elements:
           -
             autocapitalize: true
@@ -9,7 +10,9 @@ fieldLayouts:
             autocorrect: true
             class: null
             disabled: false
+            elementCondition: null
             id: null
+            inputType: null
             instructions: null
             label: null
             max: null
@@ -23,24 +26,33 @@ fieldLayouts:
             step: null
             tip: null
             title: null
-            type: craft\fieldlayoutelements\EntryTitleField
+            type: craft\fieldlayoutelements\entries\EntryTitleField
+            uid: dd174b47-ffbb-4c55-bce8-80b77bb2659c
+            userCondition: null
             warning: null
             width: 100
           -
+            elementCondition: null
             fieldUid: f9e876c0-dde6-4567-865c-90ea15117494 # FAQ - answer
             instructions: null
             label: null
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
+            uid: 85cce57b-c8b0-4c04-b69d-e61acb99aa50
+            userCondition: null
             warning: null
             width: 100
         name: Content
-        sortOrder: 1
+        uid: fbe56a88-e8b6-48c9-ad5f-71827ae9d8cd
+        userCondition: null
 handle: default
 hasTitleField: true
 name: Default
 section: 5a78a8b0-e06b-42b3-ba83-d44dcb689a55 # FAQ
+showStatusField: true
+slugTranslationKeyFormat: null
+slugTranslationMethod: site
 sortOrder: 1
 titleFormat: null
 titleTranslationKeyFormat: null

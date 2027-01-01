@@ -3,28 +3,35 @@ fieldLayouts:
   d1e18756-6eb6-4598-85ac-72b4aae41d7c:
     tabs:
       -
+        elementCondition: null
         elements:
           -
+            elementCondition: null
             fieldUid: aecc5163-7f79-4985-b4c0-4897bfe78777 # Info modul (objave)
             instructions: null
             label: null
             required: true
             tip: null
             type: craft\fieldlayoutelements\CustomField
+            uid: 98a0323d-63e1-4022-82ff-7d1755a7279f
+            userCondition: null
             warning: null
             width: 100
         name: Content
-        sortOrder: 1
+        uid: 3d295e03-01d0-408b-b5cc-3b92594032df
+        userCondition: null
 fields:
   aecc5163-7f79-4985-b4c0-4897bfe78777: # Info modul (objave)
     columnSuffix: null
     contentColumnType: string
     fieldGroup: null
     handle: infoModule2
-    instructions: ''
+    instructions: null
     name: 'Info modul (objave)'
     searchable: false
     settings:
+      blockTypeFields: 0
+      changedFieldIndicator: null
       columns:
         __assoc__:
           -
@@ -57,13 +64,12 @@ fields:
                   - ''
       contentTable: '{{%stc_15_infomodule2}}'
       fieldLayout: matrix
-      maxRows: '3'
-      minRows: '3'
-      placeholderKey: null
+      maxRows: 3
+      minRows: 3
       propagationKeyFormat: null
       propagationMethod: all
-      selectionLabel: ''
-      staticField: ''
+      selectionLabel: null
+      staticField: null
     translationKeyFormat: null
     translationMethod: site
     type: verbb\supertable\fields\SuperTableField

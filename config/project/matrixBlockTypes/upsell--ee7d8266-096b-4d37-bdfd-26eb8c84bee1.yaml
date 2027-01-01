@@ -3,28 +3,35 @@ fieldLayouts:
   1d5e41df-2e4f-4b02-aa03-7fcc15e5889b:
     tabs:
       -
+        elementCondition: null
         elements:
           -
+            elementCondition: null
             fieldUid: 69f71b79-4a92-4284-8c0d-3322e48f91f8 # Garancije
             instructions: null
             label: null
             required: true
             tip: null
             type: craft\fieldlayoutelements\CustomField
+            uid: 5391b415-6129-4633-9715-b1896fe25fda
+            userCondition: null
             warning: null
             width: 100
         name: Content
-        sortOrder: 1
+        uid: db6c538a-db2c-4185-baa9-c99cb5318478
+        userCondition: null
 fields:
   69f71b79-4a92-4284-8c0d-3322e48f91f8: # Garancije
     columnSuffix: null
     contentColumnType: string
     fieldGroup: null
     handle: upsell
-    instructions: ''
+    instructions: null
     name: Garancije
     searchable: false
     settings:
+      blockTypeFields: 0
+      changedFieldIndicator: null
       columns:
         __assoc__:
           -
@@ -71,13 +78,12 @@ fields:
                   - ''
       contentTable: '{{%stc_19_upsell}}'
       fieldLayout: matrix
-      maxRows: ''
-      minRows: ''
-      placeholderKey: null
+      maxRows: null
+      minRows: null
       propagationKeyFormat: null
       propagationMethod: all
-      selectionLabel: ''
-      staticField: '1'
+      selectionLabel: null
+      staticField: true
     translationKeyFormat: null
     translationMethod: site
     type: verbb\supertable\fields\SuperTableField

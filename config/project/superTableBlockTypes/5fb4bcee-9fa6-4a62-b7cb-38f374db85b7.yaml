@@ -1,54 +1,69 @@
+changedFieldIndicator: null
 field: 1ba263b9-68c8-4619-9a94-dcd98c2d31fa # Storitve in opisi
 fieldLayouts:
   e0017326-a774-4447-aa32-5b8e22153a93:
     tabs:
       -
+        elementCondition: null
         elements:
           -
+            elementCondition: null
             fieldUid: 2a871ad8-2165-4bc3-9cfc-f288b4691187 # Active
             instructions: null
             label: null
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
+            uid: 7b6ecc0f-c6d5-42b1-8099-d10f75ecc48d
+            userCondition: null
             warning: null
             width: 100
           -
+            elementCondition: null
             fieldUid: 3a2a2156-215a-446e-9924-647776d9a890 # Povezana storitev
             instructions: null
             label: null
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
+            uid: 5f46b645-a2a2-408b-b92f-50903b82d606
+            userCondition: null
             warning: null
             width: 100
           -
+            elementCondition: null
             fieldUid: ea35875e-adac-45da-8bdd-c68f5099e6af # Prikazne slike
             instructions: null
             label: null
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
+            uid: 6b881e4f-bc9b-4e04-822e-831668ccca49
+            userCondition: null
             warning: null
             width: 100
           -
+            elementCondition: null
             fieldUid: 539ef7b3-fc80-4eff-a351-a9ceb63810a3 # Kratek opis
             instructions: null
             label: null
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
+            uid: 27bd8893-3c1e-434f-a738-ab45358345ea
+            userCondition: null
             warning: null
             width: 100
         name: Content
-        sortOrder: 1
+        uid: 8095fe69-9eb7-4054-94e3-20006922c067
+        userCondition: null
 fields:
   2a871ad8-2165-4bc3-9cfc-f288b4691187: # Active
     columnSuffix: yqwhlblg
     contentColumnType: boolean
     fieldGroup: null
     handle: active
-    instructions: ''
+    instructions: null
     name: Active
     searchable: false
     settings:
@@ -63,16 +78,18 @@ fields:
     contentColumnType: string
     fieldGroup: null
     handle: povezanaStoritev
-    instructions: ''
+    instructions: null
     name: 'Povezana storitev'
     searchable: false
     settings:
       allowSelfRelations: false
-      limit: '1'
+      branchLimit: null
       localizeRelations: false
-      selectionLabel: ''
+      maintainHierarchy: false
+      maxRelations: 1
+      minRelations: null
+      selectionLabel: null
       showSiteMenu: true
-      source: null
       sources:
         - 'single:929a2ea6-e079-4dcb-b4bd-9b86dadead42' # Gradnja hiš
         - 'single:80e273cc-61c2-41ad-8667-179e39a593b6' # Lesene ograje
@@ -91,16 +108,16 @@ fields:
     contentColumnType: text
     fieldGroup: null
     handle: kratekOpis
-    instructions: ''
+    instructions: null
     name: 'Kratek opis'
     searchable: false
     settings:
       byteLimit: null
       charLimit: null
-      code: ''
+      code: false
       columnType: null
-      initialRows: '4'
-      multiline: '1'
+      initialRows: 4
+      multiline: true
       placeholder: null
       uiMode: normal
     translationKeyFormat: null
@@ -111,31 +128,35 @@ fields:
     contentColumnType: string
     fieldGroup: null
     handle: prikazneSlike
-    instructions: ''
+    instructions: null
     name: 'Prikazne slike'
     searchable: false
     settings:
       allowSelfRelations: false
+      allowSubfolders: false
       allowUploads: true
       allowedKinds:
         - image
+      branchLimit: null
       defaultUploadLocationSource: 'volume:840e2501-1cc7-4112-ac2f-5ef95840022c' # Images
-      defaultUploadLocationSubpath: ''
-      limit: ''
+      defaultUploadLocationSubpath: null
       localizeRelations: false
+      maintainHierarchy: false
+      maxRelations: null
+      minRelations: null
       previewMode: full
-      restrictFiles: '1'
-      selectionLabel: ''
+      restrictFiles: true
+      restrictLocation: false
+      restrictedDefaultUploadSubpath: null
+      restrictedLocationSource: 'volume:840e2501-1cc7-4112-ac2f-5ef95840022c' # Images
+      restrictedLocationSubpath: null
+      selectionLabel: null
       showSiteMenu: true
       showUnpermittedFiles: false
       showUnpermittedVolumes: false
-      singleUploadLocationSource: 'volume:840e2501-1cc7-4112-ac2f-5ef95840022c' # Images
-      singleUploadLocationSubpath: ''
-      source: null
       sources:
         - 'volume:840e2501-1cc7-4112-ac2f-5ef95840022c' # Images
       targetSiteId: null
-      useSingleFolder: false
       validateRelatedElements: false
       viewMode: large
     translationKeyFormat: null

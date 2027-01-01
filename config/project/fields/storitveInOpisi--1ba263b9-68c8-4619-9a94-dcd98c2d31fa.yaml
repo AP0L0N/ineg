@@ -2,10 +2,12 @@ columnSuffix: null
 contentColumnType: string
 fieldGroup: e8bcd847-b23d-480f-b790-274c3b6afe91 # Global
 handle: storitveInOpisi
-instructions: ''
+instructions: null
 name: 'Storitve in opisi'
 searchable: false
 settings:
+  blockTypeFields: 0
+  changedFieldIndicator: null
   columns:
     __assoc__:
       -
@@ -31,13 +33,12 @@ settings:
               - ''
   contentTable: '{{%stc_storitveinopisi}}'
   fieldLayout: matrix
-  maxRows: ''
-  minRows: ''
-  placeholderKey: null
+  maxRows: null
+  minRows: null
   propagationKeyFormat: null
   propagationMethod: all
-  selectionLabel: ''
-  staticField: ''
+  selectionLabel: null
+  staticField: null
 translationKeyFormat: null
 translationMethod: site
 type: verbb\supertable\fields\SuperTableField

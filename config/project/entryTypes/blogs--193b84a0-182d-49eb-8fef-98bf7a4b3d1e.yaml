@@ -2,6 +2,7 @@ fieldLayouts:
   abd9cea3-74dd-41c8-ac95-ed57ea5912f9:
     tabs:
       -
+        elementCondition: null
         elements:
           -
             autocapitalize: true
@@ -9,7 +10,9 @@ fieldLayouts:
             autocorrect: true
             class: null
             disabled: false
+            elementCondition: null
             id: null
+            inputType: null
             instructions: null
             label: null
             max: null
@@ -23,46 +26,63 @@ fieldLayouts:
             step: null
             tip: null
             title: null
-            type: craft\fieldlayoutelements\EntryTitleField
+            type: craft\fieldlayoutelements\entries\EntryTitleField
+            uid: 69701fa6-54b2-4f4a-a9a5-47100e68dfa2
+            userCondition: null
             warning: null
             width: 100
           -
+            elementCondition: null
             fieldUid: 70083a40-a037-4b8b-8cb0-36c692f86ab2 # Blog info
             instructions: null
             label: null
-            required: '0'
+            required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
+            uid: 4dda9814-eeb5-4fca-a297-de1de221fe25
+            userCondition: null
             warning: null
             width: 100
           -
+            elementCondition: null
             fieldUid: 9647b4e4-45a4-450d-bdeb-5dc9c42484c9 # Kategorija
             instructions: null
             label: null
-            required: '0'
+            required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
+            uid: 64339edd-4ec6-4aac-8ba2-e375a1944705
+            userCondition: null
             warning: null
             width: 100
         name: 'Tab 1'
-        sortOrder: 1
+        uid: 5f622697-5e41-44df-b7c7-ede25201f91e
+        userCondition: null
       -
+        elementCondition: null
         elements:
           -
+            elementCondition: null
             fieldUid: 757d07c9-84fb-496b-a745-1bcad64ff844 # Blog SEO
             instructions: null
             label: null
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
+            uid: 47b82bce-edc2-4264-8149-1ee00c610adb
+            userCondition: null
             warning: null
             width: 100
         name: SEO
-        sortOrder: 2
+        uid: da008896-de9e-437e-9175-32b7fef6bf00
+        userCondition: null
 handle: blogs
 hasTitleField: false
 name: Blogs
 section: ba381812-4441-4394-ad5d-73f71125bb77 # Blogs
+showStatusField: true
+slugTranslationKeyFormat: null
+slugTranslationMethod: site
 sortOrder: 1
 titleFormat: '{{ blogInfo.naslov }}'
 titleTranslationKeyFormat: null

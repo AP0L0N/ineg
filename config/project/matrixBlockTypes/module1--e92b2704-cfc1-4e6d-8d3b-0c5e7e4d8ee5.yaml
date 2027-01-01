@@ -3,37 +3,47 @@ fieldLayouts:
   c0d8a683-c25b-4543-9729-b987e07ee652:
     tabs:
       -
+        elementCondition: null
         elements:
           -
+            elementCondition: null
             fieldUid: c083a733-f2ea-44e8-a565-5de4ef110d19 # Module 1
             instructions: null
             label: null
             required: true
             tip: null
             type: craft\fieldlayoutelements\CustomField
+            uid: bbe507bc-031c-4f67-866b-19447b0fa6ef
+            userCondition: null
             warning: null
             width: 100
           -
+            elementCondition: null
             fieldUid: eb4f802e-39b8-4aa3-a400-33f7216df54d # Custom CSS Classes
             instructions: null
             label: null
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
+            uid: 82864295-d884-425f-9d6f-0c6ceb87b96f
+            userCondition: null
             warning: null
             width: 100
         name: Content
-        sortOrder: 1
+        uid: 166434d9-e4f1-4ae6-b713-6a98f58e748b
+        userCondition: null
 fields:
   c083a733-f2ea-44e8-a565-5de4ef110d19: # Module 1
     columnSuffix: null
     contentColumnType: string
     fieldGroup: null
     handle: module1
-    instructions: ''
+    instructions: null
     name: 'Module 1'
     searchable: false
     settings:
+      blockTypeFields: 0
+      changedFieldIndicator: null
       columns:
         __assoc__:
           -
@@ -87,13 +97,12 @@ fields:
                   - ''
       contentTable: '{{%stc_2_module1}}'
       fieldLayout: matrix
-      maxRows: ''
-      minRows: ''
-      placeholderKey: null
+      maxRows: null
+      minRows: null
       propagationKeyFormat: null
       propagationMethod: all
-      selectionLabel: ''
-      staticField: '1'
+      selectionLabel: null
+      staticField: true
     translationKeyFormat: null
     translationMethod: site
     type: verbb\supertable\fields\SuperTableField
@@ -102,16 +111,16 @@ fields:
     contentColumnType: text
     fieldGroup: null
     handle: customCssClasses
-    instructions: ''
+    instructions: null
     name: 'Custom CSS Classes'
     searchable: false
     settings:
       byteLimit: null
       charLimit: null
-      code: ''
+      code: false
       columnType: null
-      initialRows: '4'
-      multiline: ''
+      initialRows: 4
+      multiline: false
       placeholder: null
       uiMode: normal
     translationKeyFormat: null

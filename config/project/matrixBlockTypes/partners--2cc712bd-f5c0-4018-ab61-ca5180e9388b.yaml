@@ -3,25 +3,30 @@ fieldLayouts:
   b9cc4b67-0abc-4258-9c81-2be6d48d5614:
     tabs:
       -
+        elementCondition: null
         elements:
           -
+            elementCondition: null
             fieldUid: fe2d67e1-17f2-4738-96c4-991be53eb224 # Naši partnerji
             instructions: null
             label: null
             required: true
             tip: null
             type: craft\fieldlayoutelements\CustomField
+            uid: 878d3bc2-faa0-470e-9d5d-134cdec38119
+            userCondition: null
             warning: null
             width: 100
         name: Content
-        sortOrder: 1
+        uid: 96e4d8bb-1413-452d-b9ff-570a443ff536
+        userCondition: null
 fields:
   fe2d67e1-17f2-4738-96c4-991be53eb224: # Naši partnerji
     columnSuffix: null
     contentColumnType: boolean
     fieldGroup: null
     handle: partners
-    instructions: ''
+    instructions: null
     name: 'Naši partnerji'
     searchable: false
     settings:

@@ -2,6 +2,7 @@ fieldLayouts:
   1733c33e-40bd-49d7-b6dd-30727141bb4e:
     tabs:
       -
+        elementCondition: null
         elements:
           -
             autocapitalize: true
@@ -9,7 +10,9 @@ fieldLayouts:
             autocorrect: true
             class: null
             disabled: false
+            elementCondition: null
             id: null
+            inputType: null
             instructions: null
             label: null
             max: null
@@ -23,46 +26,63 @@ fieldLayouts:
             step: null
             tip: null
             title: null
-            type: craft\fieldlayoutelements\EntryTitleField
+            type: craft\fieldlayoutelements\entries\EntryTitleField
+            uid: 57a0b56f-1817-4407-ac6b-d1d4eaba7617
+            userCondition: null
             warning: null
             width: 100
           -
+            elementCondition: null
             fieldUid: 8b693f15-2c19-4ee8-aee2-63760a7a71cb # Project info
             instructions: null
             label: null
-            required: '0'
+            required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
+            uid: a01996a5-8168-47dc-b19e-b33d9d67253d
+            userCondition: null
             warning: null
             width: 100
           -
+            elementCondition: null
             fieldUid: 9647b4e4-45a4-450d-bdeb-5dc9c42484c9 # Kategorija
             instructions: null
             label: null
-            required: '0'
+            required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
+            uid: 1cfaa2cb-560a-4bff-93e3-cc4f05b4bbbc
+            userCondition: null
             warning: null
             width: 100
         name: 'Tab 1'
-        sortOrder: 1
+        uid: c501622e-c974-4501-9e26-c9193e1a7de3
+        userCondition: null
       -
+        elementCondition: null
         elements:
           -
+            elementCondition: null
             fieldUid: 9f759111-b98e-458e-ae32-997bdd29c8d5 # SEO
             instructions: null
             label: null
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
+            uid: e5869b05-a710-4aa1-a3e3-181ebe3cc252
+            userCondition: null
             warning: null
             width: 100
         name: SEO
-        sortOrder: 2
+        uid: 18e5c1b1-bac9-4c58-bfba-6d3089c6805b
+        userCondition: null
 handle: projekti
 hasTitleField: false
 name: Projekti
 section: 5772ffb1-79d4-4e6f-ab79-593e6c532409 # Projekti
+showStatusField: true
+slugTranslationKeyFormat: null
+slugTranslationMethod: site
 sortOrder: 1
 titleFormat: '{{ projectInfo.nazivProjekta }}'
 titleTranslationKeyFormat: null

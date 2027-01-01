@@ -3,25 +3,30 @@ fieldLayouts:
   147ccf14-bcff-4159-ab8c-f2ad4dc39707:
     tabs:
       -
+        elementCondition: null
         elements:
           -
+            elementCondition: null
             fieldUid: 913e1687-6ce2-4045-b9b4-cbf2f5c6ec65 # Video
             instructions: null
             label: null
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
+            uid: 1b7a821d-e5ac-4f2f-8820-c8eada3fdfc2
+            userCondition: null
             warning: null
             width: 100
         name: Content
-        sortOrder: 1
+        uid: f5a019f2-362f-449c-8e3e-c6d1226bc067
+        userCondition: null
 fields:
   913e1687-6ce2-4045-b9b4-cbf2f5c6ec65: # Video
     columnSuffix: null
     contentColumnType: boolean
     fieldGroup: null
     handle: video
-    instructions: ''
+    instructions: null
     name: Video
     searchable: false
     settings:

@@ -1,3 +1,4 @@
+fill: null
 format: jpg
 handle: sliderImage
 height: 650
@@ -6,4 +7,5 @@ mode: crop
 name: 'Slider image'
 position: center-center
 quality: 100
+upscale: true
 width: 2200

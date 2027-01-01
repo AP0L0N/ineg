@@ -2,16 +2,16 @@ columnSuffix: ptpiunwv
 contentColumnType: text
 fieldGroup: 9865aeb4-5dfc-4359-a8e3-e876e61edf16 # Povpraševanja
 handle: uporabnikImeInPriimek
-instructions: ''
+instructions: null
 name: 'Uporabnik - ime in priimek'
 searchable: false
 settings:
   byteLimit: null
   charLimit: null
-  code: ''
+  code: false
   columnType: null
-  initialRows: '4'
-  multiline: ''
+  initialRows: 4
+  multiline: false
   placeholder: null
   uiMode: normal
 translationKeyFormat: null

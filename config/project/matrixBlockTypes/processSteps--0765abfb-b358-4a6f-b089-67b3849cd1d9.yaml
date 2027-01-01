@@ -3,70 +3,87 @@ fieldLayouts:
   57b10015-0716-4917-a756-d8930beacbe4:
     tabs:
       -
+        elementCondition: null
         elements:
           -
+            elementCondition: null
             fieldUid: 267fc5e3-c68f-4413-bd80-f9b0b315c752 # Eyebrow
             instructions: null
             label: null
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
+            uid: 49ad34e2-328a-4489-a744-600d4a0aa908
+            userCondition: null
             warning: null
             width: 100
           -
+            elementCondition: null
             fieldUid: c2092bcd-8d2c-4119-934a-690b3b151cf0 # Heading
             instructions: null
             label: null
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
+            uid: a115a2ca-2082-4c5c-b3ff-ee9be445b3e2
+            userCondition: null
             warning: null
             width: 100
           -
+            elementCondition: null
             fieldUid: eb74cf06-2a19-4dca-8599-4d5c7b3ad558 # Heading highlight
             instructions: null
             label: null
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
+            uid: bcc456c9-f421-4a9c-b62b-10027baeea5b
+            userCondition: null
             warning: null
             width: 100
           -
+            elementCondition: null
             fieldUid: 769e699c-08d2-49fd-b93c-402b9eff7e6c # Description
             instructions: null
             label: null
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
+            uid: 8f9d7766-41d1-4ba8-8d41-2c0c2ca74b8e
+            userCondition: null
             warning: null
             width: 100
           -
+            elementCondition: null
             fieldUid: 93350a26-13db-4f7a-b6be-8f278819e22c # Steps
             instructions: null
             label: null
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
+            uid: bb561c92-6f9e-48a6-89dc-986866cea366
+            userCondition: null
             warning: null
             width: 100
         name: Content
-        sortOrder: 1
+        uid: efd2edda-8d82-47e7-a883-71bee37e711f
+        userCondition: null
 fields:
   267fc5e3-c68f-4413-bd80-f9b0b315c752: # Eyebrow
     columnSuffix: tolxjgau
     contentColumnType: text
     fieldGroup: null
     handle: eyebrow
-    instructions: ''
+    instructions: null
     name: Eyebrow
     searchable: false
     settings:
       byteLimit: null
       charLimit: null
-      code: ''
+      code: false
       columnType: null
-      initialRows: '4'
-      multiline: ''
+      initialRows: 4
+      multiline: false
       placeholder: null
       uiMode: normal
     translationKeyFormat: null
@@ -77,16 +94,16 @@ fields:
     contentColumnType: text
     fieldGroup: null
     handle: description
-    instructions: ''
+    instructions: null
     name: Description
     searchable: false
     settings:
       byteLimit: null
       charLimit: null
-      code: ''
+      code: false
       columnType: null
-      initialRows: '4'
-      multiline: '1'
+      initialRows: 4
+      multiline: true
       placeholder: null
       uiMode: normal
     translationKeyFormat: null
@@ -97,10 +114,12 @@ fields:
     contentColumnType: string
     fieldGroup: null
     handle: steps
-    instructions: ''
+    instructions: null
     name: Steps
     searchable: false
     settings:
+      blockTypeFields: 0
+      changedFieldIndicator: null
       columns:
         __assoc__:
           -
@@ -119,13 +138,12 @@ fields:
                   - ''
       contentTable: '{{%stc_34_steps}}'
       fieldLayout: table
-      maxRows: '5'
-      minRows: ''
-      placeholderKey: null
+      maxRows: 5
+      minRows: null
       propagationKeyFormat: null
       propagationMethod: all
-      selectionLabel: ''
-      staticField: ''
+      selectionLabel: null
+      staticField: null
     translationKeyFormat: null
     translationMethod: site
     type: verbb\supertable\fields\SuperTableField
@@ -134,16 +152,16 @@ fields:
     contentColumnType: text
     fieldGroup: null
     handle: heading
-    instructions: ''
+    instructions: null
     name: Heading
     searchable: false
     settings:
       byteLimit: null
       charLimit: null
-      code: ''
+      code: false
       columnType: null
-      initialRows: '4'
-      multiline: ''
+      initialRows: 4
+      multiline: false
       placeholder: null
       uiMode: normal
     translationKeyFormat: null
@@ -154,16 +172,16 @@ fields:
     contentColumnType: text
     fieldGroup: null
     handle: headingHighlight
-    instructions: ''
+    instructions: null
     name: 'Heading highlight'
     searchable: false
     settings:
       byteLimit: null
       charLimit: null
-      code: ''
+      code: false
       columnType: null
-      initialRows: '4'
-      multiline: ''
+      initialRows: 4
+      multiline: false
       placeholder: null
       uiMode: normal
     translationKeyFormat: null

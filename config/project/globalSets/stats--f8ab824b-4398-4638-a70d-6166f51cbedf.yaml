@@ -2,18 +2,23 @@ fieldLayouts:
   2ab22be0-0def-4693-bbb9-ef45513fba99:
     tabs:
       -
+        elementCondition: null
         elements:
           -
+            elementCondition: null
             fieldUid: 75f327b9-bc06-41b5-8255-17c1db55ddb7 # Stats
             instructions: null
             label: null
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
+            uid: 4e2c7296-4e07-4188-98d7-2aa5d1bed1b8
+            userCondition: null
             warning: null
             width: 100
         name: Content
-        sortOrder: 1
+        uid: fd6b891d-69bb-4567-9e00-ff905056e56a
+        userCondition: null
 handle: stats
 name: Stats
 sortOrder: 6

@@ -1,3 +1,4 @@
+fill: null
 format: png
 handle: size300
 height: null
@@ -6,4 +7,5 @@ mode: crop
 name: '300'
 position: center-center
 quality: 82
+upscale: true
 width: 300

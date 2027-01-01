@@ -2,16 +2,16 @@ columnSuffix: imdpcqcy
 contentColumnType: text
 fieldGroup: e8bcd847-b23d-480f-b790-274c3b6afe91 # Global
 handle: ksOpis
-instructions: ''
+instructions: null
 name: 'KS - Opis'
 searchable: false
 settings:
   byteLimit: null
   charLimit: null
-  code: ''
+  code: false
   columnType: null
-  initialRows: '2'
-  multiline: '1'
+  initialRows: 2
+  multiline: true
   placeholder: null
   uiMode: normal
 translationKeyFormat: null

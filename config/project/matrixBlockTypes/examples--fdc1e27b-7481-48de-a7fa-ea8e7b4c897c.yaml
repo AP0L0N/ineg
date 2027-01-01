@@ -3,97 +3,123 @@ fieldLayouts:
   2a668a7d-9c62-469a-a2b3-722bbcebc8e5:
     tabs:
       -
+        elementCondition: null
         elements:
           -
+            elementCondition: null
             fieldUid: 605ab390-9cfc-47bb-8ae2-5a65d1ef8f97 # Eyebrow
             instructions: null
             label: null
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
+            uid: 89a2f143-24bc-410e-b4cf-53d3d353921a
+            userCondition: null
             warning: null
             width: 100
           -
+            elementCondition: null
             fieldUid: c243243e-5d8f-4da1-96de-109ea9353699 # Heading
             instructions: null
             label: null
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
+            uid: 13b36ca4-3609-4ca6-8cc5-186085bdf11a
+            userCondition: null
             warning: null
             width: 100
           -
+            elementCondition: null
             fieldUid: 848c4c97-32f0-444c-8f8b-6a66035cfad5 # Heading highlight
             instructions: null
             label: null
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
+            uid: 0438c599-9347-4446-975f-711a45846c0c
+            userCondition: null
             warning: null
             width: 100
           -
+            elementCondition: null
             fieldUid: 4a5e0337-4fd0-4390-ba15-e7cccb04af47 # Description
             instructions: null
             label: null
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
+            uid: 626b280e-b284-4000-96b6-89723a87f3be
+            userCondition: null
             warning: null
             width: 100
           -
+            elementCondition: null
             fieldUid: 4c381d7a-e1c6-4844-b308-8623783ac949 # Examples
             instructions: null
             label: null
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
+            uid: cf65bdda-a64e-4f26-b037-e9808101705b
+            userCondition: null
             warning: null
             width: 100
           -
+            elementCondition: null
             fieldUid: 80cd949b-980a-417b-a579-64f3b22d3095 # Example entries
             instructions: null
             label: null
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
+            uid: 128b8ab6-5b87-4614-ad7e-f6acc1dad7a9
+            userCondition: null
             warning: null
             width: 100
           -
+            elementCondition: null
             fieldUid: 86795335-d557-4412-834b-14ac7ca02123 # Bigger cards
             instructions: null
             label: null
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
+            uid: 4cf98532-a17a-4042-acb9-944e821aba36
+            userCondition: null
             warning: null
             width: 100
           -
+            elementCondition: null
             fieldUid: a10128b5-0d05-40c9-84c7-ddaf939320f3 # Add link to contact
             instructions: null
             label: null
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
+            uid: e1b90825-39f1-4f0b-a17b-20e1bf686c5e
+            userCondition: null
             warning: null
             width: 100
         name: Content
-        sortOrder: 1
+        uid: 06503c79-735d-4a0a-9703-091b8cd5dacd
+        userCondition: null
 fields:
   4a5e0337-4fd0-4390-ba15-e7cccb04af47: # Description
     columnSuffix: tcmvjwgi
     contentColumnType: text
     fieldGroup: null
     handle: description
-    instructions: ''
+    instructions: null
     name: Description
     searchable: false
     settings:
       byteLimit: null
       charLimit: null
-      code: ''
+      code: false
       columnType: null
-      initialRows: '4'
-      multiline: '1'
+      initialRows: 4
+      multiline: true
       placeholder: null
       uiMode: normal
     translationKeyFormat: null
@@ -104,10 +130,12 @@ fields:
     contentColumnType: string
     fieldGroup: null
     handle: examples
-    instructions: ''
+    instructions: null
     name: Examples
     searchable: false
     settings:
+      blockTypeFields: 0
+      changedFieldIndicator: null
       columns:
         __assoc__:
           -
@@ -161,13 +189,12 @@ fields:
                   - ''
       contentTable: '{{%stc_33_examples}}'
       fieldLayout: matrix
-      maxRows: ''
-      minRows: ''
-      placeholderKey: null
+      maxRows: null
+      minRows: null
       propagationKeyFormat: null
       propagationMethod: all
-      selectionLabel: ''
-      staticField: ''
+      selectionLabel: null
+      staticField: null
     translationKeyFormat: null
     translationMethod: site
     type: verbb\supertable\fields\SuperTableField
@@ -176,16 +203,18 @@ fields:
     contentColumnType: string
     fieldGroup: null
     handle: exampleEntries
-    instructions: ''
+    instructions: null
     name: 'Example entries'
     searchable: false
     settings:
       allowSelfRelations: false
-      limit: ''
+      branchLimit: null
       localizeRelations: false
-      selectionLabel: ''
+      maintainHierarchy: false
+      maxRelations: null
+      minRelations: null
+      selectionLabel: null
       showSiteMenu: true
-      source: null
       sources:
         - 'section:ac661d33-3dd7-4d7d-a3f6-b5329df8584f' # Examples
       targetSiteId: null
@@ -199,16 +228,16 @@ fields:
     contentColumnType: text
     fieldGroup: null
     handle: eyebrow
-    instructions: ''
+    instructions: null
     name: Eyebrow
     searchable: false
     settings:
       byteLimit: null
       charLimit: null
-      code: ''
+      code: false
       columnType: null
-      initialRows: '4'
-      multiline: ''
+      initialRows: 4
+      multiline: false
       placeholder: null
       uiMode: normal
     translationKeyFormat: null
@@ -219,16 +248,16 @@ fields:
     contentColumnType: text
     fieldGroup: null
     handle: headingHighlight
-    instructions: ''
+    instructions: null
     name: 'Heading highlight'
     searchable: false
     settings:
       byteLimit: null
       charLimit: null
-      code: ''
+      code: false
       columnType: null
-      initialRows: '4'
-      multiline: ''
+      initialRows: 4
+      multiline: false
       placeholder: null
       uiMode: normal
     translationKeyFormat: null
@@ -239,7 +268,7 @@ fields:
     contentColumnType: boolean
     fieldGroup: null
     handle: biggerCards
-    instructions: ''
+    instructions: null
     name: 'Bigger cards'
     searchable: false
     settings:
@@ -254,16 +283,16 @@ fields:
     contentColumnType: text
     fieldGroup: null
     handle: addLinkToContact
-    instructions: ''
+    instructions: null
     name: 'Add link to contact'
     searchable: false
     settings:
       byteLimit: null
       charLimit: null
-      code: ''
+      code: false
       columnType: null
-      initialRows: '4'
-      multiline: ''
+      initialRows: 4
+      multiline: false
       placeholder: null
       uiMode: normal
     translationKeyFormat: null
@@ -274,16 +303,16 @@ fields:
     contentColumnType: text
     fieldGroup: null
     handle: heading
-    instructions: ''
+    instructions: null
     name: Heading
     searchable: false
     settings:
       byteLimit: null
       charLimit: null
-      code: ''
+      code: false
       columnType: null
-      initialRows: '4'
-      multiline: ''
+      initialRows: 4
+      multiline: false
       placeholder: null
       uiMode: normal
     translationKeyFormat: null

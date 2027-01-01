@@ -1,90 +1,114 @@
+changedFieldIndicator: null
 field: 7bb6a28b-84a8-46b3-8eb2-351a62720628 # Vsebina
 fieldLayouts:
   4faee618-8be0-44b1-98f4-1179ed70157b:
     tabs:
       -
+        elementCondition: null
         elements:
           -
+            elementCondition: null
             fieldUid: e3c8a9e8-8052-48a0-8859-7cbf4826a739 # Slika
             instructions: null
             label: null
             required: true
             tip: null
             type: craft\fieldlayoutelements\CustomField
+            uid: 52ffda2e-a9b4-474a-8307-e9c49159069b
+            userCondition: null
             warning: null
             width: 100
           -
+            elementCondition: null
             fieldUid: aff69d6b-f238-46c5-8b88-53675dc7be21 # Naslov
             instructions: null
             label: null
             required: true
             tip: null
             type: craft\fieldlayoutelements\CustomField
+            uid: 1afca972-9e15-4702-978f-aa730c80930c
+            userCondition: null
             warning: null
             width: 100
           -
+            elementCondition: null
             fieldUid: 494f7ec7-416e-47c0-b2ae-7aa9c460facf # Podnaslov
             instructions: null
             label: null
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
+            uid: a8750bbd-b7ea-4510-bda5-96d46c643275
+            userCondition: null
             warning: null
             width: 100
           -
+            elementCondition: null
             fieldUid: b0d8c75f-f153-4a42-ae2e-1586b6798baf # Besedilo
             instructions: null
             label: null
             required: true
             tip: null
             type: craft\fieldlayoutelements\CustomField
+            uid: 03656d9d-4ef2-479a-aea1-bdff616f4427
+            userCondition: null
             warning: null
             width: 100
           -
+            elementCondition: null
             fieldUid: 129a9d37-459c-4e35-87bb-6a534eef4dbe # Napis na gumbu
             instructions: null
             label: null
             required: true
             tip: null
             type: craft\fieldlayoutelements\CustomField
+            uid: 69fcc53f-c098-468a-bcf5-774e23513eaa
+            userCondition: null
             warning: null
             width: 100
           -
+            elementCondition: null
             fieldUid: d70dd2fb-fab1-4026-a705-f33e71a7bb95 # Zahvalno sporočilo
             instructions: null
             label: null
             required: true
             tip: null
             type: craft\fieldlayoutelements\CustomField
+            uid: 6d30fd54-c37e-46a5-8702-d07eb16205ff
+            userCondition: null
             warning: null
             width: 100
           -
+            elementCondition: null
             fieldUid: 4724753b-d0ef-44c1-9dc5-07966620338c # Sendinblue list ID
             instructions: null
             label: null
             required: true
             tip: null
             type: craft\fieldlayoutelements\CustomField
+            uid: 92b8b5ff-cc2b-4dd1-9747-60f52eb355e4
+            userCondition: null
             warning: null
             width: 100
         name: Content
-        sortOrder: 1
+        uid: 4b3c8abf-2d22-4156-8140-76f48055c5da
+        userCondition: null
 fields:
   129a9d37-459c-4e35-87bb-6a534eef4dbe: # Napis na gumbu
     columnSuffix: null
     contentColumnType: text
     fieldGroup: null
     handle: napisNaGumbu
-    instructions: ''
+    instructions: null
     name: 'Napis na gumbu'
     searchable: false
     settings:
       byteLimit: null
       charLimit: null
-      code: ''
+      code: false
       columnType: null
-      initialRows: '4'
-      multiline: ''
+      initialRows: 4
+      multiline: false
       placeholder: null
       uiMode: normal
     translationKeyFormat: null
@@ -95,16 +119,16 @@ fields:
     contentColumnType: text
     fieldGroup: null
     handle: podnaslov
-    instructions: ''
+    instructions: null
     name: Podnaslov
     searchable: false
     settings:
       byteLimit: null
       charLimit: null
-      code: ''
+      code: false
       columnType: null
-      initialRows: '2'
-      multiline: '1'
+      initialRows: 2
+      multiline: true
       placeholder: null
       uiMode: normal
     translationKeyFormat: null
@@ -115,16 +139,16 @@ fields:
     contentColumnType: text
     fieldGroup: null
     handle: sendinblueListId
-    instructions: ''
+    instructions: null
     name: 'Sendinblue list ID'
     searchable: false
     settings:
       byteLimit: null
       charLimit: null
-      code: ''
+      code: false
       columnType: null
-      initialRows: '4'
-      multiline: ''
+      initialRows: 4
+      multiline: false
       placeholder: null
       uiMode: normal
     translationKeyFormat: null
@@ -135,16 +159,16 @@ fields:
     contentColumnType: text
     fieldGroup: null
     handle: naslov
-    instructions: ''
+    instructions: null
     name: Naslov
     searchable: false
     settings:
       byteLimit: null
       charLimit: null
-      code: ''
+      code: false
       columnType: null
-      initialRows: '2'
-      multiline: '1'
+      initialRows: 2
+      multiline: true
       placeholder: null
       uiMode: normal
     translationKeyFormat: null
@@ -155,7 +179,7 @@ fields:
     contentColumnType: text
     fieldGroup: null
     handle: besedilo
-    instructions: ''
+    instructions: null
     name: Besedilo
     searchable: false
     settings:
@@ -165,13 +189,13 @@ fields:
       configSelectionMode: choose
       defaultTransform: ''
       manualConfig: ''
-      purifierConfig: ''
-      purifyHtml: '1'
-      redactorConfig: ''
-      removeEmptyTags: '1'
-      removeInlineStyles: '1'
-      removeNbsp: '1'
-      showHtmlButtonForNonAdmins: ''
+      purifierConfig: null
+      purifyHtml: true
+      redactorConfig: null
+      removeEmptyTags: true
+      removeInlineStyles: true
+      removeNbsp: true
+      showHtmlButtonForNonAdmins: false
       showUnpermittedFiles: false
       showUnpermittedVolumes: false
       uiMode: enlarged
@@ -183,16 +207,16 @@ fields:
     contentColumnType: text
     fieldGroup: null
     handle: zahvalnoSporocilo
-    instructions: ''
+    instructions: null
     name: 'Zahvalno sporočilo'
     searchable: false
     settings:
       byteLimit: null
       charLimit: null
-      code: ''
+      code: false
       columnType: null
-      initialRows: '2'
-      multiline: '1'
+      initialRows: 2
+      multiline: true
       placeholder: null
       uiMode: normal
     translationKeyFormat: null
@@ -203,31 +227,35 @@ fields:
     contentColumnType: string
     fieldGroup: null
     handle: slika
-    instructions: ''
+    instructions: null
     name: Slika
     searchable: false
     settings:
       allowSelfRelations: false
+      allowSubfolders: false
       allowUploads: true
       allowedKinds:
         - image
+      branchLimit: null
       defaultUploadLocationSource: 'volume:840e2501-1cc7-4112-ac2f-5ef95840022c' # Images
-      defaultUploadLocationSubpath: ''
-      limit: ''
+      defaultUploadLocationSubpath: null
       localizeRelations: false
+      maintainHierarchy: false
+      maxRelations: null
+      minRelations: null
       previewMode: full
-      restrictFiles: '1'
-      selectionLabel: ''
+      restrictFiles: true
+      restrictLocation: true
+      restrictedDefaultUploadSubpath: null
+      restrictedLocationSource: 'volume:840e2501-1cc7-4112-ac2f-5ef95840022c' # Images
+      restrictedLocationSubpath: null
+      selectionLabel: null
       showSiteMenu: false
       showUnpermittedFiles: false
       showUnpermittedVolumes: false
-      singleUploadLocationSource: 'volume:840e2501-1cc7-4112-ac2f-5ef95840022c' # Images
-      singleUploadLocationSubpath: ''
-      source: null
       sources:
         - 'volume:840e2501-1cc7-4112-ac2f-5ef95840022c' # Images
       targetSiteId: null
-      useSingleFolder: true
       validateRelatedElements: false
       viewMode: large
     translationKeyFormat: null

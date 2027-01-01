@@ -2,13 +2,13 @@ columnSuffix: null
 contentColumnType: string
 fieldGroup: e8bcd847-b23d-480f-b790-274c3b6afe91 # Global
 handle: kcStoritev
-instructions: ''
+instructions: null
 name: 'KC - Storitev'
 searchable: false
 settings:
   contentTable: '{{%matrixcontent_kcstoritev}}'
-  maxBlocks: ''
-  minBlocks: ''
+  maxBlocks: null
+  minBlocks: null
   propagationKeyFormat: null
   propagationMethod: all
 translationKeyFormat: null

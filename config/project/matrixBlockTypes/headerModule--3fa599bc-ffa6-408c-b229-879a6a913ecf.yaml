@@ -3,37 +3,47 @@ fieldLayouts:
   5969ef16-c274-4fa8-bd16-d0ca56c61168:
     tabs:
       -
+        elementCondition: null
         elements:
           -
+            elementCondition: null
             fieldUid: 61984713-c8a6-4cf9-9aaa-a9c2e89ccd28 # Naslovni modul
             instructions: null
             label: null
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
+            uid: dcdd03d9-a58c-469f-b3a2-e913d3c9cdbb
+            userCondition: null
             warning: null
             width: 100
           -
+            elementCondition: null
             fieldUid: ddf0c061-99eb-455a-a33a-1adaf4325562 # Custom CSS Classes
             instructions: null
             label: null
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
+            uid: 37ed340b-9462-4a00-8a86-4d8035498295
+            userCondition: null
             warning: null
             width: 100
         name: Content
-        sortOrder: 1
+        uid: 72c07000-5d45-4178-acd9-47de32e784e4
+        userCondition: null
 fields:
   61984713-c8a6-4cf9-9aaa-a9c2e89ccd28: # Naslovni modul
     columnSuffix: null
     contentColumnType: string
     fieldGroup: null
     handle: headerModule
-    instructions: ''
+    instructions: null
     name: 'Naslovni modul'
     searchable: false
     settings:
+      blockTypeFields: 0
+      changedFieldIndicator: null
       columns:
         __assoc__:
           -
@@ -73,13 +83,12 @@ fields:
                   - ''
       contentTable: '{{%stc_11_headermodule}}'
       fieldLayout: matrix
-      maxRows: ''
-      minRows: ''
-      placeholderKey: null
+      maxRows: null
+      minRows: null
       propagationKeyFormat: null
       propagationMethod: all
-      selectionLabel: ''
-      staticField: '1'
+      selectionLabel: null
+      staticField: true
     translationKeyFormat: null
     translationMethod: site
     type: verbb\supertable\fields\SuperTableField
@@ -88,16 +97,16 @@ fields:
     contentColumnType: text
     fieldGroup: null
     handle: customCssClasses
-    instructions: ''
+    instructions: null
     name: 'Custom CSS Classes'
     searchable: false
     settings:
       byteLimit: null
       charLimit: null
-      code: ''
+      code: false
       columnType: null
-      initialRows: '4'
-      multiline: ''
+      initialRows: 4
+      multiline: false
       placeholder: null
       uiMode: normal
     translationKeyFormat: null

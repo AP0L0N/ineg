@@ -2,20 +2,19 @@ columnSuffix: null
 contentColumnType: string
 fieldGroup: 9e23dd8e-79e5-40d4-9264-8106bed610cf # Blog
 handle: kategorija
-instructions: ''
+instructions: null
 name: Kategorija
 searchable: true
 settings:
-  allowLimit: false
-  allowMultipleSources: false
   allowSelfRelations: false
-  branchLimit: ''
-  limit: null
+  branchLimit: null
   localizeRelations: false
-  selectionLabel: ''
+  maintainHierarchy: true
+  maxRelations: null
+  minRelations: null
+  selectionLabel: null
   showSiteMenu: true
   source: 'group:73c84352-d11b-4516-91a8-54939a4c8c9f' # Kategorija
-  sources: '*'
   targetSiteId: null
   validateRelatedElements: false
   viewMode: null
