@@ -1,7 +1,7 @@
 {#
     Promocija lesenega ležalnika — naslovna stran ali buildingBlocks blok.
 #}
-{% set lezalnikSection = craft.app.sections.getSectionByHandle('leseniLezalnik') %}
+{% set lezalnikSection = craft.app.entries.getSectionByHandle('leseniLezalnik') %}
 {% set lezalnikPage = lezalnikSection ? craft.entries.section('leseniLezalnik').one() : null %}
 {% set productBlock = lezalnikPage and lezalnikPage.buildingBlocks is defined
     ? lezalnikPage.buildingBlocks.type('lezalnikProduct').one()

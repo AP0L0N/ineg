@@ -1,7 +1,7 @@
 {% set mmV2 = true %} {# MMV2-GATE #}
 {% set allSites = craft.app.sites.allSites %}
 {% set currentSite = craft.app.sites.currentSite %}
-{% set lezalnikSection = craft.app.sections.getSectionByHandle('leseniLezalnik') %}
+{% set lezalnikSection = craft.app.entries.getSectionByHandle('leseniLezalnik') %}
 {% set lezalnikPage = lezalnikSection ? craft.entries.section('leseniLezalnik').one() : null %}
 {% set lezalnikUrl = lezalnikPage ? lezalnikPage.url : url('leseni-lezalnik') %}
 {% set lezalnikProductBlock = lezalnikPage and lezalnikPage.buildingBlocks is defined

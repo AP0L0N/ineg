@@ -65,7 +65,7 @@ class UserController extends Controller
 
         $htmlString .= "<p><strong>Delo:</strong> {$selectedService['cenaDelo']}€ /m2</p>";
 
-        $section = Craft::$app->sections->getSectionByHandle('povprasevanja');
+        $section = Craft::$app->getEntries()->getSectionByHandle('povprasevanja');
 
         $entry = new Entry();
         $entry->sectionId = $section->id;
@@ -100,7 +100,7 @@ class UserController extends Controller
         $type = $request->getBodyParam('type');
         $message = $request->getBodyParam('message');
 
-        $section = Craft::$app->sections->getSectionByHandle('povprasevanja');
+        $section = Craft::$app->getEntries()->getSectionByHandle('povprasevanja');
 
         $entry = new Entry();
         $entry->sectionId = $section->id;

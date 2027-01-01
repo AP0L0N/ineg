@@ -2,7 +2,7 @@
 
 {% set seoTitle = "Leseni ležalnik po meri | Eksotični les | INeG" %}
 {% set seoDescription = "Leseni ležalnik iz več vrst eksotičnega lesa. Izdelava po meri, usklajena z vašo teraso. Pošljite naročilo na info@ineg.si." %}
-{% set lezalnikSection = craft.app.sections.getSectionByHandle('leseniLezalnik') %}
+{% set lezalnikSection = craft.app.entries.getSectionByHandle('leseniLezalnik') %}
 {% set lezalnikPage = entry is defined ? entry : (lezalnikSection ? craft.entries.section('leseniLezalnik').one() : null) %}
 {% set lezalnikUrl = lezalnikPage ? lezalnikPage.url : url('leseni-lezalnik') %}
 {% set productBlocks = lezalnikPage and lezalnikPage.buildingBlocks is defined ? lezalnikPage.buildingBlocks.type('lezalnikProduct').all() : [] %}
