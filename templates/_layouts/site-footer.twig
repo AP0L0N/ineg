@@ -52,7 +52,11 @@
                     <div class="category">
                         <p class="cat-title">{{ "Storitve" | t }}</p>
                         <ul>
-                            {% set services = storitve.storitveInOpisi.all() %}
+                            {% set servicesQuery = storitve.storitveInOpisi %}
+                            {% if view.params.inegServicesGridActive is defined and view.params.inegServicesGridActive %}
+                                {% set servicesQuery = servicesQuery.active(true) %}
+                            {% endif %}
+                            {% set services = servicesQuery.all() %}
                             {% for item in services %}
                                 <li>
                                     <a href="{{ item.povezanaStoritev.one().url }}">{{ item.povezanaStoritev.one().title }}</a>

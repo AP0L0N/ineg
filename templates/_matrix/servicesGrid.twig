@@ -5,6 +5,8 @@
 #}
 {% set data = data is defined ? data : field %}
 {% set services = storitve.storitveInOpisi.active(true).all() %}
+{# {% set %} inside an include does not reach the footer. view is one shared object, so this does. #}
+{% do configure(view, { params: view.params|merge({ inegServicesGridActive: true }) }) %}
 
 <section class="services-grid" id="storitve">
     <div class="container">
