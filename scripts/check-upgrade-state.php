@@ -11,15 +11,20 @@
  */
 
 const USAGE = <<<'TXT'
-Usage: php scripts/check-upgrade-state.php [--next=<commit>] [--fix] [--no-boot] [--help]
+Usage: php scripts/check-upgrade-state.php [--next=<step>] [--root=<path>] [--fix] [--no-boot] [--help]
 
-  --next=<commit>  Commit of the next upgrade step (short or full SHA), or "none" (default).
+  --next=<step>    Next upgrade step: a commit (short or full SHA), "head", "final" (default)
+                   or "none" (alias of "final"). A SHA that is not listed below but matches the
+                   current HEAD of the project root counts as "head".
                    These steps require minimum stored plugin versions:
                      4929900 (Craft 4.18.10)  navigation 1.4.24, super-table 2.7.1
                      47c8de3 (Craft 5.12.10)  navigation 1.4.24, super-table 2.7.1, redactor 3.0.0
                    These steps have no minimums:
                      02f9828, 97ac740, 1e69029, 12b9de1, 9db2777, 7f940c5, 3b80451, 2d97b83
                      4ebb5da, efe5141, 4f4c960, c1a909b (feature/craft5-upgrade only)
+                     head, final, none
+  --root=<path>    Project root, must contain the craft file. Default: the parent directory
+                   of this script's directory.
   --fix            Raise a stale plugins.version to the installed version, only where the
                    stored schemaVersion equals the installed one. Changes nothing else.
   --no-boot        Skip the checks that start Craft (project-config/diff and queue/run).
@@ -53,18 +58,42 @@ const DB_VARS = [
     'DB_DSN', 'DB_DRIVER', 'DB_SERVER', 'DB_PORT', 'DB_USER', 'DB_PASSWORD', 'DB_DATABASE', 'DB_TABLE_PREFIX',
 ];
 
+const ENVIRONMENT_VARS = ['CRAFT_ENVIRONMENT', 'ENVIRONMENT'];
+
+const MUTEX_HELD = 'craft up did not run (mutex held); wait and rerun craft up';
+
 function usageError(string $message): void
 {
     fwrite(STDERR, $message . "\n\n" . USAGE);
     exit(2);
 }
 
-/** Resolves a short or full SHA to a key of STEPS, or null for "none". */
-function resolveStep(string $next): ?string
+/** Returns the full SHA of HEAD in $root, or null if git cannot tell. */
+function gitHead(string $root): ?string
+{
+    $process = @proc_open(
+        ['git', 'rev-parse', 'HEAD'],
+        [0 => ['file', '/dev/null', 'r'], 1 => ['pipe', 'w'], 2 => ['file', '/dev/null', 'w']],
+        $pipes,
+        $root
+    );
+    if (!is_resource($process)) {
+        return null;
+    }
+    $output = trim((string)stream_get_contents($pipes[1]));
+    fclose($pipes[1]);
+    return proc_close($process) === 0 && preg_match('/^[0-9a-f]{40}$/', $output) ? $output : null;
+}
+
+/** Resolves --next to a key of STEPS, or to "head" or "final" (these have no minimums). */
+function resolveStep(string $next, string $root): string
 {
     $next = strtolower($next);
+    if ($next === 'head' || $next === 'final') {
+        return $next;
+    }
     if ($next === 'none') {
-        return null;
+        return 'final';
     }
     if (preg_match('/^[0-9a-f]{4,40}$/', $next)) {
         foreach (array_keys(STEPS) as $sha) {
@@ -74,23 +103,24 @@ function resolveStep(string $next): ?string
                 return $sha;
             }
         }
+        $head = gitHead($root);
+        if ($head !== null && (str_starts_with($head, $next) || str_starts_with($next, $head))) {
+            return 'head';
+        }
     }
     // A typo must not silently skip the minimums
-    usageError("Unknown --next value \"$next\". Known: " . implode(', ', array_keys(STEPS)) . ', none.');
-    return null;
+    usageError("Unknown --next value \"$next\". Known: " . implode(', ', array_keys(STEPS))
+        . ', head, final, none, or the SHA of the current HEAD.');
+    return 'final';
 }
 
-/** Reads the DB_* variables from .env with phpdotenv's quoting and comment rules. */
-function readDbEnv(string $file): array
+/** Reads the named variables from .env content with phpdotenv's quoting and comment rules. */
+function parseEnv(string $content, array $names): array
 {
-    $content = is_file($file) ? @file_get_contents($file) : false;
-    if ($content === false) {
-        throw new RuntimeException("cannot read $file");
-    }
     $env = [];
     foreach (preg_split('/\R/', $content) as $line) {
         if (!preg_match('/^\s*(?:export\s+)?([A-Za-z_][A-Za-z0-9_]*)\s*=\s*(.*)$/', $line, $m)
-            || !in_array($m[1], DB_VARS, true)) {
+            || !in_array($m[1], $names, true)) {
             continue;
         }
         $value = $m[2];
@@ -103,6 +133,17 @@ function readDbEnv(string $file): array
         }
         $env[$m[1]] = $value;
     }
+    return $env;
+}
+
+/** Reads the DB_* variables from .env with phpdotenv's quoting and comment rules. */
+function readDbEnv(string $file): array
+{
+    $content = is_file($file) ? @file_get_contents($file) : false;
+    if ($content === false) {
+        throw new RuntimeException("cannot read $file");
+    }
+    $env = parseEnv($content, DB_VARS);
     // Real environment variables win over .env in Craft, so a difference means two different databases
     foreach (DB_VARS as $name) {
         $real = getenv($name);
@@ -303,6 +344,188 @@ function craft(string $root, array $args): array
     return [proc_close($process), $output];
 }
 
+/** The app id Craft would use: a literal 'id' in config/app.php or app.console.php, else CraftCMS. */
+function craftAppId(string $root): string
+{
+    $id = 'CraftCMS';
+    foreach (['app.php', 'app.console.php'] as $name) {
+        $file = "$root/config/$name";
+        $content = is_file($file) ? (string)@file_get_contents($file) : '';
+        if (preg_match('/^\s*([\'"])id\1\s*=>\s*([\'"])([^\'"\\\\]+)\2\s*,?\s*$/m', $content, $m)) {
+            $id = $m[3];
+        }
+    }
+    return $id;
+}
+
+/** Environment names Craft may use: CRAFT_ENVIRONMENT, then ENVIRONMENT, the real environment winning over .env. */
+function craftEnvironments(string $root): array
+{
+    $content = is_file("$root/.env") ? (string)@file_get_contents("$root/.env") : '';
+    $dotenv = parseEnv($content, ENVIRONMENT_VARS);
+    $environments = [];
+    foreach (ENVIRONMENT_VARS as $name) {
+        $real = getenv($name);
+        $value = $real !== false ? $real : ($dotenv[$name] ?? '');
+        if ($value !== '') {
+            $environments[] = $value;
+        }
+    }
+    return array_values(array_unique($environments));
+}
+
+/**
+ * Is the MySQL mutex of the isolated `craft up` command held by some connection? Returns null if
+ * the check does not apply (Craft 3 has no isolated commands, or the server is not MySQL/MariaDB).
+ * The lock name is SUBSTRING(CONCAT(keyPrefix, SHA1('isolated-command:up/index')), 1, 64), with
+ * keyPrefix = Craft::$app->getEnvId(). As the prefix is not certain, several candidates are tried.
+ */
+function upMutexHeld(PDO $pdo, string $root, ?int $craftMajor): ?bool
+{
+    if ($craftMajor !== null && $craftMajor < 4) {
+        return null;
+    }
+    if ($pdo->getAttribute(PDO::ATTR_DRIVER_NAME) !== 'mysql') {
+        return null;
+    }
+    $prefixes = [];
+    foreach (array_unique([craftAppId($root), 'CraftCMS', 'craft']) as $id) {
+        foreach (craftEnvironments($root) as $environment) {
+            $prefixes[] = "$id--$environment";
+        }
+        $prefixes[] = $id;
+    }
+    $hash = sha1('isolated-command:up/index');
+    $query = $pdo->prepare('SELECT IS_USED_LOCK(SUBSTRING(CONCAT(?, ?), 1, 64)) AS holder');
+    foreach (array_unique($prefixes) as $prefix) {
+        $query->execute([$prefix, $hash]);
+        $holder = $query->fetchColumn();
+        $query->closeCursor();
+        if ($holder !== null) {
+            return true;
+        }
+    }
+    // yii's MysqlMutex default prefix, in case keyPrefix is not set
+    $query = $pdo->prepare('SELECT IS_USED_LOCK(SUBSTRING(CONCAT(DATABASE(), ?), 1, 64)) AS holder');
+    $query->execute([$hash]);
+    return $query->fetchColumn() !== null;
+}
+
+/** Finds AppleDouble files and directories (names starting with "._") under $dir, not descending into matches. */
+function findAppleDouble(string $dir): array
+{
+    $found = [];
+    $names = @scandir($dir);
+    if ($names === false) {
+        return $found;
+    }
+    foreach ($names as $name) {
+        if ($name === '.' || $name === '..') {
+            continue;
+        }
+        $path = "$dir/$name";
+        if (str_starts_with($name, '._')) {
+            $found[] = $path;
+        } elseif (is_dir($path) && !is_link($path)) {
+            array_push($found, ...findAppleDouble($path));
+        }
+    }
+    return $found;
+}
+
+/**
+ * Moves the AppleDouble entries aside and back. Never deletes them. restore() runs at the latest
+ * on shutdown, so exit() or a fatal error in between still puts them back.
+ */
+final class AppleDoubleAside
+{
+    /** @var array<string, string> original path => temporary path */
+    private array $moved = [];
+    private ?string $tmpDir = null;
+
+    /** @param string[] $paths */
+    public function __construct(private array $paths, private string $root)
+    {
+        register_shutdown_function(function (): void {
+            if ($this->moved) {
+                $error = $this->restore();
+                if ($error !== null) {
+                    fwrite(STDERR, "ERROR: $error\n");
+                }
+            }
+        });
+    }
+
+    /** Returns null on success, else an error message (anything already moved is put back). */
+    public function moveAway(): ?string
+    {
+        // rename() cannot move a directory to another file system, so fall back to the root's parent
+        $errors = [];
+        foreach (array_unique([sys_get_temp_dir(), dirname($this->root)]) as $base) {
+            $dir = rtrim($base, '/') . '/check-upgrade-state-' . bin2hex(random_bytes(6));
+            if (!@mkdir($dir, 0700)) {
+                $errors[] = "cannot create $dir";
+                continue;
+            }
+            $this->tmpDir = $dir;
+            $failed = null;
+            foreach (array_values($this->paths) as $i => $path) {
+                $target = "$dir/$i-" . basename($path);
+                if (!@rename($path, $target)) {
+                    $failed = "cannot move $path to $target";
+                    break;
+                }
+                $this->moved[$path] = $target;
+            }
+            if ($failed === null) {
+                return null;
+            }
+            $errors[] = $failed;
+            $error = $this->restore();
+            if ($error !== null) {
+                return implode('; ', $errors) . "; $error";
+            }
+        }
+        return implode('; ', $errors);
+    }
+
+    /** Puts everything back. Returns null on success, else an error message naming what is left where. */
+    public function restore(): ?string
+    {
+        $errors = [];
+        foreach ($this->moved as $path => $target) {
+            if (file_exists($path) || is_link($path)) {
+                $errors[] = "cannot restore $path, it exists again (the original is at $target)";
+            } elseif (!@rename($target, $path)) {
+                $errors[] = "cannot restore $path from $target";
+            } else {
+                unset($this->moved[$path]);
+            }
+        }
+        if (!$this->moved && $this->tmpDir !== null) {
+            @rmdir($this->tmpDir);
+            $this->tmpDir = null;
+        }
+        return $errors ? 'AppleDouble restore failed: ' . implode('; ', $errors) : null;
+    }
+}
+
+function printDiff(string $output): void
+{
+    $lines = explode("\n", rtrim($output));
+    printLines(array_slice($lines, 0, 40));
+    if (count($lines) > 40) {
+        echo '  ... ', count($lines) - 40, " more lines\n";
+    }
+}
+
+function addFailure(array &$failures, string $failure): void
+{
+    if (!in_array($failure, $failures, true)) {
+        $failures[] = $failure;
+    }
+}
+
 function printLines(array $lines): void
 {
     echo '  ', implode("\n  ", $lines), "\n";
@@ -316,7 +539,8 @@ function finish(array $failures): void
 
 // --- Arguments ---
 
-$next = 'none';
+$next = 'final';
+$root = null;
 $fix = false;
 $boot = true;
 foreach (array_slice($argv, 1) as $arg) {
@@ -329,13 +553,30 @@ foreach (array_slice($argv, 1) as $arg) {
         $boot = false;
     } elseif (str_starts_with($arg, '--next=')) {
         $next = substr($arg, strlen('--next='));
+    } elseif (str_starts_with($arg, '--root=')) {
+        $root = substr($arg, strlen('--root='));
+        $real = $root === '' ? false : realpath($root);
+        if ($real === false || !is_dir($real) || !is_file("$real/craft")) {
+            usageError("--root=$root is not a project root with a craft file.");
+        }
+        $root = rtrim($real, '/') ?: '/';
     } else {
         usageError("Unknown argument \"$arg\".");
     }
 }
-$step = resolveStep($next);
-$root = dirname(__DIR__);
+$root ??= dirname(__DIR__);
+$step = resolveStep($next, $root);
 $failures = [];
+
+if (function_exists('pcntl_async_signals')) {
+    // exit() runs the shutdown functions, so Ctrl-C still puts moved AppleDouble entries back
+    pcntl_async_signals(true);
+    foreach ([SIGINT => 130, SIGTERM => 143] as $signal => $status) {
+        pcntl_signal($signal, function () use ($status): void {
+            exit($status);
+        });
+    }
+}
 
 // --- Stored plugin versions, without Craft ---
 
@@ -389,6 +630,18 @@ try {
     if ($changed) {
         $rows = fetchRows($pdo, $table);
     }
+
+    // An isolated `craft up` exits 0 without doing anything while another connection holds its mutex
+    try {
+        $held = upMutexHeld($pdo, $root, craftMajor($root));
+        if ($held === true) {
+            addFailure($failures, MUTEX_HELD);
+        } elseif ($held === false) {
+            echo "ok: craft up mutex not held\n";
+        }
+    } catch (Throwable $e) {
+        echo 'WARNING: could not check the craft up mutex: ', $e->getMessage(), "\n";
+    }
     $pdo = null;
 } catch (Throwable $e) {
     // Nothing below is meaningful without the table
@@ -397,9 +650,9 @@ try {
 
 // --- Minimum versions for the next step ---
 
-$minimums = $step === null ? [] : STEPS[$step];
+$minimums = STEPS[$step] ?? [];
 if (!$minimums) {
-    echo 'No minimum versions for next step ', $step ?? 'none', "\n";
+    echo 'No minimum versions for next step ', $step, "\n";
 }
 foreach ($minimums as $handle => $minimum) {
     if (!isset($rows[$handle])) {
@@ -415,20 +668,58 @@ foreach ($minimums as $handle => $minimum) {
 
 if ($boot) {
     echo "\n";
+    $major = craftMajor($root);
     [$code, $output] = craft($root, ['project-config/diff', '--color=0']);
+    if (str_contains($output, 'command is already running')) {
+        addFailure($failures, MUTEX_HELD);
+    }
     // The command exits 0 even when there is a diff
-    if ($code === 0 && isCleanDiff($output, craftMajor($root))) {
+    if ($code === 0 && isCleanDiff($output, $major)) {
         echo "ok: no pending project config YAML changes\n";
     } else {
-        $failures[] = $code === 0 ? 'project-config/diff reports pending changes' : "project-config/diff exited with code $code";
-        $lines = explode("\n", rtrim($output));
-        printLines(array_slice($lines, 0, 40));
-        if (count($lines) > 40) {
-            echo '  ... ', count($lines) - 40, " more lines\n";
+        $diffFailure = $code === 0 ? 'project-config/diff reports pending changes' : "project-config/diff exited with code $code";
+        $appleDouble = $code === 0 && is_dir("$root/config/project") ? findAppleDouble("$root/config/project") : [];
+        if ($appleDouble) {
+            // A stray macOS AppleDouble entry (config/project/._YmH at 9ccc607) makes Craft 3 report a diff
+            echo "AppleDouble entries in config/project, rerunning the diff without them:\n";
+            printLines($appleDouble);
+            $aside = new AppleDoubleAside($appleDouble, $root);
+            $moveError = $aside->moveAway();
+            if ($moveError !== null) {
+                $failures[] = $diffFailure;
+                $failures[] = "could not move AppleDouble entries aside: $moveError";
+                printDiff($output);
+            } else {
+                try {
+                    [$code2, $output2] = craft($root, ['project-config/diff', '--color=0']);
+                } finally {
+                    $restoreError = $aside->restore();
+                }
+                if (str_contains($output2, 'command is already running')) {
+                    addFailure($failures, MUTEX_HELD);
+                }
+                if ($code2 === 0 && isCleanDiff($output2, $major)) {
+                    echo 'WARNING: the pending project config diff comes only from the AppleDouble entries ',
+                        implode(', ', $appleDouble), ", ignored (4929900 removes them)\n";
+                } else {
+                    $failures[] = $code2 === 0 ? 'project-config/diff reports pending changes' : "project-config/diff exited with code $code2";
+                    echo "Diff without the AppleDouble entries:\n";
+                    printDiff($output2);
+                }
+                if ($restoreError !== null) {
+                    $failures[] = $restoreError;
+                }
+            }
+        } else {
+            $failures[] = $diffFailure;
+            printDiff($output);
         }
     }
 
     [$code, $output] = craft($root, ['queue/run', '--isolate=0']);
+    if (str_contains($output, 'command is already running')) {
+        addFailure($failures, MUTEX_HELD);
+    }
     $tooOld = str_contains($output, 'You need to be on at least');
     if ($code === 0 && !$tooOld) {
         echo "ok: queue/run\n";
