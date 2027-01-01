@@ -30,6 +30,7 @@ return [
 
     // Dev environment settings
     'dev' => [
+        // Stays on so local dev works when CRAFT_DEV_MODE is unset.
         'devMode' => true,
         'allowAdminChanges' => true,
         // The site base URL is '@web' in project config. Craft 4 removed siteUrl.
@@ -41,16 +42,18 @@ return [
 
     // Staging environment settings
     'staging' => [
-        // devMode can be switched off via CRAFT_DEV_MODE=false in .env (ineg.si production
-        // shares this install and runs as 'staging'); defaults to true when unset.
-        // App::env() casts the string "false" to boolean false, so compare with null
-        // (unset) rather than repeating the Craft 3 getenv() === false check.
-        'devMode' => App::env('CRAFT_DEV_MODE') === null ? true : filter_var(App::env('CRAFT_DEV_MODE'), FILTER_VALIDATE_BOOLEAN),
+        // ineg.si runs as staging. Off when CRAFT_DEV_MODE is unset or falsy.
+        // On only for a truthy value (true, 1, on, yes). App::env() already
+        // casts "true"/"false" to booleans and "1"/"0" to integers.
+        'devMode' => App::normalizeBooleanValue(App::env('CRAFT_DEV_MODE')) ?? false,
         'allowAdminChanges' => false,
     ],
 
     // Production environment settings
     'production' => [
+        // Hard off when CRAFT_DEV_MODE is unset. A set CRAFT_DEV_MODE still
+        // wins for every environment in Craft's bootstrap, so leave it unset
+        // or false on a production host.
         'devMode' => false,
         'allowAdminChanges' => false,
     ],
