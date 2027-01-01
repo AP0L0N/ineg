@@ -67,7 +67,6 @@ fieldLayouts:
 handle: gradnjaHis
 hasTitleField: false
 name: 'Gradnja hiš'
-section: 929a2ea6-e079-4dcb-b4bd-9b86dadead42 # Gradnja hiš
 showStatusField: true
 slugTranslationKeyFormat: null
 slugTranslationMethod: site

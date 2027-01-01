@@ -16,7 +16,7 @@ use modules\custommodule\CustomModule;
  */
 class RobotsController extends Controller
 {
-    protected $allowAnonymous = ['index'];
+    protected array|bool|int $allowAnonymous = ['index'];
 
     public function actionIndex()
     {

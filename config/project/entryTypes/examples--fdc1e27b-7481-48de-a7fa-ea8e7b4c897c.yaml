@@ -1,0 +1,169 @@
+allowLineBreaksInTitles: false
+color: null
+description: null
+fieldLayouts:
+  2a668a7d-9c62-469a-a2b3-722bbcebc8e5:
+    cardThumbAlignment: end
+    cardView:
+      - 'layoutElement:89a2f143-24bc-410e-b4cf-53d3d353921a'
+      - 'layoutElement:13b36ca4-3609-4ca6-8cc5-186085bdf11a'
+      - 'layoutElement:0438c599-9347-4446-975f-711a45846c0c'
+      - 'layoutElement:626b280e-b284-4000-96b6-89723a87f3be'
+      - 'layoutElement:4cf98532-a17a-4042-acb9-944e821aba36'
+      - 'layoutElement:e1b90825-39f1-4f0b-a17b-20e1bf686c5e'
+    tabs:
+      -
+        elementCondition: null
+        elements:
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 605ab390-9cfc-47bb-8ae2-5a65d1ef8f97
+            handle: eyebrow
+            instructions: null
+            label: Eyebrow
+            oldFieldUid: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 89a2f143-24bc-410e-b4cf-53d3d353921a
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: c243243e-5d8f-4da1-96de-109ea9353699
+            handle: heading
+            instructions: null
+            label: Heading
+            oldFieldUid: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 13b36ca4-3609-4ca6-8cc5-186085bdf11a
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 848c4c97-32f0-444c-8f8b-6a66035cfad5
+            handle: headingHighlight
+            instructions: null
+            label: 'Heading highlight'
+            oldFieldUid: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 0438c599-9347-4446-975f-711a45846c0c
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 4a5e0337-4fd0-4390-ba15-e7cccb04af47
+            handle: description
+            instructions: null
+            label: Description
+            oldFieldUid: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 626b280e-b284-4000-96b6-89723a87f3be
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 4c381d7a-e1c6-4844-b308-8623783ac949 # Building blocks - Examples - Examples
+            handle: null
+            instructions: null
+            label: Examples
+            oldFieldUid: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: cf65bdda-a64e-4f26-b037-e9808101705b
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 80cd949b-980a-417b-a579-64f3b22d3095
+            handle: null
+            instructions: null
+            label: 'Example entries'
+            oldFieldUid: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 128b8ab6-5b87-4614-ad7e-f6acc1dad7a9
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 86795335-d557-4412-834b-14ac7ca02123
+            handle: null
+            instructions: null
+            label: 'Bigger cards'
+            oldFieldUid: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 4cf98532-a17a-4042-acb9-944e821aba36
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: a10128b5-0d05-40c9-84c7-ddaf939320f3
+            handle: null
+            instructions: null
+            label: 'Add link to contact'
+            oldFieldUid: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: e1b90825-39f1-4f0b-a17b-20e1bf686c5e
+            userCondition: null
+            warning: null
+            width: 100
+        name: Content
+        uid: 06503c79-735d-4a0a-9703-091b8cd5dacd
+        userCondition: null
+    thumbFieldKey: 'layoutElement:128b8ab6-5b87-4614-ad7e-f6acc1dad7a9'
+handle: examples
+hasTitleField: false
+icon: null
+name: Examples
+showSlugField: false
+showStatusField: true
+slugTranslationKeyFormat: null
+slugTranslationMethod: site
+titleFormat: null
+titleTranslationKeyFormat: null
+titleTranslationMethod: site
+uiLabelFormat: '{title}'

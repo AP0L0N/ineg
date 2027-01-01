@@ -1,0 +1,206 @@
+allowLineBreaksInTitles: false
+color: null
+description: null
+fieldLayouts:
+  41819b51-c4fa-4dae-8494-6cc05116312a:
+    cardThumbAlignment: end
+    cardView:
+      - 'layoutElement:3dc5defa-194a-4fb1-aa21-c17df6846c1d'
+      - 'layoutElement:b3e6a61e-ba1b-4606-a918-4e145e948c1d'
+      - 'layoutElement:df2d9d53-a208-47e1-b645-c405d5a2407a'
+      - 'layoutElement:35d4a1a2-fb6b-4c00-b305-e57a1b390113'
+      - 'layoutElement:570534f8-8723-4f03-a703-fde14b815b4f'
+      - 'layoutElement:188ef234-bb8f-4f19-a8da-285711415554'
+      - 'layoutElement:3f4736be-5a9f-4965-9c3d-328a8d07f980'
+      - 'layoutElement:eb93bfc3-24bb-44ff-ab60-09857609d42d'
+      - 'layoutElement:3cf4db29-d6af-4af6-89fc-551c18b6b90a'
+    tabs:
+      -
+        elementCondition: null
+        elements:
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 139ac94a-be40-4d5f-9677-7d39a95bae78
+            handle: null
+            instructions: null
+            label: 'Main title one'
+            oldFieldUid: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 3dc5defa-194a-4fb1-aa21-c17df6846c1d
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 9d3fe21f-24c4-405f-8829-6254bb29aa3d
+            handle: null
+            instructions: null
+            label: 'Description one'
+            oldFieldUid: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: b3e6a61e-ba1b-4606-a918-4e145e948c1d
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 164ac93c-f6ae-451a-834a-7e1543e10e83
+            handle: null
+            instructions: null
+            label: 'Image one'
+            oldFieldUid: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 9c3b3b86-c20b-40c2-bfd7-79d0c7325696
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 3bebd5e1-4ccf-4d2d-8419-be6d3281ac3c
+            handle: null
+            instructions: null
+            label: 'Image two'
+            oldFieldUid: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: df2d9d53-a208-47e1-b645-c405d5a2407a
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: ce0cee10-c0c2-46b3-bb7b-c7f994bd40b9
+            handle: null
+            instructions: null
+            label: Quote
+            oldFieldUid: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 35d4a1a2-fb6b-4c00-b305-e57a1b390113
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 92f1c4ce-2368-4c70-bae9-efc831869807
+            handle: null
+            instructions: null
+            label: 'Quote author'
+            oldFieldUid: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 570534f8-8723-4f03-a703-fde14b815b4f
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: ed9e412c-2bf7-46b8-8080-55df2f39d32d
+            handle: null
+            instructions: null
+            label: 'Image three'
+            oldFieldUid: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 188ef234-bb8f-4f19-a8da-285711415554
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 4b449361-11bb-4cdc-b751-49e876686d25
+            handle: null
+            instructions: null
+            label: 'Image four'
+            oldFieldUid: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 3f4736be-5a9f-4965-9c3d-328a8d07f980
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: f0d3cbdb-79ef-46a6-a6e7-880400c68687
+            handle: null
+            instructions: null
+            label: 'Main title two'
+            oldFieldUid: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: eb93bfc3-24bb-44ff-ab60-09857609d42d
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 08a82146-1815-41db-bd98-bd6b15bb74d4
+            handle: null
+            instructions: null
+            label: 'Description two'
+            oldFieldUid: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 3cf4db29-d6af-4af6-89fc-551c18b6b90a
+            userCondition: null
+            warning: null
+            width: 100
+        name: Content
+        uid: ce195955-a2a1-4e43-b069-6790d180d7c2
+        userCondition: null
+    thumbFieldKey: 'layoutElement:9c3b3b86-c20b-40c2-bfd7-79d0c7325696'
+handle: whyUsBanner
+hasTitleField: false
+icon: null
+name: 'Why us banner'
+showSlugField: false
+showStatusField: true
+slugTranslationKeyFormat: null
+slugTranslationMethod: site
+titleFormat: null
+titleTranslationKeyFormat: null
+titleTranslationMethod: site
+uiLabelFormat: '{title}'

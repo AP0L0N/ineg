@@ -67,7 +67,6 @@ fieldLayouts:
 handle: kontakt
 hasTitleField: true
 name: Kontakt
-section: 5bd46058-58ff-46a5-9e63-14f89ff52e99 # Kontakt
 showStatusField: true
 slugTranslationKeyFormat: null
 slugTranslationMethod: site

@@ -1,0 +1,18 @@
+columnSuffix: kqwmnepz
+handle: heading13
+instructions: null
+name: 'Building blocks - Leseni ležalnik — izdelek - Naslov'
+searchable: true
+settings:
+  byteLimit: null
+  charLimit: null
+  code: false
+  initialRows: 2
+  multiline: false
+  placeholder: null
+  uiMode: normal
+tip: null
+translationKeyFormat: null
+translationMethod: none
+type: craft\fields\PlainText
+warning: null

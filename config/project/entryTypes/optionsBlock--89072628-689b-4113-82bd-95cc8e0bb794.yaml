@@ -1,0 +1,43 @@
+allowLineBreaksInTitles: false
+color: null
+description: null
+fieldLayouts:
+  7dcde904-efde-4de4-a664-169d3adb560c:
+    cardThumbAlignment: end
+    tabs:
+      -
+        elementCondition: null
+        elements:
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 720dcb9b-0cf8-4412-b75e-9a4263a72267
+            handle: null
+            instructions: null
+            label: 'Temno ozadje'
+            oldFieldUid: null
+            required: true
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 2e10984a-8dce-48cf-be0d-325b49f49938
+            userCondition: null
+            warning: null
+            width: 100
+        name: Content
+        uid: e787d735-e9f4-4698-86cf-c54160a3ec8f
+        userCondition: null
+    thumbFieldKey: null
+handle: optionsBlock
+hasTitleField: false
+icon: null
+name: 'Building blocks - Primerjalni modul - Nastavitve Block'
+showSlugField: true
+showStatusField: true
+slugTranslationKeyFormat: null
+slugTranslationMethod: site
+titleFormat: null
+titleTranslationKeyFormat: null
+titleTranslationMethod: site
+uiLabelFormat: '{title}'

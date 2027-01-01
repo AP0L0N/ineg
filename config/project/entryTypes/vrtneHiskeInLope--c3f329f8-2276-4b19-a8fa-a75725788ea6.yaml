@@ -67,7 +67,6 @@ fieldLayouts:
 handle: vrtneHiskeInLope
 hasTitleField: false
 name: 'Vrtne hiške in nadstreški'
-section: 8f854904-9811-4d3b-91c2-425844259b52 # Vrtne hiške in nadstreški
 showStatusField: true
 slugTranslationKeyFormat: null
 slugTranslationMethod: site

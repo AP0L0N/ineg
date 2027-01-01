@@ -1,0 +1,77 @@
+allowLineBreaksInTitles: false
+color: null
+description: null
+fieldLayouts:
+  a760181f-2d2f-4a7c-98ce-3d4c95bcbfc2:
+    cardThumbAlignment: end
+    tabs:
+      -
+        elementCondition: null
+        elements:
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 3c6720d1-9c17-42d6-ba12-903f7f6b271e
+            handle: image
+            instructions: null
+            label: Slika
+            oldFieldUid: null
+            required: true
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: ba2d8598-0477-4199-99a3-1fb2db706969
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: a4ba54c1-5627-44ad-8666-758e7d70ee69
+            handle: heading
+            instructions: null
+            label: Naslov
+            oldFieldUid: null
+            required: true
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: ed7e548d-34ca-428b-8270-1cb463085a80
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 93fe217f-1f2e-4522-b185-c04a8f706102
+            handle: description
+            instructions: null
+            label: Opis
+            oldFieldUid: null
+            required: true
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: ff807ac5-3429-4e9a-a010-d9c2552ef195
+            userCondition: null
+            warning: null
+            width: 100
+        name: Content
+        uid: 855d6e8c-68f0-4edb-b6b4-17df888f162f
+        userCondition: null
+    thumbFieldKey: null
+handle: aboutBlock
+hasTitleField: false
+icon: null
+name: 'Building blocks - O inštitutu - O inštitutu Block'
+showSlugField: true
+showStatusField: true
+slugTranslationKeyFormat: null
+slugTranslationMethod: site
+titleFormat: null
+titleTranslationKeyFormat: null
+titleTranslationMethod: site
+uiLabelFormat: '{title}'

@@ -1,6 +1,5 @@
 columnSuffix: null
 contentColumnType: string
-fieldGroup: e8bcd847-b23d-480f-b790-274c3b6afe91 # Global
 handle: contactInfo
 instructions: null
 name: 'Kontaktni podatki'
@@ -11,76 +10,80 @@ settings:
   columns:
     __assoc__:
       -
-        - 1c013cc4-0e3c-4a43-88aa-fb6507712c34 # Naziv podjetja
+        - 1c013cc4-0e3c-4a43-88aa-fb6507712c34
         -
           __assoc__:
             -
               - width
               - ''
       -
-        - 159c2118-fa5b-41ef-b094-27732b878561 # Misija podjetja
+        - 159c2118-fa5b-41ef-b094-27732b878561
         -
           __assoc__:
             -
               - width
               - ''
       -
-        - 8ebb77e6-b002-4074-b817-3eece1ff41bf # Naslov
+        - 8ebb77e6-b002-4074-b817-3eece1ff41bf
         -
           __assoc__:
             -
               - width
               - ''
       -
-        - 4b500858-3db6-4028-9023-be7119e57033 # Info e-naslov
+        - 4b500858-3db6-4028-9023-be7119e57033
         -
           __assoc__:
             -
               - width
               - ''
       -
-        - 4c87ea2b-aecf-40f0-95fa-aa0d33940725 # Telefon - ime
+        - 4c87ea2b-aecf-40f0-95fa-aa0d33940725
         -
           __assoc__:
             -
               - width
               - ''
       -
-        - a676fb77-bdcb-4ab3-8567-f9ed7568b022 # Telefon
+        - a676fb77-bdcb-4ab3-8567-f9ed7568b022
         -
           __assoc__:
             -
               - width
               - ''
       -
-        - fcfe3f7b-e193-47af-8c7a-e756a761ce79 # Telefon 2 - ime
+        - fcfe3f7b-e193-47af-8c7a-e756a761ce79
         -
           __assoc__:
             -
               - width
               - ''
       -
-        - aa82d1df-3963-400c-bc11-0ab676172a33 # Telefon 2
+        - aa82d1df-3963-400c-bc11-0ab676172a33
         -
           __assoc__:
             -
               - width
               - ''
       -
-        - 5799a8a8-628b-41ff-9557-905ab578685c # Google maps embed
+        - 5799a8a8-628b-41ff-9557-905ab578685c
         -
           __assoc__:
             -
               - width
               - ''
-  contentTable: '{{%stc_contactinfo}}'
+  entryTypes:
+    - 3d17b515-6aa9-4c53-bad0-ab15f5850105 # Kontaktni podatki Block
   fieldLayout: matrix
+  maxEntries: 1
   maxRows: null
+  minEntries: 1
   minRows: null
   propagationKeyFormat: null
   propagationMethod: all
   selectionLabel: null
   staticField: true
+  viewMode: blocks
 translationKeyFormat: null
 translationMethod: site
 type: verbb\supertable\fields\SuperTableField

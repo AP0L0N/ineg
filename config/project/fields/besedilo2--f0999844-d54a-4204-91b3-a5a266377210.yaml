@@ -1,0 +1,26 @@
+columnSuffix: xqvrcnlo
+handle: besedilo2
+instructions: null
+name: 'Project info - Besedilo'
+searchable: false
+settings:
+  availableTransforms: '*'
+  availableVolumes: '*'
+  configSelectionMode: choose
+  defaultTransform: 543ed75f-f18f-4a15-b38a-c9a85f16d91e # Size 1200
+  manualConfig: ''
+  purifierConfig: null
+  purifyHtml: true
+  redactorConfig: Standard.json
+  removeEmptyTags: true
+  removeInlineStyles: true
+  removeNbsp: true
+  showHtmlButtonForNonAdmins: true
+  showUnpermittedFiles: false
+  showUnpermittedVolumes: false
+  uiMode: enlarged
+tip: null
+translationKeyFormat: null
+translationMethod: none
+type: craft\redactor\Field
+warning: null

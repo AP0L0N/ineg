@@ -1,0 +1,18 @@
+columnSuffix: mkhhqvvm
+handle: headingHighlight8
+instructions: null
+name: 'Building blocks - CTA Banner - Heading highlight'
+searchable: false
+settings:
+  byteLimit: null
+  charLimit: null
+  code: false
+  initialRows: 4
+  multiline: false
+  placeholder: null
+  uiMode: normal
+tip: null
+translationKeyFormat: null
+translationMethod: none
+type: craft\fields\PlainText
+warning: null

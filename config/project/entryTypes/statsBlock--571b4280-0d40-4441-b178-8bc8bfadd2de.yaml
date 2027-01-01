@@ -1,0 +1,77 @@
+allowLineBreaksInTitles: false
+color: null
+description: null
+fieldLayouts:
+  50e44132-8ac1-40ed-b1f7-0a0821b8efe3:
+    cardThumbAlignment: end
+    tabs:
+      -
+        elementCondition: null
+        elements:
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 7d314684-5016-4339-8ed9-6580bf64de72
+            handle: null
+            instructions: null
+            label: 'Stat value'
+            oldFieldUid: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 757f0201-e7a5-4097-8d77-2561bc211886
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: af28c203-1d12-4b1d-911c-0ec5f01e6e12
+            handle: null
+            instructions: null
+            label: Suffix
+            oldFieldUid: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 87f794bb-9fed-4d59-940c-77dd37e36ecf
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: ca922cee-1dc7-4da7-a44b-6814720934ad
+            handle: null
+            instructions: null
+            label: Label
+            oldFieldUid: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 3538baa9-442d-4f89-b3e2-4e3df1fa99da
+            userCondition: null
+            warning: null
+            width: 100
+        name: Content
+        uid: c9f26269-c675-4d50-a1ed-fb816415bda6
+        userCondition: null
+    thumbFieldKey: null
+handle: statsBlock
+hasTitleField: false
+icon: null
+name: 'Stats Block'
+showSlugField: true
+showStatusField: true
+slugTranslationKeyFormat: null
+slugTranslationMethod: site
+titleFormat: null
+titleTranslationKeyFormat: null
+titleTranslationMethod: site
+uiLabelFormat: '{title}'

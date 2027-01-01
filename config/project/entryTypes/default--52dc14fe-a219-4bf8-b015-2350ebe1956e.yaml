@@ -109,7 +109,6 @@ fieldLayouts:
 handle: default
 hasTitleField: true
 name: Default
-section: ac661d33-3dd7-4d7d-a3f6-b5329df8584f # Examples
 showStatusField: true
 slugTranslationKeyFormat: null
 slugTranslationMethod: site

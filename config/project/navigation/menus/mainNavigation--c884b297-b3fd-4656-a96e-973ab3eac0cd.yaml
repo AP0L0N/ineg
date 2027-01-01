@@ -1,0 +1,14 @@
+defaultEnabledForPropagatedSites: true
+handle: mainNavigation
+instructions: ''
+maxNodes: ''
+name: Navigacija
+propagationMethod: none
+siteSettings:
+  3c3b2d8d-2be7-4175-aa7f-56aa8a6b8ac6: # INeG
+    enabled: true
+sortOrder: 1
+structure:
+  maxLevels: '1'
+  uid: af6d1bcc-04e3-4f1f-8032-4030540a39f6
+titleTranslationMethod: site

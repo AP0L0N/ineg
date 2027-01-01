@@ -1,0 +1,145 @@
+allowLineBreaksInTitles: false
+color: null
+description: null
+fieldLayouts:
+  4faee618-8be0-44b1-98f4-1179ed70157b:
+    cardThumbAlignment: end
+    tabs:
+      -
+        elementCondition: null
+        elements:
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: e3c8a9e8-8052-48a0-8859-7cbf4826a739
+            handle: null
+            instructions: null
+            label: Slika
+            oldFieldUid: null
+            required: true
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 52ffda2e-a9b4-474a-8307-e9c49159069b
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: aff69d6b-f238-46c5-8b88-53675dc7be21
+            handle: naslov
+            instructions: null
+            label: Naslov
+            oldFieldUid: null
+            required: true
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 1afca972-9e15-4702-978f-aa730c80930c
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 494f7ec7-416e-47c0-b2ae-7aa9c460facf
+            handle: null
+            instructions: null
+            label: Podnaslov
+            oldFieldUid: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: a8750bbd-b7ea-4510-bda5-96d46c643275
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: b0d8c75f-f153-4a42-ae2e-1586b6798baf
+            handle: null
+            instructions: null
+            label: Besedilo
+            oldFieldUid: null
+            required: true
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 03656d9d-4ef2-479a-aea1-bdff616f4427
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 129a9d37-459c-4e35-87bb-6a534eef4dbe
+            handle: null
+            instructions: null
+            label: 'Napis na gumbu'
+            oldFieldUid: null
+            required: true
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 69fcc53f-c098-468a-bcf5-774e23513eaa
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: d70dd2fb-fab1-4026-a705-f33e71a7bb95
+            handle: null
+            instructions: null
+            label: 'Zahvalno sporočilo'
+            oldFieldUid: null
+            required: true
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 6d30fd54-c37e-46a5-8702-d07eb16205ff
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 4724753b-d0ef-44c1-9dc5-07966620338c
+            handle: null
+            instructions: null
+            label: 'Sendinblue list ID'
+            oldFieldUid: null
+            required: true
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 92b8b5ff-cc2b-4dd1-9747-60f52eb355e4
+            userCondition: null
+            warning: null
+            width: 100
+        name: Content
+        uid: 4b3c8abf-2d22-4156-8140-76f48055c5da
+        userCondition: null
+    thumbFieldKey: null
+handle: vsebinaBlock
+hasTitleField: false
+icon: null
+name: 'Vsebina Block'
+showSlugField: true
+showStatusField: true
+slugTranslationKeyFormat: null
+slugTranslationMethod: site
+titleFormat: null
+titleTranslationKeyFormat: null
+titleTranslationMethod: site
+uiLabelFormat: '{title}'

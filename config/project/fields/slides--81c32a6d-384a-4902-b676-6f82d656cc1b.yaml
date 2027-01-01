@@ -1,0 +1,24 @@
+columnSuffix: null
+handle: slides
+instructions: null
+name: 'Building blocks - Hero decking - Slides'
+searchable: false
+settings:
+  createButtonLabel: null
+  defaultIndexViewMode: cards
+  enableVersioning: false
+  entryTypes:
+    - 6962f8de-d25e-4f20-a5f0-31ae008c701c # Building blocks - Hero decking - Slides Block
+  includeTableView: false
+  maxEntries: null
+  minEntries: null
+  pageSize: null
+  propagationKeyFormat: null
+  propagationMethod: all
+  showCardsInGrid: false
+  viewMode: blocks
+tip: null
+translationKeyFormat: null
+translationMethod: site
+type: verbb\supertable\fields\SuperTableField
+warning: null

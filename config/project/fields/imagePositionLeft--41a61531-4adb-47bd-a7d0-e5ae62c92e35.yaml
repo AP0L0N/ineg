@@ -1,0 +1,15 @@
+columnSuffix: null
+handle: imagePositionLeft
+instructions: null
+name: 'Building blocks - Slika + besedilo - Module 1 - Slika levo'
+searchable: true
+settings:
+  default: true
+  offLabel: null
+  onLabel: null
+  showLabelsInCards: false
+tip: null
+translationKeyFormat: null
+translationMethod: none
+type: craft\fields\Lightswitch
+warning: null

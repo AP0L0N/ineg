@@ -1,0 +1,128 @@
+allowLineBreaksInTitles: false
+color: null
+description: null
+fieldLayouts:
+  c968b18c-c077-446d-acdd-7e3c978c1f3e:
+    cardThumbAlignment: end
+    tabs:
+      -
+        elementCondition: null
+        elements:
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: c69c3022-2352-4455-841b-a4b869ba9ce7
+            handle: image
+            instructions: null
+            label: Slika
+            oldFieldUid: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 686d4980-52ac-4d16-8296-fa887f1623da
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 6b6b1889-66c1-45d5-beeb-3d6c3c04bb38
+            handle: null
+            instructions: null
+            label: 'Slika za manjše zaslone'
+            oldFieldUid: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 0107c913-c567-4470-840b-303c06fe61f3
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: c415ca1c-7caf-4452-9dbd-60398b267f23
+            handle: heading
+            instructions: null
+            label: Naslov
+            oldFieldUid: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 47e95ce7-2fbd-4a06-89c9-6e2d952d2ba6
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 2364a3c8-011c-4d97-8657-893515b82bfc
+            handle: description
+            instructions: null
+            label: Opis
+            oldFieldUid: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 6c86363a-4ae9-47fd-8cab-5da213c8fc98
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 2fbe67f7-cd94-4c44-853d-504b24282c55
+            handle: buttonUrl
+            instructions: null
+            label: Povezava
+            oldFieldUid: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 60deea11-5419-4584-8f26-dfcaa5dda666
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 79d55292-b680-4307-9f2d-6a37e8439f22
+            handle: buttonTitle
+            instructions: null
+            label: 'Naziv povezave'
+            oldFieldUid: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: cab3d063-8234-4ea7-a7ef-c219dba78440
+            userCondition: null
+            warning: null
+            width: 100
+        name: Content
+        uid: 9430796e-7f20-4e19-83ee-e7c9fde2df4f
+        userCondition: null
+    thumbFieldKey: null
+handle: fullModuleBlock
+hasTitleField: false
+icon: null
+name: 'Building blocks - Slika čez ozadje - Slika čez ozadje Block'
+showSlugField: true
+showStatusField: true
+slugTranslationKeyFormat: null
+slugTranslationMethod: site
+titleFormat: null
+titleTranslationKeyFormat: null
+titleTranslationMethod: site
+uiLabelFormat: '{title}'

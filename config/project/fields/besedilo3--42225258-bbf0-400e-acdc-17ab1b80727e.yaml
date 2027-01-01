@@ -1,0 +1,26 @@
+columnSuffix: null
+handle: besedilo3
+instructions: null
+name: 'Blog info - Besedilo'
+searchable: false
+settings:
+  availableTransforms: '*'
+  availableVolumes: '*'
+  configSelectionMode: choose
+  defaultTransform: ''
+  manualConfig: ''
+  purifierConfig: null
+  purifyHtml: true
+  redactorConfig: Standard.json
+  removeEmptyTags: true
+  removeInlineStyles: true
+  removeNbsp: true
+  showHtmlButtonForNonAdmins: true
+  showUnpermittedFiles: false
+  showUnpermittedVolumes: false
+  uiMode: enlarged
+tip: null
+translationKeyFormat: null
+translationMethod: none
+type: craft\redactor\Field
+warning: null

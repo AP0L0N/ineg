@@ -1,0 +1,15 @@
+columnSuffix: yqwhlblg
+handle: active
+instructions: null
+name: 'Storitve in opisi - Active'
+searchable: false
+settings:
+  default: true
+  offLabel: null
+  onLabel: null
+  showLabelsInCards: false
+tip: null
+translationKeyFormat: null
+translationMethod: none
+type: craft\fields\Lightswitch
+warning: null

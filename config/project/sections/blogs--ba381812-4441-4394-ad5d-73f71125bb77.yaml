@@ -1,7 +1,16 @@
 defaultPlacement: end
 enableVersioning: true
+entryTypes:
+  -
+    uid: 193b84a0-182d-49eb-8fef-98bf7a4b3d1e # Blogs
 handle: blogs
+maxAuthors: 1
+minAuthors: 1
 name: Blogs
+previewTargets:
+  -
+    label: 'Primary entry page'
+    urlFormat: '{url}'
 propagationMethod: all
 siteSettings:
   3c3b2d8d-2be7-4175-aa7f-56aa8a6b8ac6: # INeG

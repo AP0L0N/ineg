@@ -1,0 +1,80 @@
+allowLineBreaksInTitles: false
+color: null
+description: null
+fieldLayouts:
+  0881e2b6-46ff-4786-89ac-15e2d7e86cb0:
+    cardThumbAlignment: end
+    cardView:
+      - 'layoutElement:98afa189-daf5-4f9b-b039-22eee9908b28'
+      - 'layoutElement:74bec64a-d8c4-4ed8-a793-0d6eb51f5ba9'
+    tabs:
+      -
+        elementCondition: null
+        elements:
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 11c7302d-c3e3-43d4-bd64-c1e6ee403496
+            handle: heading
+            instructions: null
+            label: Naslov
+            oldFieldUid: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 98afa189-daf5-4f9b-b039-22eee9908b28
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: d3d89839-e1b1-46e2-997a-d071d26ef7c6 # Building blocks - Predstavitveni modul (slike) - Predstavitev
+            handle: null
+            instructions: null
+            label: Predstavitev
+            oldFieldUid: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 15a04ed2-7e6c-4e61-ab07-7f45c696b6c9
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 960f8fa7-a22c-4185-a158-76cf6dfa8f52
+            handle: customCssClasses
+            instructions: null
+            label: 'Custom CSS Classes'
+            oldFieldUid: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 74bec64a-d8c4-4ed8-a793-0d6eb51f5ba9
+            userCondition: null
+            warning: null
+            width: 100
+        name: Content
+        uid: 9fcf9a57-dc32-487f-9802-729f58a27363
+        userCondition: null
+    thumbFieldKey: null
+handle: presentation
+hasTitleField: false
+icon: null
+name: 'Predstavitveni modul (slike)'
+showSlugField: false
+showStatusField: true
+slugTranslationKeyFormat: null
+slugTranslationMethod: site
+titleFormat: null
+titleTranslationKeyFormat: null
+titleTranslationMethod: site
+uiLabelFormat: '{title}'

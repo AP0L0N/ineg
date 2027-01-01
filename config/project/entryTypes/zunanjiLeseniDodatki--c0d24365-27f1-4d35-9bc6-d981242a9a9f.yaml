@@ -67,7 +67,6 @@ fieldLayouts:
 handle: zunanjiLeseniDodatki
 hasTitleField: false
 name: 'Zunanji leseni dodatki'
-section: aa85015e-4518-4419-a2bc-ed2331c5af3f # Zunanji leseni dodatki
 showStatusField: true
 slugTranslationKeyFormat: null
 slugTranslationMethod: site

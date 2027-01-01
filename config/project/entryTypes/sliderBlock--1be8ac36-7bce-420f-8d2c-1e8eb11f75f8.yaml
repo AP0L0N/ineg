@@ -1,0 +1,111 @@
+allowLineBreaksInTitles: false
+color: null
+description: null
+fieldLayouts:
+  00ba9a51-c629-4a06-b2fc-03d767b7e7eb:
+    cardThumbAlignment: end
+    tabs:
+      -
+        elementCondition: null
+        elements:
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 7edd04e1-36d9-4b2a-96ec-056d74536fd5
+            handle: image
+            instructions: null
+            label: Slika
+            oldFieldUid: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 805eb062-7f34-42a2-8eef-5d3e168a0d14
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 7a839f40-721f-4c05-a168-2b115857e29b
+            handle: heading
+            instructions: null
+            label: Naslov
+            oldFieldUid: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 9c6fda2d-37ca-4e98-9ef7-01bc9a7596d2
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: b7c5de39-11e7-4a6a-8f20-1f61245c8799
+            handle: description
+            instructions: null
+            label: Opis
+            oldFieldUid: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 8593a3d3-2d79-4254-9458-8d7f163820da
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 22eb0c56-6930-4820-a5f4-de9fa9899bad
+            handle: null
+            instructions: null
+            label: Povezava
+            oldFieldUid: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 1af174f4-4702-4a0d-9463-f9cdc99c7df6
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 44169954-262f-4410-812e-e9a871c88d4c
+            handle: buttonTitle
+            instructions: null
+            label: 'Naziv povezave'
+            oldFieldUid: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: cea6be66-f116-40ea-9df0-cb7ac817cc9a
+            userCondition: null
+            warning: null
+            width: 100
+        name: Content
+        uid: 6caf5f46-94dc-4def-b4d2-ecebfd29e457
+        userCondition: null
+    thumbFieldKey: null
+handle: sliderBlock
+hasTitleField: false
+icon: null
+name: 'Building blocks - Slider - Slider Block'
+showSlugField: true
+showStatusField: true
+slugTranslationKeyFormat: null
+slugTranslationMethod: site
+titleFormat: null
+titleTranslationKeyFormat: null
+titleTranslationMethod: site
+uiLabelFormat: '{title}'

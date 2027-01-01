@@ -1,16 +1,93 @@
 columnSuffix: null
 contentColumnType: string
-fieldGroup: d1d7f658-1dde-4d5b-a2d7-b63ef7696221 # Blocks
 handle: buildingBlocks
 instructions: null
 name: 'Building blocks'
 searchable: true
 settings:
-  contentTable: '{{%matrixcontent_buildingblocks}}'
-  maxBlocks: null
-  minBlocks: null
+  entryTypes:
+    -
+      uid: 3fa599bc-ffa6-408c-b229-879a6a913ecf
+    -
+      uid: f8707184-bf01-410a-8c45-485097307a47
+    -
+      uid: cb14d4ed-a30b-462b-be5b-7de350cdc8a8
+    -
+      uid: e92b2704-cfc1-4e6d-8d3b-0c5e7e4d8ee5
+    -
+      uid: 77511135-7bc4-43e2-aea6-cacefb566733
+    -
+      uid: 515d4b52-4bb9-4e1e-9e1b-29aaabd275fc
+    -
+      uid: b3d3b0de-cc6d-405e-9eb2-916f1303d24d
+    -
+      uid: f2aa7080-c7be-40e4-80aa-b362e0ab094b
+    -
+      uid: bb988925-5e59-4252-a1ea-da192296a334
+    -
+      uid: 57d52780-c06a-4cc5-9652-8d4872e0dd7d
+    -
+      uid: 6c683955-e59e-4714-8f07-ddb8f168f51d
+    -
+      uid: 28a6789e-7121-431e-8392-9f8a514e4271
+    -
+      uid: a0e3711a-7804-403c-9a5e-f227e0218477
+    -
+      uid: 804332df-5903-4ae5-8224-298ce833cea1
+    -
+      uid: ea5df1f6-3c1a-4589-ba21-3ba81eef86b0
+    -
+      uid: dfd48c74-a4a0-465c-bd06-94afc200bece
+    -
+      uid: cc89467c-90d5-49df-a918-492f0bc5c701
+    -
+      uid: fdc2d417-665d-47c8-9fc4-908cedd53f6d
+    -
+      uid: ee7d8266-096b-4d37-bdfd-26eb8c84bee1
+    -
+      handle: partners
+      uid: 2cc712bd-f5c0-4018-ab61-ca5180e9388b
+    -
+      uid: 175bb43e-896d-4755-8a3e-432d7ca1eeb1
+    -
+      uid: 66187c49-0589-4322-a5f4-343a9c9d76af
+    -
+      uid: cbc10f69-0d33-495a-9a35-045f7148bf0e
+    -
+      uid: 3ea4e8c7-a6bb-49d0-9ab6-2e1968d81924
+    -
+      uid: d8c8d50f-9d4d-4c6f-a221-fb75380375c8
+    -
+      uid: 5a1ba04e-9271-4d9b-939b-cd87f867486e
+    -
+      uid: 9ffbcbe9-d033-4b1c-9dd7-ab14914505d4
+    -
+      uid: 8f3a9185-66d7-4c6f-90d2-f6580e2c48cb
+    -
+      uid: ec8781be-a45b-4b5e-b368-47944959fb00
+    -
+      uid: fdc1e27b-7481-48de-a7fa-ea8e7b4c897c
+    -
+      uid: 0765abfb-b358-4a6f-b089-67b3849cd1d9
+    -
+      uid: 48d641af-cbb4-437f-932f-e4fd006e5900
+    -
+      uid: 32699a2b-0939-42eb-a7a2-5c6ea64fd0f4
+    -
+      uid: 0ba0ccb6-618a-4b3a-9333-4170f0ef32a6
+    -
+      uid: 94494eaf-6b7a-4562-beb0-1796965a20f5
+    -
+      uid: c879e781-10d1-47b4-9860-841cb2bc6687
+    -
+      uid: c900c4d2-dc50-40cb-b2d5-3079e38f3483
+    -
+      uid: b6b7d35c-956c-4b67-bf48-8fe69134a0e1
+  maxEntries: null
+  minEntries: null
   propagationKeyFormat: null
   propagationMethod: all
+  viewMode: blocks
 translationKeyFormat: null
 translationMethod: site
 type: craft\fields\Matrix

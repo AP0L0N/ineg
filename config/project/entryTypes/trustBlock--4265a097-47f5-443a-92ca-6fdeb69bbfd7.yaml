@@ -1,0 +1,111 @@
+allowLineBreaksInTitles: false
+color: null
+description: null
+fieldLayouts:
+  770a1aeb-ae87-49d9-ad20-54099670314d:
+    cardThumbAlignment: end
+    tabs:
+      -
+        elementCondition: null
+        elements:
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: e584a4ff-3ed0-4a5b-8187-8526aaeea188
+            handle: null
+            instructions: null
+            label: Nadnaslov
+            oldFieldUid: null
+            required: true
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: a95c9dc4-f612-418b-8fd2-23e9e0590aec
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 71687157-ed1a-4c5f-a335-71b246751d3e
+            handle: heading
+            instructions: null
+            label: Naslov
+            oldFieldUid: null
+            required: true
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: ba283b8f-47f9-4a97-95fe-9e1dc3804254
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: bd6a8058-9eee-4528-8283-6e52908d8ad3
+            handle: description
+            instructions: null
+            label: Opis
+            oldFieldUid: null
+            required: true
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 0506aafc-20a5-429f-bfe0-18929abd8492
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: d82c6d21-3974-4223-bb24-027b65fca75e
+            handle: null
+            instructions: null
+            label: 'Dodatna obvestila'
+            oldFieldUid: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 51606e04-5731-4f3b-b3e6-a7f9983287fa
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 7c2efbe1-3da9-4175-b746-6dc20108aaae
+            handle: null
+            instructions: null
+            label: 'Slike potrdil'
+            oldFieldUid: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: be8bc1db-a5ba-4ad5-8a40-c8f4abd7ce97
+            userCondition: null
+            warning: null
+            width: 100
+        name: Content
+        uid: ab253b8b-af51-4360-98df-ad394e000edb
+        userCondition: null
+    thumbFieldKey: null
+handle: trustBlock
+hasTitleField: false
+icon: null
+name: 'Building blocks - Zupanja vredni - Zaupanja vredni Block'
+showSlugField: true
+showStatusField: true
+slugTranslationKeyFormat: null
+slugTranslationMethod: site
+titleFormat: null
+titleTranslationKeyFormat: null
+titleTranslationMethod: site
+uiLabelFormat: '{title}'

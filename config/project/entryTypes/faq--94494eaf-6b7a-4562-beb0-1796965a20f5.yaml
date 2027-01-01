@@ -1,0 +1,134 @@
+allowLineBreaksInTitles: false
+color: null
+description: null
+fieldLayouts:
+  f98fc049-9aff-483b-93f6-951b4845009c:
+    cardThumbAlignment: end
+    cardView:
+      - 'layoutElement:e0bad1ef-5761-4bec-a244-0af1f528f158'
+      - 'layoutElement:d5ddd091-2978-4326-93bb-895045bd844e'
+      - 'layoutElement:8084df5f-0921-4605-9670-70e8c95b5f15'
+      - 'layoutElement:63e5225a-cc66-4af3-9a38-c7fa8db64fb7'
+      - 'layoutElement:7215fca2-06c2-4a4f-8d13-622cd90f8285'
+    tabs:
+      -
+        elementCondition: null
+        elements:
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 5b0791f2-c452-435e-b985-1fde7fc85862
+            handle: eyebrow
+            instructions: null
+            label: Eyebrow
+            oldFieldUid: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: e0bad1ef-5761-4bec-a244-0af1f528f158
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 37075f18-4847-47cb-8ba8-1553db8b211f
+            handle: heading
+            instructions: null
+            label: Heading
+            oldFieldUid: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: d5ddd091-2978-4326-93bb-895045bd844e
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: e6e3137d-afe1-4fab-82f4-9d96da3ab883
+            handle: headingHighlight
+            instructions: null
+            label: 'Heading highlight'
+            oldFieldUid: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 8084df5f-0921-4605-9670-70e8c95b5f15
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 323f1c90-4e3a-4526-bcc2-77c336b53ca7
+            handle: description
+            instructions: null
+            label: Description
+            oldFieldUid: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 63e5225a-cc66-4af3-9a38-c7fa8db64fb7
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: c2c3ea19-30e5-4acf-bfc0-0569357cbbaf
+            handle: null
+            instructions: null
+            label: 'Contact button'
+            oldFieldUid: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 7215fca2-06c2-4a4f-8d13-622cd90f8285
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: d7447d51-1de9-4d0a-846e-f7652a042b6e
+            handle: null
+            instructions: null
+            label: 'FAQ entries'
+            oldFieldUid: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: cfe5ef07-5918-4152-b03c-1ccc8ef11313
+            userCondition: null
+            warning: null
+            width: 100
+        name: Content
+        uid: 21ec0898-cb7a-4206-809a-e1651afc6257
+        userCondition: null
+    thumbFieldKey: 'layoutElement:cfe5ef07-5918-4152-b03c-1ccc8ef11313'
+handle: faq
+hasTitleField: false
+icon: null
+name: FAQ
+showSlugField: false
+showStatusField: true
+slugTranslationKeyFormat: null
+slugTranslationMethod: site
+titleFormat: null
+titleTranslationKeyFormat: null
+titleTranslationMethod: site
+uiLabelFormat: '{title}'

@@ -37,6 +37,7 @@ fieldLayouts:
 fs: datoteke
 handle: datoteke
 name: Datoteke
+propagationMethod: custom
 sortOrder: 2
 titleTranslationKeyFormat: null
 titleTranslationMethod: site

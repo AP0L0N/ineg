@@ -1,0 +1,24 @@
+columnSuffix: null
+handle: subvention
+instructions: null
+name: 'Building blocks - Subvencija - Subvencija'
+searchable: false
+settings:
+  createButtonLabel: null
+  defaultIndexViewMode: cards
+  enableVersioning: false
+  entryTypes:
+    - f890953e-241c-4431-95af-95b15512d21a # Building blocks - Subvencija - Subvencija Block
+  includeTableView: false
+  maxEntries: null
+  minEntries: null
+  pageSize: null
+  propagationKeyFormat: null
+  propagationMethod: all
+  showCardsInGrid: false
+  viewMode: blocks
+tip: null
+translationKeyFormat: null
+translationMethod: site
+type: verbb\supertable\fields\SuperTableField
+warning: null

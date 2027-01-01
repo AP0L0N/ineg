@@ -1,7 +1,16 @@
 defaultPlacement: end
 enableVersioning: true
+entryTypes:
+  -
+    uid: c0d24365-27f1-4d35-9bc6-d981242a9a9f # Zunanji leseni dodatki
 handle: zunanjiLeseniDodatki
+maxAuthors: 1
+minAuthors: 1
 name: 'Zunanji leseni dodatki'
+previewTargets:
+  -
+    label: 'Primary entry page'
+    urlFormat: '{url}'
 propagationMethod: all
 siteSettings:
   3c3b2d8d-2be7-4175-aa7f-56aa8a6b8ac6: # INeG

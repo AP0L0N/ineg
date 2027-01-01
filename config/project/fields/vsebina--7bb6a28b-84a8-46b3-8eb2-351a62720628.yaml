@@ -1,6 +1,5 @@
 columnSuffix: null
 contentColumnType: string
-fieldGroup: e8bcd847-b23d-480f-b790-274c3b6afe91 # Global
 handle: vsebina
 instructions: null
 name: Vsebina
@@ -8,14 +7,18 @@ searchable: false
 settings:
   blockTypeFields: 0
   changedFieldIndicator: null
-  contentTable: '{{%stc_vsebina}}'
+  entryTypes:
+    - 598eef49-56fb-4a11-9275-ed791de3e3ac # Vsebina Block
   fieldLayout: matrix
+  maxEntries: 1
   maxRows: null
+  minEntries: 1
   minRows: null
   propagationKeyFormat: null
   propagationMethod: all
   selectionLabel: null
   staticField: true
+  viewMode: blocks
 translationKeyFormat: null
 translationMethod: site
 type: verbb\supertable\fields\SuperTableField

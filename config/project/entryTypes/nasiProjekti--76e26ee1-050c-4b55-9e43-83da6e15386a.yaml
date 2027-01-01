@@ -37,7 +37,6 @@ fieldLayouts:
 handle: nasiProjekti
 hasTitleField: false
 name: 'Naši projekti'
-section: d5838682-4e6d-4c02-bd6b-8ce70c9a3a0e # Naši projekti
 showStatusField: true
 slugTranslationKeyFormat: null
 slugTranslationMethod: site

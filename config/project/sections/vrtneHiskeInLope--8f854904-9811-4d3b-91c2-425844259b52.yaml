@@ -1,7 +1,16 @@
 defaultPlacement: end
 enableVersioning: true
+entryTypes:
+  -
+    uid: c3f329f8-2276-4b19-a8fa-a75725788ea6 # Vrtne hiške in nadstreški
 handle: vrtneHiskeInLope
+maxAuthors: 1
+minAuthors: 1
 name: 'Vrtne hiške in nadstreški'
+previewTargets:
+  -
+    label: 'Primary entry page'
+    urlFormat: '{url}'
 propagationMethod: all
 siteSettings:
   3c3b2d8d-2be7-4175-aa7f-56aa8a6b8ac6: # INeG

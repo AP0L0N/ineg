@@ -1,0 +1,230 @@
+allowLineBreaksInTitles: false
+color: null
+description: null
+fieldLayouts:
+  80bb6512-e272-463f-ab95-ec6cd7b0f682:
+    cardThumbAlignment: end
+    tabs:
+      -
+        elementCondition: null
+        elements:
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 28a6d4ff-ed7a-4df1-a035-9a827df3323c
+            handle: logo
+            instructions: null
+            label: Logo
+            oldFieldUid: null
+            required: true
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: d5ee9378-01fa-40ee-a80a-bb6938f013ee
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: d9b7f8d3-461d-42fa-b0ea-ca6f7ce55f32
+            handle: heading
+            instructions: null
+            label: Naslov
+            oldFieldUid: null
+            required: true
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 29c9d2a4-255a-4e59-b7db-56175e7f7d51
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: f03324a5-f6d5-4283-a2aa-0d1d1a5ed6bd
+            handle: null
+            instructions: null
+            label: '1. okvir - naslov'
+            oldFieldUid: null
+            required: true
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: d9d87890-76ec-4b61-aca9-082ec022962b
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 21ed6e5a-2b60-42b6-8575-be199dac2a4f
+            handle: null
+            instructions: null
+            label: '1. okvir - opis'
+            oldFieldUid: null
+            required: true
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: e3d2430e-bfde-4dde-821e-163070204b8e
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: f2857b6e-111d-4c1f-9589-b3a8b6687bcb
+            handle: null
+            instructions: null
+            label: '2. okvir - naslov'
+            oldFieldUid: null
+            required: true
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: c07795a4-1372-4df8-a8fa-3d2f6f78fe98
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 196b90be-99eb-4aa7-9787-f33f8581138b
+            handle: null
+            instructions: null
+            label: '2. okvir - opis'
+            oldFieldUid: null
+            required: true
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 24d4c792-b577-4eab-86c4-a56ab2eb63c3
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: c622c938-5095-404e-876d-c09f629d3850
+            handle: null
+            instructions: null
+            label: '3. okvir - naslov'
+            oldFieldUid: null
+            required: true
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 5e6a60ba-cd25-4206-9ad4-f29ffae46189
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 1582f504-8921-4193-b05e-98733bf29e34
+            handle: null
+            instructions: null
+            label: '3. okvir - opis'
+            oldFieldUid: null
+            required: true
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 54c38885-dacc-49a5-803c-223643b6c8b7
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 22b11eb5-55ca-4546-9668-e7598ff90e9b
+            handle: description
+            instructions: null
+            label: Opis
+            oldFieldUid: null
+            required: true
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 7900e68e-0bd6-4765-a79e-e070e1b47297
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: a6442495-e342-490a-91b1-997c7d6f8aa0
+            handle: buttonUrl
+            instructions: null
+            label: Povezava
+            oldFieldUid: null
+            required: true
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: dcd76912-e806-4baa-a269-562469b025aa
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 2711558c-204f-44fd-a3f6-74508845c00f
+            handle: buttonTitle
+            instructions: null
+            label: 'Naziv povezave'
+            oldFieldUid: null
+            required: true
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 3043b75c-54ec-48e5-9627-daa002324ce8
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 9bf88209-bbbd-417c-8b44-02ed763c5dbf
+            handle: null
+            instructions: null
+            label: 'Odpri povezavo v novem oknu?'
+            oldFieldUid: null
+            required: true
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: e22ae0a0-c0ba-4694-b432-e2cac6867e55
+            userCondition: null
+            warning: null
+            width: 100
+        name: Content
+        uid: d314aa53-30d2-41ca-9fe6-f0d7fb84e269
+        userCondition: null
+    thumbFieldKey: null
+handle: subventionBlock
+hasTitleField: false
+icon: null
+name: 'Building blocks - Subvencija - Subvencija Block'
+showSlugField: true
+showStatusField: true
+slugTranslationKeyFormat: null
+slugTranslationMethod: site
+titleFormat: null
+titleTranslationKeyFormat: null
+titleTranslationMethod: site
+uiLabelFormat: '{title}'

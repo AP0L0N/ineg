@@ -67,7 +67,6 @@ fieldLayouts:
 handle: politikaZasebnosti
 hasTitleField: false
 name: 'Politika zasebnosti'
-section: 9eb025d8-45fc-43eb-a398-7bdae4675067 # Politika zasebnosti
 showStatusField: true
 slugTranslationKeyFormat: null
 slugTranslationMethod: site

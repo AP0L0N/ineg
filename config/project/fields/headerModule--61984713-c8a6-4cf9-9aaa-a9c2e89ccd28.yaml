@@ -1,0 +1,24 @@
+columnSuffix: null
+handle: headerModule
+instructions: null
+name: 'Building blocks - Naslovni modul - Naslovni modul'
+searchable: false
+settings:
+  createButtonLabel: null
+  defaultIndexViewMode: cards
+  enableVersioning: false
+  entryTypes:
+    - ad36e032-d9c4-49c6-86c3-b47cc54260da # Building blocks - Naslovni modul - Naslovni modul Block
+  includeTableView: false
+  maxEntries: null
+  minEntries: null
+  pageSize: null
+  propagationKeyFormat: null
+  propagationMethod: all
+  showCardsInGrid: false
+  viewMode: blocks
+tip: null
+translationKeyFormat: null
+translationMethod: site
+type: verbb\supertable\fields\SuperTableField
+warning: null

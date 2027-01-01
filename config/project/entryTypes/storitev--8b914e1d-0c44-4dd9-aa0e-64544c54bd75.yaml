@@ -1,0 +1,97 @@
+allowLineBreaksInTitles: false
+color: null
+description: null
+fieldLayouts:
+  ca952485-ee44-4078-bfa9-c53ae0d87566:
+    cardThumbAlignment: end
+    cardView:
+      - 'layoutElement:7c641ca1-bb59-40fc-a393-b8810f981da9'
+      - 'layoutElement:be309221-0b08-44b9-8023-65f53adb9e5e'
+    tabs:
+      -
+        elementCondition: null
+        elements:
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 1d976231-8448-46ae-9aaf-bc5bb5f185b1
+            handle: null
+            instructions: null
+            label: 'Povezana storitev'
+            oldFieldUid: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 7f44ab4f-edfc-4c4c-96fc-af9ec1872953
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 16858311-ecea-4bd9-9e4a-379a06225a07
+            handle: null
+            instructions: null
+            label: 'Naziv storitve'
+            oldFieldUid: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 7c641ca1-bb59-40fc-a393-b8810f981da9
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: dd381054-a6c0-41f5-af5b-6fdffa6f365e
+            handle: null
+            instructions: null
+            label: 'Cena - delo'
+            oldFieldUid: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: be309221-0b08-44b9-8023-65f53adb9e5e
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 9bdd9fab-54b3-4320-ad2d-544d8e08d741 # KC - Storitev - Storitev - Postavke
+            handle: postavke
+            instructions: null
+            label: Postavke
+            oldFieldUid: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 5363b005-0d2f-4002-a6df-69923dadfe5b
+            userCondition: null
+            warning: null
+            width: 100
+        name: Content
+        uid: 876e0f41-00b1-4623-9aef-65018ee31aee
+        userCondition: null
+    thumbFieldKey: 'layoutElement:7f44ab4f-edfc-4c4c-96fc-af9ec1872953'
+handle: storitev
+hasTitleField: false
+icon: null
+name: Storitev
+showSlugField: false
+showStatusField: true
+slugTranslationKeyFormat: null
+slugTranslationMethod: site
+titleFormat: null
+titleTranslationKeyFormat: null
+titleTranslationMethod: site
+uiLabelFormat: '{title}'

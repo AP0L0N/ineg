@@ -1,7 +1,16 @@
 defaultPlacement: end
 enableVersioning: true
+entryTypes:
+  -
+    uid: 6645ade2-76af-4653-9eb0-177312f7e91f # Gradnja hiš
 handle: gradnjaHis
+maxAuthors: 1
+minAuthors: 1
 name: 'Gradnja hiš'
+previewTargets:
+  -
+    label: 'Primary entry page'
+    urlFormat: '{url}'
 propagationMethod: all
 siteSettings:
   3c3b2d8d-2be7-4175-aa7f-56aa8a6b8ac6: # INeG

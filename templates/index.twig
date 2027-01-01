@@ -9,7 +9,7 @@
         {% set isHome = entry.section.handle == 'naslovnaStran' %}
         {# Main section #}
             {# loop through the fields in the entries fieldLayout Model #}
-            {% for field in entry.getFieldLayout().getFields() %}
+            {% for field in entry.getFieldLayout().getCustomFields() %}
                 {% if field.handle not in excludes %}
                     {# include the fields twig template  #}
                     {% include '_fields/' ~ field.handle %}
@@ -20,7 +20,7 @@
             {% set children = entry.children() %}
             {% for entry in children.all() %}
 
-                {% for field in entry.getFieldLayout().getFields() %}
+                {% for field in entry.getFieldLayout().getCustomFields() %}
                     {% if field.handle not in excludes %}
                         {# include the fields twig template  #}
                         {% include '_fields/' ~ field.handle %}

@@ -1,0 +1,133 @@
+allowLineBreaksInTitles: false
+color: null
+description: null
+fieldLayouts:
+  2c7c3c12-eb0f-4377-babd-2a9ff5816449:
+    cardThumbAlignment: end
+    cardView:
+      - 'layoutElement:2cefb4c0-75ce-453d-a5db-2f8de51041bf'
+      - 'layoutElement:d596296f-6e37-469b-8e82-f9a99c15ad4e'
+      - 'layoutElement:5c26718a-afb1-4f5a-be0e-824f1ca7c346'
+      - 'layoutElement:67b93685-3675-4dd9-95a3-2c72d940358c'
+    tabs:
+      -
+        elementCondition: null
+        elements:
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: aa92ff73-1331-4a95-8c86-7ffaf606fb98
+            handle: eyebrow
+            instructions: null
+            label: Eyebrow
+            oldFieldUid: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 2cefb4c0-75ce-453d-a5db-2f8de51041bf
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 948ce29b-f372-417a-b739-18d5ef96b732
+            handle: heading
+            instructions: null
+            label: Heading
+            oldFieldUid: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: d596296f-6e37-469b-8e82-f9a99c15ad4e
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 7c6856c1-af18-4ef2-8577-37df6c065ded
+            handle: headingHighlight
+            instructions: null
+            label: 'Heading highlight'
+            oldFieldUid: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 5c26718a-afb1-4f5a-be0e-824f1ca7c346
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 4ed8992f-6da8-4b32-8c69-6eedee3b89ef
+            handle: description
+            instructions: null
+            label: Description
+            oldFieldUid: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 67b93685-3675-4dd9-95a3-2c72d940358c
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: c2b025f1-884f-4be1-8303-3316154507f8
+            handle: null
+            instructions: null
+            label: Columns
+            oldFieldUid: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: f676f574-8730-4f23-b8f0-275698b73599
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 975f0eca-1f3f-4326-b5c6-ddc980d11b85 # Building blocks - Comparison table - Rows
+            handle: null
+            instructions: null
+            label: Rows
+            oldFieldUid: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 1fd147c8-fa4f-41f6-8ac1-e17c3ce8811d
+            userCondition: null
+            warning: null
+            width: 100
+        name: Content
+        uid: 6a3662a4-2486-49af-b56e-946bc7c391c2
+        userCondition: null
+    thumbFieldKey: null
+handle: comparisonTable
+hasTitleField: false
+icon: null
+name: 'Comparison table'
+showSlugField: false
+showStatusField: true
+slugTranslationKeyFormat: null
+slugTranslationMethod: site
+titleFormat: null
+titleTranslationKeyFormat: null
+titleTranslationMethod: site
+uiLabelFormat: '{title}'

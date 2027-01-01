@@ -1,0 +1,77 @@
+allowLineBreaksInTitles: false
+color: null
+description: null
+fieldLayouts:
+  bc68bc28-041f-4750-ae62-5aac4fca5a1f:
+    cardThumbAlignment: end
+    tabs:
+      -
+        elementCondition: null
+        elements:
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: c068ce13-3628-41c6-b4b3-e0f891f14b91
+            handle: null
+            instructions: null
+            label: 'Prop icon'
+            oldFieldUid: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 49e75729-e0bf-4faf-a376-3e4b3885413c
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: f2f5e821-7a7f-4ea8-82dd-389809d13333
+            handle: null
+            instructions: null
+            label: 'Prop title'
+            oldFieldUid: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 3ca6292d-9b07-491a-bf84-2d2d30773cff
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 4cb6267b-aa0d-4c35-861c-277db9f53b4e
+            handle: description
+            instructions: null
+            label: Description
+            oldFieldUid: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 96105213-1c9e-4a3c-927f-f6421937e871
+            userCondition: null
+            warning: null
+            width: 100
+        name: Content
+        uid: da5d7d8b-38a5-41c6-a28d-cdc1405c3587
+        userCondition: null
+    thumbFieldKey: null
+handle: propsBlock
+hasTitleField: false
+icon: null
+name: 'Building blocks - Value props - Props Block'
+showSlugField: true
+showStatusField: true
+slugTranslationKeyFormat: null
+slugTranslationMethod: site
+titleFormat: null
+titleTranslationKeyFormat: null
+titleTranslationMethod: site
+uiLabelFormat: '{title}'

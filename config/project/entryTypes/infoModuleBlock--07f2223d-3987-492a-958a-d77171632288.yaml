@@ -1,0 +1,43 @@
+allowLineBreaksInTitles: false
+color: null
+description: null
+fieldLayouts:
+  0a5bd2c2-8a8d-449b-a8e8-42aafd9f7188:
+    cardThumbAlignment: end
+    tabs:
+      -
+        elementCondition: null
+        elements:
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 269798a3-ba08-42e9-8ade-b199ced358f4
+            handle: blogs
+            instructions: null
+            label: Objave
+            oldFieldUid: null
+            required: true
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 64b18c03-402e-4239-a212-7439bda7f5fc
+            userCondition: null
+            warning: null
+            width: 100
+        name: Content
+        uid: 583e16c1-edfe-46ea-acec-d1ba8974532f
+        userCondition: null
+    thumbFieldKey: null
+handle: infoModuleBlock
+hasTitleField: false
+icon: null
+name: 'Building blocks - Info modul - Info modul Block'
+showSlugField: true
+showStatusField: true
+slugTranslationKeyFormat: null
+slugTranslationMethod: site
+titleFormat: null
+titleTranslationKeyFormat: null
+titleTranslationMethod: site
+uiLabelFormat: '{title}'

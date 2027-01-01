@@ -1,0 +1,49 @@
+columnSuffix: ynozlsbj
+handle: columnValues
+instructions: null
+name: 'Building blocks - Comparison table - Rows - Column values'
+searchable: false
+settings:
+  addRowLabel: 'Add a row'
+  columns:
+    __assoc__:
+      -
+        - col1
+        -
+          __assoc__:
+            -
+              - heading
+              - 'Value check'
+            -
+              - handle
+              - valueCheck
+            -
+              - width
+              - ''
+            -
+              - type
+              - lightswitch
+      -
+        - col2
+        -
+          __assoc__:
+            -
+              - heading
+              - 'Value text'
+            -
+              - handle
+              - valueText
+            -
+              - width
+              - ''
+            -
+              - type
+              - singleline
+  maxRows: null
+  minRows: null
+  staticRows: false
+tip: null
+translationKeyFormat: null
+translationMethod: none
+type: craft\fields\Table
+warning: null

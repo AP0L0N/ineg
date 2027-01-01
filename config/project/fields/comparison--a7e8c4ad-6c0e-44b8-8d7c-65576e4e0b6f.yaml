@@ -1,0 +1,24 @@
+columnSuffix: null
+handle: comparison
+instructions: null
+name: 'Building blocks - Primerjalni modul - Primerjave'
+searchable: false
+settings:
+  createButtonLabel: null
+  defaultIndexViewMode: cards
+  enableVersioning: false
+  entryTypes:
+    - 942caa9a-bb21-497e-991a-908d4b85d454 # Building blocks - Primerjalni modul - Primerjave Block
+  includeTableView: false
+  maxEntries: null
+  minEntries: null
+  pageSize: null
+  propagationKeyFormat: null
+  propagationMethod: all
+  showCardsInGrid: false
+  viewMode: blocks
+tip: null
+translationKeyFormat: null
+translationMethod: site
+type: verbb\supertable\fields\SuperTableField
+warning: null

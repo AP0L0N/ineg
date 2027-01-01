@@ -1,0 +1,43 @@
+allowLineBreaksInTitles: false
+color: null
+description: null
+fieldLayouts:
+  1280d39d-ee6d-4cda-874b-99851d05cf84:
+    cardThumbAlignment: end
+    tabs:
+      -
+        elementCondition: null
+        elements:
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: c3f27eca-6f57-4125-a33b-2d89d4c4dd44 # Building blocks - Slider - Slider
+            handle: null
+            instructions: null
+            label: Slider
+            oldFieldUid: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 3426df2b-9dfe-4efe-b6f6-562d059d3a7d
+            userCondition: null
+            warning: null
+            width: 100
+        name: Content
+        uid: 73726b5f-e954-4520-b2dc-b2b13aecad2f
+        userCondition: null
+    thumbFieldKey: null
+handle: slider
+hasTitleField: false
+icon: null
+name: Slider
+showSlugField: false
+showStatusField: true
+slugTranslationKeyFormat: null
+slugTranslationMethod: site
+titleFormat: null
+titleTranslationKeyFormat: null
+titleTranslationMethod: site
+uiLabelFormat: '{title}'

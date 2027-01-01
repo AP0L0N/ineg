@@ -1,7 +1,16 @@
 defaultPlacement: end
 enableVersioning: true
+entryTypes:
+  -
+    uid: 76e26ee1-050c-4b55-9e43-83da6e15386a # Naši projekti
 handle: nasiProjekti
+maxAuthors: 1
+minAuthors: 1
 name: 'Naši projekti'
+previewTargets:
+  -
+    label: 'Primary entry page'
+    urlFormat: '{url}'
 propagationMethod: all
 siteSettings:
   3c3b2d8d-2be7-4175-aa7f-56aa8a6b8ac6: # INeG

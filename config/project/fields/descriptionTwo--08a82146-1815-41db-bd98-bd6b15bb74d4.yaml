@@ -1,0 +1,26 @@
+columnSuffix: vuaaqmut
+handle: descriptionTwo
+instructions: null
+name: 'Building blocks - Why us banner - Description two'
+searchable: false
+settings:
+  availableTransforms: ''
+  availableVolumes: ''
+  configSelectionMode: choose
+  defaultTransform: ''
+  manualConfig: ''
+  purifierConfig: null
+  purifyHtml: true
+  redactorConfig: Simple.json
+  removeEmptyTags: true
+  removeInlineStyles: true
+  removeNbsp: true
+  showHtmlButtonForNonAdmins: false
+  showUnpermittedFiles: false
+  showUnpermittedVolumes: false
+  uiMode: enlarged
+tip: null
+translationKeyFormat: null
+translationMethod: none
+type: craft\redactor\Field
+warning: null

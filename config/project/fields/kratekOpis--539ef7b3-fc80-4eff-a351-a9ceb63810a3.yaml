@@ -1,0 +1,18 @@
+columnSuffix: vinmayak
+handle: kratekOpis
+instructions: null
+name: 'Storitve in opisi - Kratek opis'
+searchable: false
+settings:
+  byteLimit: null
+  charLimit: null
+  code: false
+  initialRows: 4
+  multiline: true
+  placeholder: null
+  uiMode: normal
+tip: null
+translationKeyFormat: null
+translationMethod: none
+type: craft\fields\PlainText
+warning: null

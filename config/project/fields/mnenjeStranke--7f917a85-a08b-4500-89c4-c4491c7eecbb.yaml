@@ -1,6 +1,5 @@
 columnSuffix: null
 contentColumnType: string
-fieldGroup: e8bcd847-b23d-480f-b790-274c3b6afe91 # Global
 handle: mnenjeStranke
 instructions: null
 name: 'Mnenje stranke'
@@ -11,27 +10,31 @@ settings:
   columns:
     __assoc__:
       -
-        - 0804ed7d-d3bc-4bca-bb30-c5bcb5be6a51 # Mnenje
+        - 0804ed7d-d3bc-4bca-bb30-c5bcb5be6a51
         -
           __assoc__:
             -
               - width
               - ''
       -
-        - a558760a-0e15-4746-a1d3-d76126d46fd2 # Avtor
+        - a558760a-0e15-4746-a1d3-d76126d46fd2
         -
           __assoc__:
             -
               - width
               - ''
-  contentTable: '{{%stc_mnenjestranke}}'
+  entryTypes:
+    - 14eccf27-6d7b-46e3-90fe-1c8b7d3247a6 # Mnenje stranke Block
   fieldLayout: matrix
+  maxEntries: null
   maxRows: null
+  minEntries: null
   minRows: null
   propagationKeyFormat: null
   propagationMethod: all
   selectionLabel: null
   staticField: null
+  viewMode: blocks
 translationKeyFormat: null
 translationMethod: site
 type: verbb\supertable\fields\SuperTableField

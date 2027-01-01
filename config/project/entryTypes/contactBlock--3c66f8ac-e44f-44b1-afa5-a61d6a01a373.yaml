@@ -1,0 +1,145 @@
+allowLineBreaksInTitles: false
+color: null
+description: null
+fieldLayouts:
+  2d5bf6dc-2441-48de-8c70-5c8d7e659db9:
+    cardThumbAlignment: end
+    tabs:
+      -
+        elementCondition: null
+        elements:
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 541d6f1f-6c1d-4318-b2bf-6e0a1d021227
+            handle: null
+            instructions: null
+            label: 'Slika ozadja'
+            oldFieldUid: null
+            required: true
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 4dfee365-54db-40c3-941c-1bfb099f159a
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 749496c6-f872-4765-a6d0-f05ed420e88b
+            handle: heading
+            instructions: null
+            label: Naslov
+            oldFieldUid: null
+            required: true
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 95612040-82a4-48ce-966c-7dd4ae7272b2
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 24dc210e-38c4-4001-95be-c55411153807
+            handle: null
+            instructions: null
+            label: Podnaslov
+            oldFieldUid: null
+            required: true
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: a7e344cd-358a-41f8-b2ef-5ae036d20d7c
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 7e7d9b29-8e4f-46a9-9ab0-3dd77631f809
+            handle: image
+            instructions: null
+            label: 'Slika mape'
+            oldFieldUid: null
+            required: true
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 55bfb4eb-e2b0-4a25-b970-0e1a926cc122
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: c97c3d2e-90f0-4818-8eaa-97454e26d192
+            handle: description
+            instructions: null
+            label: Opis
+            oldFieldUid: null
+            required: true
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 6f0ffb76-046f-499d-a64b-2d2db68f8618
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: c5672212-4033-4f25-8062-4e9d57f6ef79
+            handle: buttonUrl
+            instructions: null
+            label: Povezava
+            oldFieldUid: null
+            required: true
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: a9217602-01f7-435c-a796-b1eddc3e3358
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: f08fdb5b-8fe2-47af-883b-5ee2950d182d
+            handle: buttonTitle
+            instructions: null
+            label: 'Naziv povezave'
+            oldFieldUid: null
+            required: true
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 6a2fa68f-668b-4077-bd30-5fb0a8c43ebc
+            userCondition: null
+            warning: null
+            width: 100
+        name: Content
+        uid: 32dba2c9-ed7f-4bb7-a35f-70099e302938
+        userCondition: null
+    thumbFieldKey: null
+handle: contactBlock
+hasTitleField: false
+icon: null
+name: 'Building blocks - Kontakt - Kontakt Block'
+showSlugField: true
+showStatusField: true
+slugTranslationKeyFormat: null
+slugTranslationMethod: site
+titleFormat: null
+titleTranslationKeyFormat: null
+titleTranslationMethod: site
+uiLabelFormat: '{title}'

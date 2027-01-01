@@ -49,7 +49,6 @@ fieldLayouts:
 handle: partners
 hasTitleField: false
 name: Partnerji
-section: 675d914f-c974-474e-8684-c5fadb70b6f4 # Partnerji
 showStatusField: true
 slugTranslationKeyFormat: null
 slugTranslationMethod: site

@@ -1,0 +1,134 @@
+allowLineBreaksInTitles: false
+color: null
+description: null
+fieldLayouts:
+  a58daaa4-bea4-4c3d-bae8-fc746d8a33d4:
+    cardThumbAlignment: end
+    cardView:
+      - 'layoutElement:af7f4a9a-93bb-4aaa-bde5-ec469aec9f91'
+      - 'layoutElement:ed041db5-efcb-41e2-90d1-d245f21b0c7e'
+      - 'layoutElement:9ba3b50c-4213-4094-8585-3bb2bd278fae'
+      - 'layoutElement:44218240-faa8-4352-8abd-278dbba1a8dc'
+      - 'layoutElement:5742e990-5c0e-4cc2-861e-d28eaff952cb'
+    tabs:
+      -
+        elementCondition: null
+        elements:
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: b3c33b01-8cd7-4fff-8583-32ee7e9436c1
+            handle: naslov
+            instructions: null
+            label: Naslov
+            oldFieldUid: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: af7f4a9a-93bb-4aaa-bde5-ec469aec9f91
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 6386dd2f-49d8-42fa-bb81-dd6ad4cbc835
+            handle: opis
+            instructions: null
+            label: Opis
+            oldFieldUid: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: ed041db5-efcb-41e2-90d1-d245f21b0c7e
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: c6e134c7-4278-4590-81cd-166c5607dca8
+            handle: null
+            instructions: null
+            label: 'Povezana blog vsebina'
+            oldFieldUid: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 77f3dfd3-bf01-4272-a952-2835d09bee25
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: fe9b55bc-9c99-4fba-b3a0-80d19bcc3e93
+            handle: null
+            instructions: null
+            label: Blogs
+            oldFieldUid: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 9ba3b50c-4213-4094-8585-3bb2bd278fae
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 93ee654e-3424-451f-b110-c11a9345fc46
+            handle: null
+            instructions: null
+            label: 'Število blogov v vrstici'
+            oldFieldUid: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 44218240-faa8-4352-8abd-278dbba1a8dc
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 22d9b45f-1e57-4600-a448-f04cdcdcd6cc
+            handle: customCssClasses
+            instructions: null
+            label: 'Custom CSS Classes'
+            oldFieldUid: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 5742e990-5c0e-4cc2-861e-d28eaff952cb
+            userCondition: null
+            warning: null
+            width: 100
+        name: Content
+        uid: 71c2b99a-70ff-417c-be02-1ee591d553bf
+        userCondition: null
+    thumbFieldKey: 'layoutElement:77f3dfd3-bf01-4272-a952-2835d09bee25'
+handle: seznamBlogov
+hasTitleField: false
+icon: null
+name: 'Seznam blogov'
+showSlugField: false
+showStatusField: true
+slugTranslationKeyFormat: null
+slugTranslationMethod: site
+titleFormat: null
+titleTranslationKeyFormat: null
+titleTranslationMethod: site
+uiLabelFormat: '{title}'

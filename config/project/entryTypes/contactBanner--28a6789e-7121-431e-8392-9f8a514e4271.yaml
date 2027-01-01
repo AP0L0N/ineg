@@ -1,0 +1,81 @@
+allowLineBreaksInTitles: false
+color: null
+description: null
+fieldLayouts:
+  15a97278-9e14-4b57-9a98-03a0aed886b7:
+    cardThumbAlignment: end
+    cardView:
+      - 'layoutElement:052886ea-f629-404e-ad23-104ae109d8eb'
+      - 'layoutElement:f5ef6320-9f4d-45e8-bd72-9cacfb86b1ca'
+      - 'layoutElement:56728313-6e97-4296-aae0-3638e3e78848'
+    tabs:
+      -
+        elementCondition: null
+        elements:
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 77e25f76-224a-4544-a2af-42c02cfc3889
+            handle: null
+            instructions: null
+            label: Poziv
+            oldFieldUid: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 052886ea-f629-404e-ad23-104ae109d8eb
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 2e7571c8-1a40-49f8-b8a4-1006a88dbaf9
+            handle: null
+            instructions: null
+            label: 'Dodaten opis'
+            oldFieldUid: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: f5ef6320-9f4d-45e8-bd72-9cacfb86b1ca
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: e58eeb3e-2801-4cf6-b7b6-0a20b9350d82
+            handle: customCssClasses
+            instructions: null
+            label: 'Custom CSS Classes'
+            oldFieldUid: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 56728313-6e97-4296-aae0-3638e3e78848
+            userCondition: null
+            warning: null
+            width: 100
+        name: Content
+        uid: f9547f77-c72d-4eaa-a3b5-ec85350f32ba
+        userCondition: null
+    thumbFieldKey: null
+handle: contactBanner
+hasTitleField: false
+icon: null
+name: 'Poziv k kontaktu'
+showSlugField: false
+showStatusField: true
+slugTranslationKeyFormat: null
+slugTranslationMethod: site
+titleFormat: null
+titleTranslationKeyFormat: null
+titleTranslationMethod: site
+uiLabelFormat: '{title}'

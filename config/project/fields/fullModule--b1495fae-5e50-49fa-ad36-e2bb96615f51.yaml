@@ -1,0 +1,24 @@
+columnSuffix: null
+handle: fullModule
+instructions: null
+name: 'Building blocks - Slika čez ozadje - Slika čez ozadje'
+searchable: false
+settings:
+  createButtonLabel: null
+  defaultIndexViewMode: cards
+  enableVersioning: false
+  entryTypes:
+    - d7fefea9-0ab3-4226-8476-82c368c84536 # Building blocks - Slika čez ozadje - Slika čez ozadje Block
+  includeTableView: false
+  maxEntries: null
+  minEntries: null
+  pageSize: null
+  propagationKeyFormat: null
+  propagationMethod: all
+  showCardsInGrid: false
+  viewMode: blocks
+tip: null
+translationKeyFormat: null
+translationMethod: site
+type: verbb\supertable\fields\SuperTableField
+warning: null

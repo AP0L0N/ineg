@@ -1,0 +1,43 @@
+allowLineBreaksInTitles: false
+color: null
+description: null
+fieldLayouts:
+  12e42127-af75-487a-992e-f7da167cd52c:
+    cardThumbAlignment: end
+    tabs:
+      -
+        elementCondition: null
+        elements:
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 323b5c8a-4880-4d8b-a460-eec55ff15f37 # Building blocks - Subvencija - Subvencija
+            handle: null
+            instructions: null
+            label: Subvencija
+            oldFieldUid: null
+            required: true
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: cfdc6e4b-09e0-42bc-b4c8-ac39572b6cf3
+            userCondition: null
+            warning: null
+            width: 100
+        name: Content
+        uid: 81d435e6-4f0a-4e48-8909-6b19ba7fca6f
+        userCondition: null
+    thumbFieldKey: null
+handle: subvention
+hasTitleField: false
+icon: null
+name: Subvencija
+showSlugField: false
+showStatusField: true
+slugTranslationKeyFormat: null
+slugTranslationMethod: site
+titleFormat: null
+titleTranslationKeyFormat: null
+titleTranslationMethod: site
+uiLabelFormat: '{title}'

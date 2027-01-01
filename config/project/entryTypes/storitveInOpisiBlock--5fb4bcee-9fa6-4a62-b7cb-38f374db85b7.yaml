@@ -1,0 +1,94 @@
+allowLineBreaksInTitles: false
+color: null
+description: null
+fieldLayouts:
+  e0017326-a774-4447-aa32-5b8e22153a93:
+    cardThumbAlignment: end
+    tabs:
+      -
+        elementCondition: null
+        elements:
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 2a871ad8-2165-4bc3-9cfc-f288b4691187
+            handle: null
+            instructions: null
+            label: Active
+            oldFieldUid: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 7b6ecc0f-c6d5-42b1-8099-d10f75ecc48d
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 3a2a2156-215a-446e-9924-647776d9a890
+            handle: povezanaStoritev
+            instructions: null
+            label: 'Povezana storitev'
+            oldFieldUid: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 5f46b645-a2a2-408b-b92f-50903b82d606
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: ea35875e-adac-45da-8bdd-c68f5099e6af
+            handle: null
+            instructions: null
+            label: 'Prikazne slike'
+            oldFieldUid: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 6b881e4f-bc9b-4e04-822e-831668ccca49
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 539ef7b3-fc80-4eff-a351-a9ceb63810a3
+            handle: null
+            instructions: null
+            label: 'Kratek opis'
+            oldFieldUid: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 27bd8893-3c1e-434f-a738-ab45358345ea
+            userCondition: null
+            warning: null
+            width: 100
+        name: Content
+        uid: 8095fe69-9eb7-4054-94e3-20006922c067
+        userCondition: null
+    thumbFieldKey: null
+handle: storitveInOpisiBlock
+hasTitleField: false
+icon: null
+name: 'Storitve in opisi Block'
+showSlugField: true
+showStatusField: true
+slugTranslationKeyFormat: null
+slugTranslationMethod: site
+titleFormat: null
+titleTranslationKeyFormat: null
+titleTranslationMethod: site
+uiLabelFormat: '{title}'

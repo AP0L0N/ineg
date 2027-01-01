@@ -67,7 +67,6 @@ fieldLayouts:
 handle: leseneTerase
 hasTitleField: false
 name: 'Lesene terase'
-section: 211f3b39-876c-4719-9a7c-9e234ed24e52 # Lesene terase
 showStatusField: true
 slugTranslationKeyFormat: null
 slugTranslationMethod: site

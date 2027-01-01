@@ -1,0 +1,16 @@
+columnSuffix: null
+handle: buttonUrl3
+instructions: null
+name: 'Building blocks - Subvencija - Subvencija - Povezava'
+searchable: true
+settings:
+  fullGraphqlData: false
+  maxLength: 255
+  showLabelField: false
+  types:
+    - url
+tip: null
+translationKeyFormat: null
+translationMethod: none
+type: craft\fields\Link
+warning: null

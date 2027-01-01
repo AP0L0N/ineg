@@ -1,7 +1,16 @@
 defaultPlacement: end
 enableVersioning: true
+entryTypes:
+  -
+    uid: c24b4a49-822d-4e32-a9a5-7f4ceb5cb227 # Leseni ležalnik
 handle: leseniLezalnik
+maxAuthors: 1
+minAuthors: 1
 name: 'Leseni ležalnik'
+previewTargets:
+  -
+    label: 'Primary entry page'
+    urlFormat: '{url}'
 propagationMethod: all
 siteSettings:
   3c3b2d8d-2be7-4175-aa7f-56aa8a6b8ac6: # INeG

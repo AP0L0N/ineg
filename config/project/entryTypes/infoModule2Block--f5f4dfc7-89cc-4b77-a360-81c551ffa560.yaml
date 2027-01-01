@@ -1,0 +1,94 @@
+allowLineBreaksInTitles: false
+color: null
+description: null
+fieldLayouts:
+  c50d4383-9644-4fb0-a670-7d356a352ea8:
+    cardThumbAlignment: end
+    tabs:
+      -
+        elementCondition: null
+        elements:
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 53113089-a4fa-475b-a2df-016042205506
+            handle: images
+            instructions: null
+            label: Slike
+            oldFieldUid: null
+            required: true
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 30752fdb-3371-4504-976f-01a493f862f6
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 7c545f62-8086-40e6-9d40-3793e2321fb8
+            handle: heading
+            instructions: null
+            label: Naziv
+            oldFieldUid: null
+            required: true
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: dae770d9-8018-47e6-a2d6-94c28117c084
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 64455a9a-3fda-4905-b723-71b66c6edd72
+            handle: description
+            instructions: null
+            label: Opis
+            oldFieldUid: null
+            required: true
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: d77a2add-4cbe-4bb8-8a2c-7afb0ce14abf
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: be10256f-b53d-4c67-9494-aca3685f6967
+            handle: blogs
+            instructions: null
+            label: Objave
+            oldFieldUid: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: e2a6b064-15e3-4f77-83f3-690e4c09621a
+            userCondition: null
+            warning: null
+            width: 100
+        name: Content
+        uid: cb9c567f-469d-46e9-ad22-7d259f77bad2
+        userCondition: null
+    thumbFieldKey: null
+handle: infoModule2Block
+hasTitleField: false
+icon: null
+name: 'Building blocks - Info modul (objave) - Info modul (objave) Block'
+showSlugField: true
+showStatusField: true
+slugTranslationKeyFormat: null
+slugTranslationMethod: site
+titleFormat: null
+titleTranslationKeyFormat: null
+titleTranslationMethod: site
+uiLabelFormat: '{title}'

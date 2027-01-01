@@ -1,0 +1,162 @@
+allowLineBreaksInTitles: false
+color: null
+description: null
+fieldLayouts:
+  124f3b09-cd21-4b34-8864-518f6b77da87:
+    cardThumbAlignment: end
+    tabs:
+      -
+        elementCondition: null
+        elements:
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 1cc578ce-1bdc-4a2f-bedc-bddf160f0f71
+            handle: null
+            instructions: null
+            label: 'Naziv projekta'
+            oldFieldUid: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 1ffe8690-11c6-48b1-8324-fc61b457e1e5
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: fae29ee3-847e-45f1-8210-7fc11d40ed31
+            handle: kratekOpis
+            instructions: null
+            label: Opis
+            oldFieldUid: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 50f861d6-f980-405d-8382-bf8b4b552920
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 141b5a28-695a-47e8-9cee-2b03ee4cda42
+            handle: naslov
+            instructions: null
+            label: 'Naslov (lokacija)'
+            oldFieldUid: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 67041e69-6604-4b2b-8d15-5d486b08446c
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 03275503-e4f2-4ecf-8213-a4c7721768ad
+            handle: null
+            instructions: null
+            label: 'Meta podatki'
+            oldFieldUid: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 284b7363-52c4-4dce-9565-e55d4fff2417
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 22bdda27-7218-4b53-8731-2baa65201af4
+            handle: null
+            instructions: null
+            label: 'Cena projekta'
+            oldFieldUid: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 7f695afd-bfb6-4cfe-ab36-16a3f5a25c50
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: c45a6bf5-2ad8-462a-b1cb-b95293cafb33
+            handle: null
+            instructions: null
+            label: 'Cena na m2'
+            oldFieldUid: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: e83c1826-3ac9-4bc8-ba6a-05c58568754d
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 06d51d8a-2795-492c-8e5a-e905f8b52c78
+            handle: null
+            instructions: null
+            label: 'Galerija slik'
+            oldFieldUid: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: ccee8d26-ee8f-41b0-90c4-1326e2bab9c7
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: f0999844-d54a-4204-91b3-a5a266377210
+            handle: besedilo
+            instructions: null
+            label: Besedilo
+            oldFieldUid: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 86a6b301-fe29-4ccd-b486-9cdebe41b32b
+            userCondition: null
+            warning: null
+            width: 100
+        name: Content
+        uid: 0893a573-01ad-4c91-8be0-9449979cfc9b
+        userCondition: null
+    thumbFieldKey: null
+handle: projectInfoBlock
+hasTitleField: false
+icon: null
+name: 'Project info Block'
+showSlugField: true
+showStatusField: true
+slugTranslationKeyFormat: null
+slugTranslationMethod: site
+titleFormat: null
+titleTranslationKeyFormat: null
+titleTranslationMethod: site
+uiLabelFormat: '{title}'

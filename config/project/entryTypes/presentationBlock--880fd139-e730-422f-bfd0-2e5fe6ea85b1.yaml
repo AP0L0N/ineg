@@ -1,0 +1,162 @@
+allowLineBreaksInTitles: false
+color: null
+description: null
+fieldLayouts:
+  fb1c5a5c-ebdb-4bf9-a971-b6a302043cda:
+    cardThumbAlignment: end
+    tabs:
+      -
+        elementCondition: null
+        elements:
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: bdace254-16d2-4a28-b2fe-a0811b72a7f5
+            handle: darkBackground
+            instructions: null
+            label: 'Temno ozadje?'
+            oldFieldUid: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 21a7dd41-1ec7-477c-a071-856e08d326a0
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 000d4cfc-840a-42d5-a582-21aa5856edf3
+            handle: null
+            instructions: null
+            label: 'Video (embed)'
+            oldFieldUid: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 3fd6c15f-eb9f-475d-98be-c43eddb27460
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 465c1061-1709-422e-ba6d-fc802e232c25
+            handle: images
+            instructions: null
+            label: Slike
+            oldFieldUid: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 0508f72d-c40b-4b1b-90a9-4ae1e6447239
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 1f842282-ef8e-450a-8e38-0e3399240696
+            handle: heading
+            instructions: null
+            label: Naslov
+            oldFieldUid: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 04a0992f-fe1f-4365-bb04-cb32d4245d3e
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 96ffb975-c4c8-4643-9927-46057d40657f
+            handle: description
+            instructions: null
+            label: Opis
+            oldFieldUid: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 150dc4a9-ccd6-491a-8ca8-03163023a1a4
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 552b703a-6e79-4b6a-8073-ecae909f42fa
+            handle: buttonUrl
+            instructions: null
+            label: Povezava
+            oldFieldUid: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 1ddac7ff-129c-4237-a532-6b830081a361
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: e1aa3d56-dc11-4290-b477-ac1e75bd5478
+            handle: buttonTitle
+            instructions: null
+            label: 'Naziv povezave'
+            oldFieldUid: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 5bcbc22e-3b33-4c94-a853-688ffdfb8804
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 1fbf991f-8e14-4fc5-bb78-a291ec44585a
+            handle: null
+            instructions: null
+            label: 'Odpri povezavo v novem oknu'
+            oldFieldUid: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 3cfd946a-45ef-46fc-b814-1c6d7a84dfd7
+            userCondition: null
+            warning: null
+            width: 100
+        name: Content
+        uid: 1baa6fdc-6538-4b51-bf37-c38f657176d9
+        userCondition: null
+    thumbFieldKey: null
+handle: presentationBlock
+hasTitleField: false
+icon: null
+name: 'Building blocks - Predstavitveni modul (slike) - Predstavitev Block'
+showSlugField: true
+showStatusField: true
+slugTranslationKeyFormat: null
+slugTranslationMethod: site
+titleFormat: null
+titleTranslationKeyFormat: null
+titleTranslationMethod: site
+uiLabelFormat: '{title}'

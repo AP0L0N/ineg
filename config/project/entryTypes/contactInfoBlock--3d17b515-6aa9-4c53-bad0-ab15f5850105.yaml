@@ -1,0 +1,179 @@
+allowLineBreaksInTitles: false
+color: null
+description: null
+fieldLayouts:
+  642f5883-f49e-44a9-8969-2255e1f84442:
+    cardThumbAlignment: end
+    tabs:
+      -
+        elementCondition: null
+        elements:
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 1c013cc4-0e3c-4a43-88aa-fb6507712c34
+            handle: null
+            instructions: null
+            label: 'Naziv podjetja'
+            oldFieldUid: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: c47c0a1d-4560-4f5a-8b58-d92bf4b77adf
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 159c2118-fa5b-41ef-b094-27732b878561
+            handle: null
+            instructions: null
+            label: 'Misija podjetja'
+            oldFieldUid: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: f8239be8-030c-4c21-b725-93db74527b4f
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 8ebb77e6-b002-4074-b817-3eece1ff41bf
+            handle: naslov
+            instructions: null
+            label: Naslov
+            oldFieldUid: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 430fe52d-0ed5-463b-8fb1-f545aa770217
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 4b500858-3db6-4028-9023-be7119e57033
+            handle: null
+            instructions: null
+            label: 'Info e-naslov'
+            oldFieldUid: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: ef4686b4-bb00-4822-aded-ada08e6f007b
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 4c87ea2b-aecf-40f0-95fa-aa0d33940725
+            handle: null
+            instructions: null
+            label: 'Telefon - ime'
+            oldFieldUid: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: f31a83c4-3048-438f-b684-b62985be20b2
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: a676fb77-bdcb-4ab3-8567-f9ed7568b022
+            handle: null
+            instructions: null
+            label: Telefon
+            oldFieldUid: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 692fa21a-afd4-408e-8e0f-73e01d369c91
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: fcfe3f7b-e193-47af-8c7a-e756a761ce79
+            handle: null
+            instructions: null
+            label: 'Telefon 2 - ime'
+            oldFieldUid: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: d581a9af-0595-484a-95eb-b9cd89481412
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: aa82d1df-3963-400c-bc11-0ab676172a33
+            handle: null
+            instructions: null
+            label: 'Telefon 2'
+            oldFieldUid: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: c61df69c-1351-478a-bea1-4ae36c5f5c63
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 5799a8a8-628b-41ff-9557-905ab578685c
+            handle: null
+            instructions: null
+            label: 'Google maps embed'
+            oldFieldUid: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 2cea3956-eddf-44d2-be5d-05bc54219352
+            userCondition: null
+            warning: null
+            width: 100
+        name: Content
+        uid: ba2c8f47-1770-4016-91ee-2e05e4168655
+        userCondition: null
+    thumbFieldKey: null
+handle: contactInfoBlock
+hasTitleField: false
+icon: null
+name: 'Kontaktni podatki Block'
+showSlugField: true
+showStatusField: true
+slugTranslationKeyFormat: null
+slugTranslationMethod: site
+titleFormat: null
+titleTranslationKeyFormat: null
+titleTranslationMethod: site
+uiLabelFormat: '{title}'

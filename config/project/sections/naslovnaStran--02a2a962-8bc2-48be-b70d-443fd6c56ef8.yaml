@@ -1,7 +1,16 @@
 defaultPlacement: end
 enableVersioning: true
+entryTypes:
+  -
+    uid: 6b47bc30-d3b8-47ef-98ba-c7a0aa1db7ba # Naslovna stran
 handle: naslovnaStran
+maxAuthors: 1
+minAuthors: 1
 name: 'Naslovna stran'
+previewTargets:
+  -
+    label: 'Primary entry page'
+    urlFormat: '{url}'
 propagationMethod: all
 siteSettings:
   3c3b2d8d-2be7-4175-aa7f-56aa8a6b8ac6: # INeG

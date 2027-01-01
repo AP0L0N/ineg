@@ -1,0 +1,18 @@
+columnSuffix: null
+handle: heading19
+instructions: null
+name: 'Building blocks - Zupanja vredni - Zaupanja vredni - Naslov'
+searchable: true
+settings:
+  byteLimit: null
+  charLimit: null
+  code: false
+  initialRows: 2
+  multiline: true
+  placeholder: null
+  uiMode: normal
+tip: null
+translationKeyFormat: null
+translationMethod: none
+type: craft\fields\PlainText
+warning: null

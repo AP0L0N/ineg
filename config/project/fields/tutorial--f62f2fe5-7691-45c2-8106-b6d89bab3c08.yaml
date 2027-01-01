@@ -1,0 +1,24 @@
+columnSuffix: null
+handle: tutorial
+instructions: null
+name: 'Building blocks - Postopek izdelave - Postopek'
+searchable: false
+settings:
+  createButtonLabel: null
+  defaultIndexViewMode: cards
+  enableVersioning: false
+  entryTypes:
+    - 0864230d-4864-4152-8f0a-25a92402ac47 # Building blocks - Postopek izdelave - Postopek Block
+  includeTableView: false
+  maxEntries: null
+  minEntries: null
+  pageSize: null
+  propagationKeyFormat: null
+  propagationMethod: all
+  showCardsInGrid: false
+  viewMode: blocks
+tip: null
+translationKeyFormat: null
+translationMethod: site
+type: verbb\supertable\fields\SuperTableField
+warning: null

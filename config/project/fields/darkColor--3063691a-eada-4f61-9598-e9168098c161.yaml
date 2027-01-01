@@ -1,0 +1,15 @@
+columnSuffix: null
+handle: darkColor
+instructions: null
+name: 'Building blocks - Slika + besedilo - Module 1 - Temna barva ozadja?'
+searchable: true
+settings:
+  default: false
+  offLabel: null
+  onLabel: null
+  showLabelsInCards: false
+tip: null
+translationKeyFormat: null
+translationMethod: none
+type: craft\fields\Lightswitch
+warning: null

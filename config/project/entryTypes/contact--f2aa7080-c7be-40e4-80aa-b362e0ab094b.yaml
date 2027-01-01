@@ -1,0 +1,43 @@
+allowLineBreaksInTitles: false
+color: null
+description: null
+fieldLayouts:
+  a27f8d61-7438-4d8d-a152-a4abb91551af:
+    cardThumbAlignment: end
+    tabs:
+      -
+        elementCondition: null
+        elements:
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: d7e96fa9-afd3-4a3f-acca-354f9b154d51 # Building blocks - Kontakt - Kontakt
+            handle: null
+            instructions: null
+            label: Kontakt
+            oldFieldUid: null
+            required: true
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: e7501e09-86b3-49e3-9ddc-24a82d1ef6d1
+            userCondition: null
+            warning: null
+            width: 100
+        name: Content
+        uid: 2eb1d44f-1554-4aa2-8efc-68acc3e6a835
+        userCondition: null
+    thumbFieldKey: null
+handle: contact
+hasTitleField: false
+icon: null
+name: Kontakt
+showSlugField: false
+showStatusField: true
+slugTranslationKeyFormat: null
+slugTranslationMethod: site
+titleFormat: null
+titleTranslationKeyFormat: null
+titleTranslationMethod: site
+uiLabelFormat: '{title}'

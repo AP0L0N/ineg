@@ -1,0 +1,81 @@
+allowLineBreaksInTitles: false
+color: null
+description: null
+fieldLayouts:
+  c444da6d-7621-4c33-baf9-92195d9c990b:
+    cardThumbAlignment: end
+    cardView:
+      - 'layoutElement:7d5e856d-2d96-4063-b0e9-9f80c3c35a3c'
+      - 'layoutElement:05a7fa1b-34c3-4c79-9016-5ff85fe1c39e'
+      - 'layoutElement:10b2d832-dabc-4c01-aedb-b0ec7f19fd6a'
+    tabs:
+      -
+        elementCondition: null
+        elements:
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 44789f95-effc-4aa8-b73b-c4aad967401c
+            handle: null
+            instructions: null
+            label: 'Main title'
+            oldFieldUid: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 7d5e856d-2d96-4063-b0e9-9f80c3c35a3c
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 4e197ef4-5bbd-44fd-8f02-e4990e995776
+            handle: null
+            instructions: null
+            label: 'List all'
+            oldFieldUid: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 05a7fa1b-34c3-4c79-9016-5ff85fe1c39e
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 5d3e2aef-faae-4ea8-bc75-e0a04924d779
+            handle: customCssClasses
+            instructions: null
+            label: 'Custom CSS Classes'
+            oldFieldUid: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 10b2d832-dabc-4c01-aedb-b0ec7f19fd6a
+            userCondition: null
+            warning: null
+            width: 100
+        name: Content
+        uid: c9e5e488-4535-426f-b924-20cbea11d137
+        userCondition: null
+    thumbFieldKey: null
+handle: latestBlog
+hasTitleField: false
+icon: null
+name: 'Zadnje novice'
+showSlugField: false
+showStatusField: true
+slugTranslationKeyFormat: null
+slugTranslationMethod: site
+titleFormat: null
+titleTranslationKeyFormat: null
+titleTranslationMethod: site
+uiLabelFormat: '{title}'

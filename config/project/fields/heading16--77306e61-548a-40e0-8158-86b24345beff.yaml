@@ -1,0 +1,18 @@
+columnSuffix: null
+handle: heading16
+instructions: null
+name: 'Building blocks - Slika + besedilo - Module 1 - Naslov'
+searchable: true
+settings:
+  byteLimit: null
+  charLimit: null
+  code: false
+  initialRows: 2
+  multiline: true
+  placeholder: null
+  uiMode: normal
+tip: null
+translationKeyFormat: null
+translationMethod: none
+type: craft\fields\PlainText
+warning: null

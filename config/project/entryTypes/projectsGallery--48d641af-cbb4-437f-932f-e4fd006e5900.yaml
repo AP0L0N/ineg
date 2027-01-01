@@ -1,0 +1,116 @@
+allowLineBreaksInTitles: false
+color: null
+description: null
+fieldLayouts:
+  d69040e3-8385-4db6-869c-2e99ec9b3938:
+    cardThumbAlignment: end
+    cardView:
+      - 'layoutElement:e6ecbaec-121a-4430-a788-2f7b52e54cc2'
+      - 'layoutElement:7815da56-e2bf-43ca-bd0f-9217bbf23b0a'
+      - 'layoutElement:62ea9600-6671-467d-ba22-aaf1a5defdf4'
+      - 'layoutElement:c0535a15-8bfe-4b8a-9c42-86742d8a923f'
+    tabs:
+      -
+        elementCondition: null
+        elements:
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 23578718-882b-473f-90d6-b0193fb77aac
+            handle: eyebrow
+            instructions: null
+            label: Eyebrow
+            oldFieldUid: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: e6ecbaec-121a-4430-a788-2f7b52e54cc2
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: d30f3f72-5b78-4d54-8cee-4e28aeb002bd
+            handle: heading
+            instructions: null
+            label: Heading
+            oldFieldUid: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 7815da56-e2bf-43ca-bd0f-9217bbf23b0a
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: f0bcf355-d301-485e-9b2c-bdc29247b5e5
+            handle: headingHighlight
+            instructions: null
+            label: 'Heading highlight'
+            oldFieldUid: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 62ea9600-6671-467d-ba22-aaf1a5defdf4
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: c08fdcfd-81b3-4d87-ab3d-42df4a15bf97
+            handle: description
+            instructions: null
+            label: Description
+            oldFieldUid: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: c0535a15-8bfe-4b8a-9c42-86742d8a923f
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 1037da67-15bd-4793-ac1a-6e54029e5f59
+            handle: null
+            instructions: null
+            label: Projects
+            oldFieldUid: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 15c7c6d2-f922-4a09-b29c-ec676451bf49
+            userCondition: null
+            warning: null
+            width: 100
+        name: Content
+        uid: 5313f445-8290-4e4c-8105-0c63b44cc70f
+        userCondition: null
+    thumbFieldKey: 'layoutElement:15c7c6d2-f922-4a09-b29c-ec676451bf49'
+handle: projectsGallery
+hasTitleField: false
+icon: null
+name: 'Projects gallery'
+showSlugField: false
+showStatusField: true
+slugTranslationKeyFormat: null
+slugTranslationMethod: site
+titleFormat: null
+titleTranslationKeyFormat: null
+titleTranslationMethod: site
+uiLabelFormat: '{title}'

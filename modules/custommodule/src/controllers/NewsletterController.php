@@ -45,7 +45,7 @@ class NewsletterController extends Controller
      *         The actions must be in 'kebab-case'
      * @access protected
      */
-    protected $allowAnonymous = ['subscription'];
+    protected array|bool|int $allowAnonymous = ['subscription'];
 
     public function actionSubscription() {
         $email = Craft::$app->request->getBodyParam('email');

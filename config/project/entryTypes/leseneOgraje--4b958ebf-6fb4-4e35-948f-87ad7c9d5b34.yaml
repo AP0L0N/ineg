@@ -67,7 +67,6 @@ fieldLayouts:
 handle: leseneOgraje
 hasTitleField: false
 name: 'Lesene ograje'
-section: 80e273cc-61c2-41ad-8667-179e39a593b6 # Lesene ograje
 showStatusField: true
 slugTranslationKeyFormat: null
 slugTranslationMethod: site

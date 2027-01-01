@@ -1,0 +1,43 @@
+allowLineBreaksInTitles: false
+color: null
+description: null
+fieldLayouts:
+  1d5e41df-2e4f-4b02-aa03-7fcc15e5889b:
+    cardThumbAlignment: end
+    tabs:
+      -
+        elementCondition: null
+        elements:
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 69f71b79-4a92-4284-8c0d-3322e48f91f8 # Building blocks - Garancije - Garancije
+            handle: null
+            instructions: null
+            label: Garancije
+            oldFieldUid: null
+            required: true
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 5391b415-6129-4633-9715-b1896fe25fda
+            userCondition: null
+            warning: null
+            width: 100
+        name: Content
+        uid: db6c538a-db2c-4185-baa9-c99cb5318478
+        userCondition: null
+    thumbFieldKey: null
+handle: upsell
+hasTitleField: false
+icon: null
+name: Garancije
+showSlugField: false
+showStatusField: true
+slugTranslationKeyFormat: null
+slugTranslationMethod: site
+titleFormat: null
+titleTranslationKeyFormat: null
+titleTranslationMethod: site
+uiLabelFormat: '{title}'

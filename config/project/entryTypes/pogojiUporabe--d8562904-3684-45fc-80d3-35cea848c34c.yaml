@@ -67,7 +67,6 @@ fieldLayouts:
 handle: pogojiUporabe
 hasTitleField: false
 name: 'Pogoji uporabe'
-section: 31d581ae-ec2f-4b92-9600-3ace1580a7b1 # Pogoji uporabe
 showStatusField: true
 slugTranslationKeyFormat: null
 slugTranslationMethod: site

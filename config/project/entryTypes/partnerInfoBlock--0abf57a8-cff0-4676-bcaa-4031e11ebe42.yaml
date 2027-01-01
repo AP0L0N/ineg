@@ -1,0 +1,77 @@
+allowLineBreaksInTitles: false
+color: null
+description: null
+fieldLayouts:
+  f7a17002-760e-4c02-a98b-b65d365c759a:
+    cardThumbAlignment: end
+    tabs:
+      -
+        elementCondition: null
+        elements:
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: fa0e9fa4-35ef-4bb9-8c0e-1bfcaddfee94
+            handle: null
+            instructions: null
+            label: Naziv
+            oldFieldUid: null
+            required: true
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: b2ef1a31-4740-42c0-b635-00214798b741
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: f6e98df4-97a9-4313-a02f-96585e070333
+            handle: null
+            instructions: null
+            label: Logo
+            oldFieldUid: null
+            required: true
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: f1c73d35-53bf-4965-b87d-d96410d6d2ba
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 42da0539-3ed7-4990-9c49-b6d80dc764ea
+            handle: null
+            instructions: null
+            label: Povezava
+            oldFieldUid: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 75878c95-829b-43f9-a799-393b78677cf9
+            userCondition: null
+            warning: null
+            width: 100
+        name: Content
+        uid: edcb7fe6-0464-4322-9e2c-06f767a48384
+        userCondition: null
+    thumbFieldKey: null
+handle: partnerInfoBlock
+hasTitleField: false
+icon: null
+name: 'Partner info Block'
+showSlugField: true
+showStatusField: true
+slugTranslationKeyFormat: null
+slugTranslationMethod: site
+titleFormat: null
+titleTranslationKeyFormat: null
+titleTranslationMethod: site
+uiLabelFormat: '{title}'

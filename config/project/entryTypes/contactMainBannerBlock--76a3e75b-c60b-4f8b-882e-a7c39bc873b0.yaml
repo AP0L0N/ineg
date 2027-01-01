@@ -1,0 +1,94 @@
+allowLineBreaksInTitles: false
+color: null
+description: null
+fieldLayouts:
+  c7df9987-e0e8-4e14-988e-7342486a0aa8:
+    cardThumbAlignment: end
+    tabs:
+      -
+        elementCondition: null
+        elements:
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 57809825-4653-4239-be30-9e821a62f3ed
+            handle: image
+            instructions: null
+            label: 'Slika za ozadje'
+            oldFieldUid: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: caf2c94d-2ef4-48be-80bf-d9ffa5a8f3c5
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: d07c7ef2-1c05-4b11-b553-c4302cd94800
+            handle: naslov
+            instructions: null
+            label: Naslov
+            oldFieldUid: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 3966a645-497f-4f09-a70b-690d948b3fc6
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 76dbf61c-a5fb-480a-bc7b-73bca243d861
+            handle: podnaslov
+            instructions: null
+            label: Podnaslov
+            oldFieldUid: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: ec9a439f-18b3-422b-ba8a-4cddd2d903c0
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: e9bb8899-c790-46c7-86dd-4d6723433214
+            handle: opis
+            instructions: null
+            label: Opis
+            oldFieldUid: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: e3416449-951f-4b42-b7ca-377b6aec55dd
+            userCondition: null
+            warning: null
+            width: 100
+        name: Content
+        uid: eb526824-6208-40ce-bce0-cfc4d6ffb00c
+        userCondition: null
+    thumbFieldKey: null
+handle: contactMainBannerBlock
+hasTitleField: false
+icon: null
+name: 'Building blocks - Glavni kontaktni modul - Glavni kontaktni modul Block'
+showSlugField: true
+showStatusField: true
+slugTranslationKeyFormat: null
+slugTranslationMethod: site
+titleFormat: null
+titleTranslationKeyFormat: null
+titleTranslationMethod: site
+uiLabelFormat: '{title}'

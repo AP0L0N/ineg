@@ -79,7 +79,6 @@ fieldLayouts:
 handle: projekti
 hasTitleField: false
 name: Projekti
-section: 5772ffb1-79d4-4e6f-ab79-593e6c532409 # Projekti
 showStatusField: true
 slugTranslationKeyFormat: null
 slugTranslationMethod: site

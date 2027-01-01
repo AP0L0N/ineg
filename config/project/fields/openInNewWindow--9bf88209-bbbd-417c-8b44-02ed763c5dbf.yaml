@@ -1,0 +1,15 @@
+columnSuffix: null
+handle: openInNewWindow
+instructions: null
+name: 'Building blocks - Subvencija - Subvencija - Odpri povezavo v novem oknu?'
+searchable: true
+settings:
+  default: true
+  offLabel: null
+  onLabel: null
+  showLabelsInCards: false
+tip: null
+translationKeyFormat: null
+translationMethod: none
+type: craft\fields\Lightswitch
+warning: null

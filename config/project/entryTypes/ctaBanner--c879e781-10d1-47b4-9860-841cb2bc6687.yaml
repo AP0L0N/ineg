@@ -1,0 +1,116 @@
+allowLineBreaksInTitles: false
+color: null
+description: null
+fieldLayouts:
+  6487f2af-23af-485d-b264-970b6466ec96:
+    cardThumbAlignment: end
+    cardView:
+      - 'layoutElement:0fa76dd0-dad2-4218-a528-b13793cae5f7'
+      - 'layoutElement:6fcfbb46-cd73-423b-8290-1e31235f0e27'
+      - 'layoutElement:9392c56e-4bb7-4d4c-b4fa-ef54db2b2a50'
+      - 'layoutElement:6553cc90-0c5c-4150-b453-e476cb88a04d'
+    tabs:
+      -
+        elementCondition: null
+        elements:
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 9a70ef86-584b-4229-a447-6e65f68bd505
+            handle: null
+            instructions: null
+            label: Background
+            oldFieldUid: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: b999673e-2c62-4b71-aba8-17f226f750b6
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 61500791-3979-4002-b4eb-951ee5e4df78
+            handle: eyebrow
+            instructions: null
+            label: Eyebrow
+            oldFieldUid: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 0fa76dd0-dad2-4218-a528-b13793cae5f7
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 3551b665-01b2-4999-a729-d807a26f7797
+            handle: heading
+            instructions: null
+            label: Heading
+            oldFieldUid: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 6fcfbb46-cd73-423b-8290-1e31235f0e27
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 82ff59a1-ecf9-4ad0-8b99-76483cb517ab
+            handle: headingHighlight
+            instructions: null
+            label: 'Heading highlight'
+            oldFieldUid: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 9392c56e-4bb7-4d4c-b4fa-ef54db2b2a50
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 8be45aa4-1a1f-4cee-9ab9-8d361579c3a6
+            handle: description
+            instructions: null
+            label: Description
+            oldFieldUid: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 6553cc90-0c5c-4150-b453-e476cb88a04d
+            userCondition: null
+            warning: null
+            width: 100
+        name: Content
+        uid: 6e9f2a6e-01ae-4990-882a-95071d6c96ef
+        userCondition: null
+    thumbFieldKey: 'layoutElement:b999673e-2c62-4b71-aba8-17f226f750b6'
+handle: ctaBanner
+hasTitleField: false
+icon: null
+name: 'CTA Banner'
+showSlugField: false
+showStatusField: true
+slugTranslationKeyFormat: null
+slugTranslationMethod: site
+titleFormat: null
+titleTranslationKeyFormat: null
+titleTranslationMethod: site
+uiLabelFormat: '{title}'

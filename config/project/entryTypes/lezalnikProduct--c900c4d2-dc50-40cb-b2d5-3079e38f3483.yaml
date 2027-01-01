@@ -1,0 +1,116 @@
+allowLineBreaksInTitles: false
+color: null
+description: null
+fieldLayouts:
+  d48853bb-1766-4acd-a3d8-b0139e4009ad:
+    cardThumbAlignment: end
+    cardView:
+      - 'layoutElement:586c8038-be51-4fd9-aa1b-305e0f14d449'
+      - 'layoutElement:63d61d6f-e4b9-4155-9826-61761dfb4a35'
+      - 'layoutElement:8271f0a5-1f13-4760-99d8-5c408787898a'
+      - 'layoutElement:7b5c0227-9389-44fa-8936-3f0888282fba'
+    tabs:
+      -
+        elementCondition: null
+        elements:
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 16c4d8b9-bac1-4116-bbf1-b4ae6f82374b
+            handle: heading
+            instructions: null
+            label: Naslov
+            oldFieldUid: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 586c8038-be51-4fd9-aa1b-305e0f14d449
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 99ba8f5e-2f43-4a3e-95bd-ac7edd8744b3
+            handle: description
+            instructions: null
+            label: Opis
+            oldFieldUid: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 63d61d6f-e4b9-4155-9826-61761dfb4a35
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 51730284-bffb-4bea-8529-2d72568a3472
+            handle: null
+            instructions: null
+            label: Slike
+            oldFieldUid: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 8dc9221f-966c-4805-a4ad-397f693b1fde
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: b8850d51-2c80-455a-bd80-2552060f6093
+            handle: null
+            instructions: null
+            label: Cena
+            oldFieldUid: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 8271f0a5-1f13-4760-99d8-5c408787898a
+            userCondition: null
+            warning: null
+            width: 50
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: afe7832e-9601-4e50-a34d-049774db5b32
+            handle: null
+            instructions: null
+            label: Specifikacije
+            oldFieldUid: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 7b5c0227-9389-44fa-8936-3f0888282fba
+            userCondition: null
+            warning: null
+            width: 50
+        name: Content
+        uid: 5e6c2cd9-595b-49fd-9a7c-eae3c6148f93
+        userCondition: null
+    thumbFieldKey: 'layoutElement:8dc9221f-966c-4805-a4ad-397f693b1fde'
+handle: lezalnikProduct
+hasTitleField: false
+icon: null
+name: 'Leseni ležalnik — izdelek'
+showSlugField: false
+showStatusField: true
+slugTranslationKeyFormat: null
+slugTranslationMethod: site
+titleFormat: null
+titleTranslationKeyFormat: null
+titleTranslationMethod: site
+uiLabelFormat: '{title}'

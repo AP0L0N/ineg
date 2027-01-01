@@ -1,0 +1,43 @@
+allowLineBreaksInTitles: false
+color: null
+description: null
+fieldLayouts:
+  ffa03b13-53ac-4a10-a65b-8e27d03c05b0:
+    cardThumbAlignment: end
+    tabs:
+      -
+        elementCondition: null
+        elements:
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: b1495fae-5e50-49fa-ad36-e2bb96615f51 # Building blocks - Slika čez ozadje - Slika čez ozadje
+            handle: null
+            instructions: null
+            label: 'Slika čez ozadje'
+            oldFieldUid: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: dd1e7f53-25fc-432f-a3c1-9ec19cc298f0
+            userCondition: null
+            warning: null
+            width: 100
+        name: Content
+        uid: a4b8d005-f6de-4895-b4de-f239abc4fb80
+        userCondition: null
+    thumbFieldKey: null
+handle: fullModule
+hasTitleField: false
+icon: null
+name: 'Slika čez ozadje'
+showSlugField: false
+showStatusField: true
+slugTranslationKeyFormat: null
+slugTranslationMethod: site
+titleFormat: null
+titleTranslationKeyFormat: null
+titleTranslationMethod: site
+uiLabelFormat: '{title}'

@@ -1,0 +1,128 @@
+allowLineBreaksInTitles: false
+color: null
+description: null
+fieldLayouts:
+  7ec5f5f1-7dd2-4169-85de-3ffe14618f34:
+    cardThumbAlignment: end
+    tabs:
+      -
+        elementCondition: null
+        elements:
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 8337375a-daf9-46cb-b511-edc7a3756043
+            handle: heading_1
+            instructions: null
+            label: 'Naslov 1'
+            oldFieldUid: null
+            required: true
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 2cda2c9f-0810-46de-8b97-dbed3b77777a
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: a0590213-7db8-43a6-90e2-9d4a1954062e
+            handle: description_1
+            instructions: null
+            label: 'Opis 1'
+            oldFieldUid: null
+            required: true
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 8bf8e446-4b34-4558-b036-e0c395e156e2
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 276a1f53-7bc3-45ab-a7e8-774baf3f33ff
+            handle: heading_2
+            instructions: null
+            label: 'Naslov 2'
+            oldFieldUid: null
+            required: true
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: a4183e32-3417-4bfe-9db8-2146140b886c
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 97e5b560-e8c3-4c6a-85cb-8c58af3948c3
+            handle: description_2
+            instructions: null
+            label: 'Opis 2'
+            oldFieldUid: null
+            required: true
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: ef37e01c-a524-43c6-ba24-30ec966fbc53
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: d0d8d851-1d62-4c05-8198-6bc16b2f25b7
+            handle: heading_3
+            instructions: null
+            label: 'Naslov 3'
+            oldFieldUid: null
+            required: true
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 24ae6a32-694a-4b23-bac5-250ed26537d3
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 1aa2f4ff-d729-48bb-bc4a-b0e8371cd600
+            handle: description_3
+            instructions: null
+            label: 'Opis 3'
+            oldFieldUid: null
+            required: true
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 64ab7efe-3f7d-40e8-b582-e69657aed721
+            userCondition: null
+            warning: null
+            width: 100
+        name: Content
+        uid: bbb55328-eed3-4795-97b3-6652c23a5c31
+        userCondition: null
+    thumbFieldKey: null
+handle: upsellBlock
+hasTitleField: false
+icon: null
+name: 'Building blocks - Garancije - Garancije Block'
+showSlugField: true
+showStatusField: true
+slugTranslationKeyFormat: null
+slugTranslationMethod: site
+titleFormat: null
+titleTranslationKeyFormat: null
+titleTranslationMethod: site
+uiLabelFormat: '{title}'

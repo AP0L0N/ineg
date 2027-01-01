@@ -67,7 +67,6 @@ fieldLayouts:
 handle: oInstitutu
 hasTitleField: true
 name: 'O inštitutu'
-section: 18dd1580-3306-463c-90d8-15005458d83a # O inštitutu
 showStatusField: true
 slugTranslationKeyFormat: null
 slugTranslationMethod: site

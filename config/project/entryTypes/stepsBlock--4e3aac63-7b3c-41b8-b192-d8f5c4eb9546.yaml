@@ -1,0 +1,60 @@
+allowLineBreaksInTitles: false
+color: null
+description: null
+fieldLayouts:
+  b0514bd7-2635-43cd-a3f5-aba1178deaf3:
+    cardThumbAlignment: end
+    tabs:
+      -
+        elementCondition: null
+        elements:
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 60a422c8-9dc3-46a8-a809-d8ce46ecf676
+            handle: null
+            instructions: null
+            label: 'Step title'
+            oldFieldUid: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 8f723a86-a053-4941-9c49-f6fe2ed3b0e5
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 025963a5-433b-493f-8d22-378dfcdf717f
+            handle: description
+            instructions: null
+            label: Description
+            oldFieldUid: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 4f3b9a42-e835-4898-879a-6f45fdde0826
+            userCondition: null
+            warning: null
+            width: 100
+        name: Content
+        uid: d64e88c2-0812-4f5d-8300-752c3916ca9a
+        userCondition: null
+    thumbFieldKey: null
+handle: stepsBlock
+hasTitleField: false
+icon: null
+name: 'Building blocks - Process steps - Steps Block'
+showSlugField: true
+showStatusField: true
+slugTranslationKeyFormat: null
+slugTranslationMethod: site
+titleFormat: null
+titleTranslationKeyFormat: null
+titleTranslationMethod: site
+uiLabelFormat: '{title}'

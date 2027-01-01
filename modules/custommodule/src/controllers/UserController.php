@@ -47,7 +47,7 @@ class UserController extends Controller
      *         The actions must be in 'kebab-case'
      * @access protected
      */
-    protected $allowAnonymous = ['price-calculation', 'contact'];
+    protected array|bool|int $allowAnonymous = ['price-calculation', 'contact'];
 
     public function actionPriceCalculation() {
         $user = Craft::$app->request->getBodyParam('user');
@@ -69,7 +69,9 @@ class UserController extends Controller
 
         $entry = new Entry();
         $entry->sectionId = $section->id;
-        $entry->typeId = $section->id;
+        // Craft 5 gives entry types their own ids. On Craft 3/4 this section's
+        // only entry type id matched the section id.
+        $entry->typeId = $section->getEntryTypes()[0]->id;
         $entry->authorId = 1;
         $entry->enabled = true;
         $entry->setFieldValues([

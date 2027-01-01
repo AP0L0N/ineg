@@ -1,0 +1,128 @@
+allowLineBreaksInTitles: false
+color: null
+description: null
+fieldLayouts:
+  1dbc0dd0-eb6b-437d-85ee-368b0fad5554:
+    cardThumbAlignment: end
+    tabs:
+      -
+        elementCondition: null
+        elements:
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: c5cc323c-2030-472a-a32c-2b35e8f56c84
+            handle: slika
+            instructions: null
+            label: Slika
+            oldFieldUid: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: f68a8324-6817-4e75-b072-c3e69f05a58a
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 27a20311-ffa7-4a8d-8441-2099a93dbbd0
+            handle: naslov
+            instructions: null
+            label: Naslov
+            oldFieldUid: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 8cb7d459-c463-442f-86a4-df1530cff2ee
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: c6bf4087-21ef-4dbf-b249-7c2055651ed1
+            handle: null
+            instructions: null
+            label: 'Kratek povzetek'
+            oldFieldUid: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 207dcec5-6643-46f0-81f8-e49586ad3010
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: c3aaed1e-7af3-4f1b-b63b-ede520e8ec1e
+            handle: null
+            instructions: null
+            label: 'Čas branja'
+            oldFieldUid: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 5b9a075e-d1fd-490a-8fa2-3fef19d11fd5
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 42225258-bbf0-400e-acdc-17ab1b80727e
+            handle: besedilo
+            instructions: null
+            label: Besedilo
+            oldFieldUid: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 48e818a7-baa5-4f96-9a13-ee20dc9c9263
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: cb95f6d8-9033-439e-b025-15a125218342
+            handle: null
+            instructions: null
+            label: Galerija
+            oldFieldUid: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 10eeb681-e9f9-4184-8cf2-9771a17fd47b
+            userCondition: null
+            warning: null
+            width: 100
+        name: Content
+        uid: 4d688652-71fc-49ff-83cb-94a92aef739d
+        userCondition: null
+    thumbFieldKey: null
+handle: blogInfoBlock
+hasTitleField: false
+icon: null
+name: 'Blog info Block'
+showSlugField: true
+showStatusField: true
+slugTranslationKeyFormat: null
+slugTranslationMethod: site
+titleFormat: null
+titleTranslationKeyFormat: null
+titleTranslationMethod: site
+uiLabelFormat: '{title}'

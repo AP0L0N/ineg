@@ -1,0 +1,18 @@
+columnSuffix: zkhacpfg
+handle: description22
+instructions: null
+name: 'Building blocks - Value props - Props - Description'
+searchable: false
+settings:
+  byteLimit: null
+  charLimit: null
+  code: false
+  initialRows: 2
+  multiline: true
+  placeholder: null
+  uiMode: normal
+tip: null
+translationKeyFormat: null
+translationMethod: none
+type: craft\fields\PlainText
+warning: null

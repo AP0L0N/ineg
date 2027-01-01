@@ -67,7 +67,6 @@ fieldLayouts:
 handle: leseniLezalnik
 hasTitleField: true
 name: 'Leseni ležalnik'
-section: ef6a694f-6ade-4c87-b73d-3891237d885b # Leseni ležalnik
 showStatusField: true
 slugTranslationKeyFormat: null
 slugTranslationMethod: site

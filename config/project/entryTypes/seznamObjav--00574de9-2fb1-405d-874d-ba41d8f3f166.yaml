@@ -67,7 +67,6 @@ fieldLayouts:
 handle: seznamObjav
 hasTitleField: true
 name: 'Seznam objav'
-section: fdedc1dd-4e64-47b7-9e84-4ff7f1c9d71a # Seznam objav
 showStatusField: true
 slugTranslationKeyFormat: null
 slugTranslationMethod: site

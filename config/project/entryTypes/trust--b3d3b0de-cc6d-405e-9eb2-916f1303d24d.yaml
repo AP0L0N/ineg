@@ -1,0 +1,43 @@
+allowLineBreaksInTitles: false
+color: null
+description: null
+fieldLayouts:
+  ffba7d19-c440-4b7c-a30c-fe977d508da7:
+    cardThumbAlignment: end
+    tabs:
+      -
+        elementCondition: null
+        elements:
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 3db312c3-694d-41d1-a656-a2b9034e870c # Building blocks - Zupanja vredni - Zaupanja vredni
+            handle: null
+            instructions: null
+            label: 'Zaupanja vredni'
+            oldFieldUid: null
+            required: true
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: e5481121-7293-4ed6-995b-108d146194d5
+            userCondition: null
+            warning: null
+            width: 100
+        name: Content
+        uid: f25ed146-e45e-40f5-b77a-24c0864fae3e
+        userCondition: null
+    thumbFieldKey: null
+handle: trust
+hasTitleField: false
+icon: null
+name: 'Zupanja vredni'
+showSlugField: false
+showStatusField: true
+slugTranslationKeyFormat: null
+slugTranslationMethod: site
+titleFormat: null
+titleTranslationKeyFormat: null
+titleTranslationMethod: site
+uiLabelFormat: '{title}'

@@ -47,7 +47,7 @@ class ReviewsController extends Controller
      *         The actions must be in 'kebab-case'
      * @access protected
      */
-    protected $allowAnonymous = ['get-google-reviews'];
+    protected array|bool|int $allowAnonymous = ['get-google-reviews'];
 
     public function actionGetGoogleReviews() {
         $cache = Craft::$app->getCache();

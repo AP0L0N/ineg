@@ -79,7 +79,6 @@ fieldLayouts:
 handle: blogs
 hasTitleField: false
 name: Blogs
-section: ba381812-4441-4394-ad5d-73f71125bb77 # Blogs
 showStatusField: true
 slugTranslationKeyFormat: null
 slugTranslationMethod: site

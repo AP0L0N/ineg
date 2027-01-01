@@ -1,0 +1,60 @@
+allowLineBreaksInTitles: false
+color: null
+description: null
+fieldLayouts:
+  45f28520-31b5-4c17-b588-de8848145cee:
+    cardThumbAlignment: end
+    tabs:
+      -
+        elementCondition: null
+        elements:
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 2237a77d-8f09-4d38-8caf-4521c5024206
+            handle: label
+            instructions: null
+            label: Label
+            oldFieldUid: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: f5fa086c-a2b7-4d82-b3b7-6e5d04309648
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 15add603-12b9-4dc4-98df-a932bf9a07f6
+            handle: null
+            instructions: null
+            label: 'Column values'
+            oldFieldUid: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: b8ade7b8-1721-45b3-a6b8-0b5d142bc5f3
+            userCondition: null
+            warning: null
+            width: 100
+        name: Content
+        uid: d3a5b065-ed58-442f-9c53-b872c9df4c87
+        userCondition: null
+    thumbFieldKey: null
+handle: rowsBlock
+hasTitleField: false
+icon: null
+name: 'Building blocks - Comparison table - Rows Block'
+showSlugField: true
+showStatusField: true
+slugTranslationKeyFormat: null
+slugTranslationMethod: site
+titleFormat: null
+titleTranslationKeyFormat: null
+titleTranslationMethod: site
+uiLabelFormat: '{title}'

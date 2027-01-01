@@ -1,16 +1,18 @@
 columnSuffix: null
 contentColumnType: string
-fieldGroup: e8bcd847-b23d-480f-b790-274c3b6afe91 # Global
 handle: kcStoritev
 instructions: null
 name: 'KC - Storitev'
 searchable: false
 settings:
-  contentTable: '{{%matrixcontent_kcstoritev}}'
-  maxBlocks: null
-  minBlocks: null
+  entryTypes:
+    -
+      uid: 8b914e1d-0c44-4dd9-aa0e-64544c54bd75
+  maxEntries: null
+  minEntries: null
   propagationKeyFormat: null
   propagationMethod: all
+  viewMode: blocks
 translationKeyFormat: null
 translationMethod: site
 type: craft\fields\Matrix

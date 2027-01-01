@@ -1,0 +1,77 @@
+allowLineBreaksInTitles: false
+color: null
+description: null
+fieldLayouts:
+  0b7f95c2-ad4a-400e-bf55-b0a9088ca71c:
+    cardThumbAlignment: end
+    tabs:
+      -
+        elementCondition: null
+        elements:
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 7419b106-72e9-429f-877b-e2191c874bd3
+            handle: image
+            instructions: null
+            label: Slika
+            oldFieldUid: null
+            required: true
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 07056cd2-f176-47c4-adab-21f214f60715
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 8fd69b6d-5ca4-4568-be30-23b872c4d6c3
+            handle: heading
+            instructions: null
+            label: Naslov
+            oldFieldUid: null
+            required: true
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 10f6c693-f568-4b52-8420-f2dba08cacd4
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 4d365d23-0ba6-4c86-a4a7-e33932697a8a
+            handle: description
+            instructions: null
+            label: Opis
+            oldFieldUid: null
+            required: true
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 5aa94357-670b-401b-bff6-127b22827657
+            userCondition: null
+            warning: null
+            width: 100
+        name: Content
+        uid: 1d8c19fd-c915-48a7-8db1-3451535ecb98
+        userCondition: null
+    thumbFieldKey: null
+handle: tutorialBlock
+hasTitleField: false
+icon: null
+name: 'Building blocks - Postopek izdelave - Postopek Block'
+showSlugField: true
+showStatusField: true
+slugTranslationKeyFormat: null
+slugTranslationMethod: site
+titleFormat: null
+titleTranslationKeyFormat: null
+titleTranslationMethod: site
+uiLabelFormat: '{title}'

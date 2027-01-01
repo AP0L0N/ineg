@@ -1,0 +1,43 @@
+allowLineBreaksInTitles: false
+color: null
+description: null
+fieldLayouts:
+  d1e18756-6eb6-4598-85ac-72b4aae41d7c:
+    cardThumbAlignment: end
+    tabs:
+      -
+        elementCondition: null
+        elements:
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: aecc5163-7f79-4985-b4c0-4897bfe78777 # Building blocks - Info modul (objave) - Info modul (objave)
+            handle: null
+            instructions: null
+            label: 'Info modul (objave)'
+            oldFieldUid: null
+            required: true
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 98a0323d-63e1-4022-82ff-7d1755a7279f
+            userCondition: null
+            warning: null
+            width: 100
+        name: Content
+        uid: 3d295e03-01d0-408b-b5cc-3b92594032df
+        userCondition: null
+    thumbFieldKey: null
+handle: infoModule2
+hasTitleField: false
+icon: null
+name: 'Info modul (objave)'
+showSlugField: false
+showStatusField: true
+slugTranslationKeyFormat: null
+slugTranslationMethod: site
+titleFormat: null
+titleTranslationKeyFormat: null
+titleTranslationMethod: site
+uiLabelFormat: '{title}'

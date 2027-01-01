@@ -1,0 +1,18 @@
+columnSuffix: ujtkwgmk
+handle: exampleTitle
+instructions: null
+name: 'Building blocks - Examples - Examples - Example title'
+searchable: false
+settings:
+  byteLimit: null
+  charLimit: null
+  code: false
+  initialRows: 4
+  multiline: false
+  placeholder: null
+  uiMode: normal
+tip: null
+translationKeyFormat: null
+translationMethod: none
+type: craft\fields\PlainText
+warning: null

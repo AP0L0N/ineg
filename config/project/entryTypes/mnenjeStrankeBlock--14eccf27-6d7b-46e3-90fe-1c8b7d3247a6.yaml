@@ -1,0 +1,60 @@
+allowLineBreaksInTitles: false
+color: null
+description: null
+fieldLayouts:
+  2478380d-e763-46ef-84c9-0391ce100c18:
+    cardThumbAlignment: end
+    tabs:
+      -
+        elementCondition: null
+        elements:
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 0804ed7d-d3bc-4bca-bb30-c5bcb5be6a51
+            handle: null
+            instructions: null
+            label: Mnenje
+            oldFieldUid: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: ef8954a4-f4c8-432f-8a50-6c54e5b5c8b8
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: a558760a-0e15-4746-a1d3-d76126d46fd2
+            handle: null
+            instructions: null
+            label: Avtor
+            oldFieldUid: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: e348c5dc-a638-40b0-ad84-b8529c50b70e
+            userCondition: null
+            warning: null
+            width: 100
+        name: Content
+        uid: e115ffa2-3d0d-41ec-8ed4-1d93faca1bc4
+        userCondition: null
+    thumbFieldKey: null
+handle: mnenjeStrankeBlock
+hasTitleField: false
+icon: null
+name: 'Mnenje stranke Block'
+showSlugField: true
+showStatusField: true
+slugTranslationKeyFormat: null
+slugTranslationMethod: site
+titleFormat: null
+titleTranslationKeyFormat: null
+titleTranslationMethod: site
+uiLabelFormat: '{title}'

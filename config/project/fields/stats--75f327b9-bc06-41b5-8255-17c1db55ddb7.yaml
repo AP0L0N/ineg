@@ -1,6 +1,5 @@
 columnSuffix: null
 contentColumnType: string
-fieldGroup: e8bcd847-b23d-480f-b790-274c3b6afe91 # Global
 handle: stats
 instructions: null
 name: Stats
@@ -8,14 +7,18 @@ searchable: false
 settings:
   blockTypeFields: 0
   changedFieldIndicator: null
-  contentTable: '{{%stc_stats_1}}'
+  entryTypes:
+    - 571b4280-0d40-4441-b178-8bc8bfadd2de # Stats Block
   fieldLayout: table
+  maxEntries: null
   maxRows: null
+  minEntries: null
   minRows: null
   propagationKeyFormat: null
   propagationMethod: all
   selectionLabel: null
   staticField: null
+  viewMode: blocks
 translationKeyFormat: null
 translationMethod: site
 type: verbb\supertable\fields\SuperTableField

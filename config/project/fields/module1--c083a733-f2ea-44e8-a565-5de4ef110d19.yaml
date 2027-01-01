@@ -1,0 +1,24 @@
+columnSuffix: null
+handle: module1
+instructions: null
+name: 'Building blocks - Slika + besedilo - Module 1'
+searchable: false
+settings:
+  createButtonLabel: null
+  defaultIndexViewMode: cards
+  enableVersioning: false
+  entryTypes:
+    - c81e7bf3-f73d-4569-a7c1-66aaad260fde # Building blocks - Slika + besedilo - Module 1 Block
+  includeTableView: false
+  maxEntries: null
+  minEntries: null
+  pageSize: null
+  propagationKeyFormat: null
+  propagationMethod: all
+  showCardsInGrid: false
+  viewMode: blocks
+tip: null
+translationKeyFormat: null
+translationMethod: site
+type: verbb\supertable\fields\SuperTableField
+warning: null

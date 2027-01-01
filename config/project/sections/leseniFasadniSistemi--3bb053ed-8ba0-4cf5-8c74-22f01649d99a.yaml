@@ -1,7 +1,16 @@
 defaultPlacement: end
 enableVersioning: true
+entryTypes:
+  -
+    uid: 544e1507-9d75-451f-bd8d-cdf9e8589de3 # Lesene fasade
 handle: leseniFasadniSistemi
+maxAuthors: 1
+minAuthors: 1
 name: 'Lesene fasade'
+previewTargets:
+  -
+    label: 'Primary entry page'
+    urlFormat: '{url}'
 propagationMethod: all
 siteSettings:
   3c3b2d8d-2be7-4175-aa7f-56aa8a6b8ac6: # INeG

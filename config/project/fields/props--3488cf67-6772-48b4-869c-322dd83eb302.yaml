@@ -1,0 +1,24 @@
+columnSuffix: null
+handle: props
+instructions: null
+name: 'Building blocks - Value props - Props'
+searchable: false
+settings:
+  createButtonLabel: null
+  defaultIndexViewMode: cards
+  enableVersioning: false
+  entryTypes:
+    - e8d8eca1-6592-4104-8562-a27065a552f9 # Building blocks - Value props - Props Block
+  includeTableView: false
+  maxEntries: null
+  minEntries: null
+  pageSize: null
+  propagationKeyFormat: null
+  propagationMethod: all
+  showCardsInGrid: false
+  viewMode: blocks
+tip: null
+translationKeyFormat: null
+translationMethod: site
+type: verbb\supertable\fields\SuperTableField
+warning: null

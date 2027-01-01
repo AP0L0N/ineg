@@ -48,7 +48,10 @@ class Extension extends AbstractExtension implements ExtensionInterface
             $url = $assetOrPath->url;
 
             if (is_null($url)) {
-                $volumePath = $assetOrPath->getVolume()->settings['path'];
+                // Craft 4 moved the volume path onto the filesystem. Local volumes
+                // no longer expose settings['path'].
+                $fs = $assetOrPath->getVolume()->getFs();
+                $volumePath = method_exists($fs, 'getRootPath') ? $fs->getRootPath() : '';
                 $folderPath = $assetOrPath->getFolder()->path;
                 $url = Yii::getAlias($volumePath) . $folderPath . "/" . $assetOrPath->filename;
             }

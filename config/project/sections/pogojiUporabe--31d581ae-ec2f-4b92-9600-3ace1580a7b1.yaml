@@ -1,7 +1,16 @@
 defaultPlacement: end
 enableVersioning: true
+entryTypes:
+  -
+    uid: d8562904-3684-45fc-80d3-35cea848c34c # Pogoji uporabe
 handle: pogojiUporabe
+maxAuthors: 1
+minAuthors: 1
 name: 'Pogoji uporabe'
+previewTargets:
+  -
+    label: 'Primary entry page'
+    urlFormat: '{url}'
 propagationMethod: all
 siteSettings:
   3c3b2d8d-2be7-4175-aa7f-56aa8a6b8ac6: # INeG

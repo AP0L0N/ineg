@@ -1,7 +1,16 @@
 defaultPlacement: end
 enableVersioning: true
+entryTypes:
+  -
+    uid: 95fc75fe-9ca8-43a8-8ea9-80cd9a7cec92 # Projekti
 handle: projekti
+maxAuthors: 1
+minAuthors: 1
 name: Projekti
+previewTargets:
+  -
+    label: 'Primary entry page'
+    urlFormat: '{url}'
 propagationMethod: all
 siteSettings:
   3c3b2d8d-2be7-4175-aa7f-56aa8a6b8ac6: # INeG

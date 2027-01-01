@@ -1,0 +1,18 @@
+columnSuffix: tqroqisn
+handle: description24
+instructions: null
+name: 'Building blocks - Process steps - Steps - Description'
+searchable: false
+settings:
+  byteLimit: null
+  charLimit: null
+  code: false
+  initialRows: 2
+  multiline: true
+  placeholder: null
+  uiMode: normal
+tip: null
+translationKeyFormat: null
+translationMethod: none
+type: craft\fields\PlainText
+warning: null

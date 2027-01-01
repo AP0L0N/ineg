@@ -1,7 +1,16 @@
 defaultPlacement: end
 enableVersioning: true
+entryTypes:
+  -
+    uid: 65d7b4f1-2f27-4909-81f1-03e8035a4afe # Politika zasebnosti
 handle: politikaZasebnosti
+maxAuthors: 1
+minAuthors: 1
 name: 'Politika zasebnosti'
+previewTargets:
+  -
+    label: 'Primary entry page'
+    urlFormat: '{url}'
 propagationMethod: all
 siteSettings:
   3c3b2d8d-2be7-4175-aa7f-56aa8a6b8ac6: # INeG

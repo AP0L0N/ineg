@@ -1,0 +1,26 @@
+columnSuffix: null
+handle: description15
+instructions: null
+name: 'Building blocks - Zupanja vredni - Zaupanja vredni - Opis'
+searchable: true
+settings:
+  availableTransforms: '*'
+  availableVolumes: '*'
+  configSelectionMode: choose
+  defaultTransform: ''
+  manualConfig: ''
+  purifierConfig: null
+  purifyHtml: true
+  redactorConfig: Standard.json
+  removeEmptyTags: true
+  removeInlineStyles: true
+  removeNbsp: true
+  showHtmlButtonForNonAdmins: false
+  showUnpermittedFiles: false
+  showUnpermittedVolumes: false
+  uiMode: enlarged
+tip: null
+translationKeyFormat: null
+translationMethod: none
+type: craft\redactor\Field
+warning: null
