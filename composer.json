@@ -3,7 +3,6 @@
     "php": "^8.2",
     "craftcms/ckeditor": "5.11.2",
     "craftcms/cms": "5.12.10",
-    "craftcms/redactor": "4.2.0",
     "enupal/translate": "5.0.0",
     "ether/seo": "5.0.1",
     "nystudio107/craft-vite": "5.0.2",
@@ -11,7 +10,6 @@
     "spacecatninja/imager-x": "5.2.1",
     "verbb/expanded-singles": "3.1.1",
     "verbb/navigation": "4.3.2",
-    "verbb/super-table": "4.0.9",
     "vlucas/phpdotenv": "^5.6.0"
   },
   "require-dev": {
